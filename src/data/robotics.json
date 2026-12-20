@@ -1,0 +1,385 @@
+{
+  "metadata": {
+    "title": "Lenny's Musk Ox - ROBOTICS research pack, Nov 1 - Dec 19, 2026",
+    "archive_start": "2026-11-01",
+    "archive_end": "2026-12-19",
+    "compiled_on": "2026-12-19 (America/Phoenix)",
+    "prepared_for": "New ROBOTICS desk on the private Blade Runner-style news site for Lenny",
+    "verification": "All items drawn from live web pages, publisher sitemaps/feeds, Google News listings and image libraries checked on Dec 19, 2026. Summaries are original paraphrases. Article dates are publication dates (UTC-based metadata) unless the story date is stated in the text. All cited story URLs returned HTTP 200 on curl at compile time.",
+    "counts": {
+      "tesla_optimus_stories": 7,
+      "spacex_robotics_stories": 2,
+      "competitive_context_stories": 3,
+      "total_stories": 12,
+      "calendar_items": 6,
+      "licensed_images": 4
+    }
+  },
+  "stories": {
+    "robotics": [
+      {
+        "id": "robo-01",
+        "title": "Musk: Tesla will 'probably rent' Optimus robots instead of selling them",
+        "date": "2026-11-06",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "In an interview, Musk said Tesla will likely rent Optimus to customers rather than sell it. He said build cost would start at roughly the same as a car (around $30,000) and fall toward $20,000 over time, and claimed Optimus would be about five times as productive as an average human. No rental price was given.",
+        "why_it_matters": "Points to a subscription business model for Optimus, which Musk says could become most of Tesla's revenue.",
+        "source_name": "Not a Tesla App",
+        "source_url": "https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them",
+        "tags": [
+          "Optimus",
+          "Tesla",
+          "business model",
+          "rental"
+        ],
+        "desk": "robotics",
+        "subcategory": "tesla_optimus"
+      },
+      {
+        "id": "robo-02",
+        "title": "SpaceX catches a Starship upper stage with the tower's robotic arms for the first time",
+        "date": "2026-11-14",
+        "category": "Robotics: SpaceX / Aerospace",
+        "summary_original": "On Starship Flight 15, Ship 42 returned from about 22.5 hours in orbit and was caught by the Starbase launch tower's chopstick arms on Saturday, Nov 14, the first tower catch of a Starship upper stage. The Super Heavy booster (Booster 22) aborted its own catch attempt and came down offshore.",
+        "why_it_matters": "The tower catch is SpaceX's core recovery robotics system; catching the ship is the harder half of full reusability.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-catches-starship-first/",
+        "tags": [
+          "Starship",
+          "Flight 15",
+          "tower catch",
+          "Mechazilla",
+          "SpaceX"
+        ],
+        "desk": "robotics",
+        "subcategory": "spacex_aerospace_robotics"
+      },
+      {
+        "id": "robo-03",
+        "title": "Musk: Tesla's AI5 chip is going to Optimus; cars stay on AI4",
+        "date": "2026-11-24",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "On Nov 22 Musk wrote on X that AI5 is 'going to Optimus. Cars will remain at AI4,' saying AI4 is enough for 'superhuman driving.' Teslarati notes this matches his April earnings-call comment that AI5 would be prioritized for Optimus and AI training clusters.",
+        "why_it_matters": "Tesla is giving its newest inference chip to the robot first, a signal of where it puts priority.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
+        "tags": [
+          "Optimus",
+          "AI5",
+          "AI4",
+          "chips"
+        ],
+        "desk": "robotics",
+        "subcategory": "tesla_optimus"
+      },
+      {
+        "id": "robo-04",
+        "title": "Tesla lays Giga Press foundations for the Optimus factory at Giga Texas",
+        "date": "2026-11-27",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "Drone footage from Nov 25 showed four foundations with Giga Press (Giga Casting) frame mounts at the Optimus factory site on the northeast side of Giga Texas, planned as the second Optimus production facility after Fremont.",
+        "why_it_matters": "Physical build-out of the larger Texas Optimus line, which Tesla says is designed for 10 million units a year.",
+        "source_name": "Tesla Oracle",
+        "source_url": "https://www.teslaoracle.com/2026/11/27/tesla-tsla-lays-giga-press-foundations-for-optimus-production-at-giga-texas/",
+        "tags": [
+          "Optimus",
+          "Giga Texas",
+          "Giga Press",
+          "factory"
+        ],
+        "desk": "robotics",
+        "subcategory": "tesla_optimus"
+      },
+      {
+        "id": "robo-05",
+        "title": "Tesla files to buy assets of German machine-tool maker EMAG for Optimus",
+        "date": "2026-11-27",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "Germany's Bundeskartellamt listed a pending asset acquisition by Tesla involving the EMAG Group (case B5-132/26, dated Nov 23). EMAG, based in Salach near Stuttgart, builds turning, grinding and gear-cutting machines used for precision gears and actuators in humanoid robot drive systems. Terms were not disclosed and neither company commented; the deal needs regulator approval.",
+        "why_it_matters": "Vertical integration aimed at a production bottleneck: precision gears and actuators for Optimus joints.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+        "additional_source_urls": [
+          "https://www.notateslaapp.com/news/5099/tesla-moves-to-buy-german-robotics-manufacturer"
+        ],
+        "tags": [
+          "Optimus",
+          "EMAG",
+          "acquisition",
+          "actuators",
+          "Germany"
+        ],
+        "desk": "robotics",
+        "subcategory": "tesla_optimus"
+      },
+      {
+        "id": "robo-06",
+        "title": "Musk says Starship stacking at Starbase will become fully automated and take under five minutes",
+        "date": "2026-12-02",
+        "category": "Robotics: SpaceX / Aerospace",
+        "summary_original": "Replying to a time-lapse of Ship 42 being stacked on Booster 22, Musk said stacking 'will be fully automated and sped up to be <5 mins.' The main lift currently takes roughly half an hour, plus alignment and locking.",
+        "why_it_matters": "Automated ground operations are part of the rapid-reuse loop alongside the tower catch.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
+        "tags": [
+          "Starship",
+          "automation",
+          "stacking",
+          "SpaceX"
+        ],
+        "desk": "robotics",
+        "subcategory": "spacex_aerospace_robotics"
+      },
+      {
+        "id": "robo-07",
+        "title": "Tesla says its Fremont Optimus line is installed and commissioned, built for 1 million robots a year",
+        "date": "2026-12-03",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "Tesla and Musk said the first high-volume Optimus line at Fremont is 'installed & commissioned,' with a design capacity of 1 million units a year (a ceiling, not current output). A second, larger facility designed for 10 million a year is in progress at Giga Texas, and AI5 is targeted for volume production in Q2 2027.",
+        "why_it_matters": "Moves Optimus from prototype builds toward a real production line, though ramp timing remains long.",
+        "source_name": "BASENOR",
+        "source_url": "https://www.basenor.com/blogs/news/tesla-commissions-1m-unit-optimus-line-at-fremont-ai5-chip-set-for-q2-2027",
+        "tags": [
+          "Optimus",
+          "Fremont",
+          "production",
+          "AI5"
+        ],
+        "desk": "robotics",
+        "subcategory": "tesla_optimus"
+      },
+      {
+        "id": "robo-08",
+        "title": "Shareholder meeting: Musk says Optimus could be ~80% of Tesla's revenue; useful robot at scale around Q4 2027",
+        "date": "2026-12-03",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "At the Dec 3 annual meeting at Giga Texas, Musk said Optimus will probably make up about 80% of Tesla's long-term revenue, with Robotaxi around 15% and everything else around 5%, calling these rough guesses. He expects a 'very useful robot' made at scale in roughly Q4 2027, said scaling Optimus is 'at least 10 times harder' than designing it, and said that when friends ask when they can get one he tells them 'probably in about a year.' Optimus V3, once slated for a Q1 2026 unveiling, still had no reveal date.",
+        "why_it_matters": "The clearest official Optimus timeline of the period, and the key catalyst watch for 2027.",
+        "source_name": "Not a Tesla App",
+        "source_url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
+        "additional_source_urls": [
+          "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+          "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html"
+        ],
+        "tags": [
+          "Optimus",
+          "Tesla shareholder meeting",
+          "revenue",
+          "timeline",
+          "Optimus V3"
+        ],
+        "desk": "robotics",
+        "subcategory": "tesla_optimus"
+      },
+      {
+        "id": "robo-09",
+        "title": "Musk backs prediction that Optimus will clean Cybercabs at private Superchargers by end of 2027",
+        "date": "2026-12-17",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "Investor Dave Lee posted that Optimus robots will probably be seen cleaning Cybercabs at Tesla's private Supercharger lots by the end of next year; Musk replied with a '100' emoji. Musk gave no timeline of his own. Separately, a Tesla owner posted video on Dec 16 of workers at the Torrance, California service center wearing head-mounted camera rigs, who reportedly said they had spent months doing tasks like sweeping and moving boxes to gather Optimus training data.",
+        "why_it_matters": "Hints at Optimus's first jobs outside Tesla factories: servicing the Robotaxi fleet.",
+        "source_name": "Not a Tesla App",
+        "source_url": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
+        "additional_source_urls": [
+          "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/"
+        ],
+        "tags": [
+          "Optimus",
+          "Robotaxi",
+          "Cybercab",
+          "training data",
+          "Torrance"
+        ],
+        "desk": "robotics",
+        "subcategory": "tesla_optimus"
+      },
+      {
+        "id": "robo-10",
+        "title": "Competitive context: Agility Robotics lists on Nasdaq as AGLT, first U.S. pure-play humanoid stock",
+        "date": "2026-11-05",
+        "category": "Robotics: Competitive context",
+        "summary_original": "Agility Robotics began trading on Nasdaq as AGLT after its SPAC merger, opening at $11.26 and closing its first day at $11.49. Agility said it is the first pure-play legged humanoid company to go public. In a Dec 16 business update, Agility said it raised about $465 million gross through the combination and financings, grew its customer pipeline from 30 to 40, and expanded Digit work with GXO, AGCO and, via Asylon, U.S. Air Force aircraft inspection.",
+        "why_it_matters": "Gives public-market investors a pure humanoid comparison to Tesla's Optimus.",
+        "source_name": "The Robot Report",
+        "source_url": "https://www.therobotreport.com/how-did-agility-robotics-perform-on-its-first-day-on-the-stock-market/",
+        "additional_source_urls": [
+          "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai"
+        ],
+        "tags": [
+          "Agility Robotics",
+          "AGLT",
+          "Digit",
+          "competitive context"
+        ],
+        "desk": "robotics",
+        "subcategory": "competitive_context"
+      },
+      {
+        "id": "robo-11",
+        "title": "Competitive context: Boston Dynamics puts Atlas on wheels; Atlas to start semiconductor fab tests at GlobalFoundries",
+        "date": "2026-11-09",
+        "category": "Robotics: Competitive context",
+        "summary_original": "Boston Dynamics showed Atlas with wheels on its feet, using classical motor control plus whole-body reinforcement learning, and said a wheeled Atlas is a research testbed, not a product. On Nov 17, Boston Dynamics and GlobalFoundries said GF will be the first semiconductor manufacturer to test Atlas in its early adopter program, with onsite testing beginning in early 2027.",
+        "why_it_matters": "Hyundai-owned Boston Dynamics is pushing Atlas from auto plants into chip fabs.",
+        "source_name": "The Robot Report",
+        "source_url": "https://www.therobotreport.com/boston-dynamics-adds-wheels-to-atlas-humanoid-to-test-whole-body-control/",
+        "additional_source_urls": [
+          "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"
+        ],
+        "tags": [
+          "Boston Dynamics",
+          "Atlas",
+          "GlobalFoundries",
+          "competitive context"
+        ],
+        "desk": "robotics",
+        "subcategory": "competitive_context"
+      },
+      {
+        "id": "robo-12",
+        "title": "Competitive context: Figure answers Musk's 'staged demo' claim with a Figure 03 apple test",
+        "date": "2026-11-24",
+        "category": "Robotics: Competitive context",
+        "summary_original": "Musk had said at the iConnections TomorrowX Summit that humanoid demos are 'staged and pre-programmed,' giving the example of a robot that cannot pick up an apple once its table is moved. Figure CEO Brett Adcock replied on Nov 23 with a 41-second clip of Figure 03, which he called zero-shot and fully autonomous, picking up the apple again after the table was moved.",
+        "why_it_matters": "Public rivalry over which humanoids can handle unscripted, real-world tasks.",
+        "source_name": "Humanoids Daily",
+        "source_url": "https://www.humanoidsdaily.com/news/figure-03-apple-moved-table-musk-staged-demos",
+        "tags": [
+          "Figure AI",
+          "Figure 03",
+          "Musk",
+          "competitive context"
+        ],
+        "desk": "robotics",
+        "subcategory": "competitive_context"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "date": "2026-11-14",
+      "event": "Starship Flight 15: first tower catch of a Starship upper stage by the chopstick arms",
+      "type": "robotics/launch",
+      "status": "past",
+      "source_url": "https://www.teslarati.com/spacex-catches-starship-first/"
+    },
+    {
+      "date": "2026-12-01/02",
+      "event": "Humanoids Summit, San Mateo: Tesla announced as partner bringing Optimus (appearance format not specified in advance)",
+      "type": "robotics/event",
+      "status": "past",
+      "source_url": "https://www.humanoidsdaily.com/news/humanoids-summit-2026-tesla-optimus-partnership-san-mateo"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Tesla annual shareholder meeting: Optimus timeline (~Q4 2027 useful robot at scale) and AI5 volume production in Q2 2027",
+      "type": "robotics/shareholder",
+      "status": "past",
+      "source_url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Starship Flight 16 targeted: first attempt to catch both booster and ship at the tower (backups Dec 21-22)",
+      "type": "robotics/launch",
+      "status": "upcoming",
+      "source_url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+    },
+    {
+      "date": "2027-Q2",
+      "event": "Tesla AI5 chip volume production expected (Musk: hopefully around April 2027); AI5 prioritized for Optimus",
+      "type": "robotics/tech milestone",
+      "status": "planned",
+      "source_url": "https://www.basenor.com/blogs/news/tesla-commissions-1m-unit-optimus-line-at-fremont-ai5-chip-set-for-q2-2027"
+    },
+    {
+      "date": "2027-Q4",
+      "event": "Musk expects a 'very useful' Optimus made at scale in roughly Q4 2027; outside customer deliveries planned around end of 2027",
+      "type": "robotics/production milestone",
+      "status": "planned",
+      "source_url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue"
+    }
+  ],
+  "licensed_images": [
+    {
+      "id": "robo-img-01",
+      "subject": "Robonaut 2 humanoid robot aboard the ISS Destiny laboratory, March 13, 2012",
+      "direct_url": "https://images-assets.nasa.gov/image/iss030e148256/iss030e148256~orig.jpg",
+      "source_page": "https://images.nasa.gov/details/iss030e148256",
+      "license": "NASA media (generally not copyrighted; NASA media usage guidelines apply)",
+      "attribution": "NASA / Expedition 30 crew",
+      "dimensions": "4288x2848",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "robo-img-02",
+      "subject": "NASA R5 Valkyrie humanoid robot (DARPA Robotics Challenge era), taken Dec 12, 2013",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Valkyrie-robot-4.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-4.jpg",
+      "license": "Public domain (Wikimedia Commons: Public domain, Copyrighted: False)",
+      "attribution": "NASA/Bill Stafford, James Blair, Regan Geeseman, via Wikimedia Commons",
+      "dimensions": "4000x3000",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "robo-img-03",
+      "subject": "ISS Canadarm2 robotic arm with Dextre robotic hand attached, Aug 27, 2025",
+      "direct_url": "https://images-assets.nasa.gov/image/iss073e0546366/iss073e0546366~orig.jpg",
+      "source_page": "https://images.nasa.gov/details/iss073e0546366",
+      "license": "NASA media (generally not copyrighted; NASA media usage guidelines apply)",
+      "attribution": "NASA",
+      "dimensions": "8256x5504",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "robo-img-04",
+      "subject": "Northrop Grumman Cygnus cargo craft held by the Canadarm2 robotic arm after capture, Aug 6, 2024",
+      "direct_url": "https://images-assets.nasa.gov/image/iss071e418235/iss071e418235~orig.jpg",
+      "source_page": "https://images.nasa.gov/details/iss071e418235",
+      "license": "NASA media (generally not copyrighted; NASA media usage guidelines apply)",
+      "attribution": "NASA",
+      "dimensions": "4928x2768",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    }
+  ],
+  "gaps_and_caveats": [
+    "Optimus V3 / Gen 3 reveal: as of Dec 4, 2026 reporting, Tesla still had not publicly revealed Optimus V3 and gave no reveal date. One low-reliability aggregator claimed Tesla showed Gen 3 publicly at the Dec 1-2 Humanoids Summit; no primary or major outlet confirmed this, so it is excluded.",
+    "Reported production rates (e.g., 'reportedly producing 1,000 Optimus robots a week' on Dec 13 and 'as many as 2,500 units per week' on Dec 12) appeared only in aggregator headlines and were not verified against a primary source, so they are excluded.",
+    "The 'authentic' Optimus demo Musk promised for 'a month or two' (mid/late November remarks) had no confirmed release in sources checked through Dec 19.",
+    "Humanoids Summit: the Nov 18 announcement confirmed Optimus would be brought to the Dec 1-2 event, but no reliable post-event recap of what Tesla showed was found.",
+    "EMAG acquisition: filed for German antitrust review; approval outcome not found as of Dec 19.",
+    "Cybercab-cleaning timeline (end of 2027) was an investor's prediction that Musk endorsed with an emoji, not a Tesla announcement.",
+    "No freely licensed photo of the Nov 14, 2026 Starship ship catch was found; the robotics images are older NASA archival photos (Robonaut 2, Valkyrie, Canadarm2/Dextre).",
+    "No Tesla Optimus photo is included because Tesla images are not public domain or openly licensed.",
+    "Dates are publication dates; X post dates are given where the article states them."
+  ],
+  "optional_extra_stories_checked": [
+    {
+      "title": "Humanoids Summit confirms Tesla will bring Optimus to its Dec 1-2 event",
+      "date": "2026-11-18",
+      "source_url": "https://www.humanoidsdaily.com/news/humanoids-summit-2026-tesla-optimus-partnership-san-mateo",
+      "note": "Verified; kept in calendar only."
+    },
+    {
+      "title": "Groktimus beta livestream Dec 1; Musk says Optimus will play games in 2027",
+      "date": "2026-12-01",
+      "source_url": "https://www.basenor.com/blogs/news/musk-unveils-groktimus-beta-says-optimus-will-play-games-in-2027",
+      "note": "Verified; optional AI-for-robots item."
+    },
+    {
+      "title": "Optimus V2.5 live UK debut at Battersea Power Station, Dec 5-6",
+      "date": "2026-12-05",
+      "source_url": "https://www.basenor.com/blogs/news/tesla-brings-optimus-v2-5-to-londons-battersea-power-station",
+      "note": "Verified; optional public-appearance item."
+    },
+    {
+      "title": "SpaceX Starbase holiday party features humanoid robot cage fight (REK, EngineAI T800s)",
+      "date": "2026-12-07",
+      "source_url": "https://www.humanoidsdaily.com/news/rek-starbase-spacex-holiday-party-chinese-humanoids-optimus",
+      "note": "Verified; entertainment color, not a SpaceX robotics program."
+    }
+  ]
+}

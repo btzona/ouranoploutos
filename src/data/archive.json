@@ -1,0 +1,2076 @@
+{
+  "metadata": {
+    "title": "Lenny's SpaceX / SPCX archive dossier, Nov 1 - Dec 19, 2026",
+    "archive_start": "2026-11-01",
+    "archive_end": "2026-12-19",
+    "compiled_on": "2026-12-19 (America/Phoenix)",
+    "prepared_for": "Private Blade Runner-style news site for Lenny",
+    "verification": "All items drawn from live web pages, RSS feeds, Wikipedia data pages and public X posts checked on Dec 19, 2026. Summaries are original paraphrases. Launch dates in logs are UTC unless noted.",
+    "counts": {
+      "spcx_stories": 11,
+      "spacex_musk_stories": 13,
+      "tsla_merger_stories": 11,
+      "rocket_stories": 11,
+      "tech_stories": 10,
+      "total_stories": 56,
+      "calendar_items": 27,
+      "launches_completed": 15,
+      "launches_upcoming": 9,
+      "licensed_images": 10
+    }
+  },
+  "spcx_stock": {
+    "what_spcx_is": "SPCX is Space Exploration Technologies Corp. (SpaceX) Class A common stock, listed on Nasdaq (also Nasdaq Texas). IPO priced at $135 on June 11, 2026; first trading day June 12, 2026. It is the SpaceX stock itself, not an ETF. Some third-party fund pages mislabel SPCX as a 'SPAC and New Issue ETF' while showing SpaceX price data (e.g., $132.01 close on Dec 4, 2026, matching SPCX's close), so treat those pages as unreliable.",
+    "identity_sources": [
+      "https://stockanalysis.com/stocks/spcx/",
+      "https://keeptrack.space/deep-dive/can-you-buy-spacex-stock",
+      "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
+    ],
+    "latest_price": {
+      "close": 154.0,
+      "change": 1.59,
+      "change_pct": 1.04,
+      "as_of": "Friday Dec 18, 2026 close (4:00 PM ET / 2:00 PM MST)",
+      "after_hours": 154.59,
+      "day_range": [
+        148.48,
+        156.97
+      ],
+      "volume_dec18": 383641749,
+      "note": "Markets closed Saturday Dec 19; Dec 18 is the latest session.",
+      "source_url": "https://stockanalysis.com/stocks/spcx/history/"
+    },
+    "key_metrics": {
+      "market_cap": "$2.09T",
+      "shares_outstanding": "13.58B",
+      "revenue_ttm": "$32.04B",
+      "net_income_ttm_stockanalysis": "-3.43B",
+      "forward_pe": 49.61,
+      "fifty_two_week_range": [
+        104.83,
+        225.64
+      ],
+      "analyst_consensus": "Buy (42 analysts)",
+      "avg_price_target": 253.03,
+      "ipo_price": 135.0,
+      "last_reported_earnings": "Q3 2026 results, Oct 20, 2026",
+      "next_earnings": "Q4 2026 date not yet announced",
+      "source_url": "https://stockanalysis.com/stocks/spcx/"
+    },
+    "q3_2026_results_context": {
+      "revenue": "$14.58B (+161% YoY)",
+      "net_income": "$4.40B",
+      "adjusted_ebitda": "$8.81B",
+      "segments": {
+        "Super Intelligence (AI)": "$7.56B",
+        "Connectivity (Starlink)": "$5.25B",
+        "Space": "$1.77B"
+      },
+      "starlink_consumer_subscribers": "13.6M",
+      "note": "Reported Oct 20, 2026, before the archive start; included as baseline.",
+      "source_url": "https://www.orbitalpha.cloud/results/spcx-q3-2026"
+    },
+    "performance_since_nov1": {
+      "baseline": "Oct 30, 2026 close $134.72 (last session before Nov 1)",
+      "latest": "Dec 18, 2026 close $154.00",
+      "change_pct_from_oct30_close": 14.31,
+      "change_pct_from_nov2_close": 12.93,
+      "nov30_close": 137.92,
+      "period_intraday_low": {
+        "date": "2026-11-25",
+        "low": 112.93
+      },
+      "period_intraday_high": {
+        "date": "2026-12-18",
+        "high": 156.97
+      },
+      "lowest_close": {
+        "date": "2026-11-05",
+        "close": 123.62
+      },
+      "vs_ipo_price_pct": 14.07,
+      "vs_52w_high_pct": -31.75,
+      "trading_sessions": 34,
+      "calculation_note": "Percentages computed from StockAnalysis daily closes."
+    },
+    "daily_prices": [
+      {
+        "date": "2026-11-02",
+        "open": 137.01,
+        "high": 142.05,
+        "low": 135.72,
+        "close": 136.37,
+        "volume": 90995429
+      },
+      {
+        "date": "2026-11-03",
+        "open": 137.63,
+        "high": 142.74,
+        "low": 137.5,
+        "close": 141.31,
+        "volume": 73241993
+      },
+      {
+        "date": "2026-11-04",
+        "open": 133.24,
+        "high": 140.5,
+        "low": 133.14,
+        "close": 135.92,
+        "volume": 135443382
+      },
+      {
+        "date": "2026-11-05",
+        "open": 131.34,
+        "high": 131.87,
+        "low": 120.39,
+        "close": 123.62,
+        "volume": 171356235
+      },
+      {
+        "date": "2026-11-06",
+        "open": 130.94,
+        "high": 135.32,
+        "low": 128.57,
+        "close": 134.27,
+        "volume": 115494958
+      },
+      {
+        "date": "2026-11-09",
+        "open": 136.51,
+        "high": 143.2,
+        "low": 135.37,
+        "close": 142.07,
+        "volume": 103473158
+      },
+      {
+        "date": "2026-11-10",
+        "open": 139.16,
+        "high": 144.89,
+        "low": 137.65,
+        "close": 143.09,
+        "volume": 82134539
+      },
+      {
+        "date": "2026-11-11",
+        "open": 143.38,
+        "high": 145.16,
+        "low": 138.62,
+        "close": 139.75,
+        "volume": 114209103
+      },
+      {
+        "date": "2026-11-12",
+        "open": 137.85,
+        "high": 147.6,
+        "low": 137.75,
+        "close": 139.94,
+        "volume": 95961810
+      },
+      {
+        "date": "2026-11-13",
+        "open": 140.17,
+        "high": 142.24,
+        "low": 136.64,
+        "close": 139.11,
+        "volume": 78515464
+      },
+      {
+        "date": "2026-11-16",
+        "open": 138.5,
+        "high": 139.98,
+        "low": 135.0,
+        "close": 137.36,
+        "volume": 101662135
+      },
+      {
+        "date": "2026-11-17",
+        "open": 138.55,
+        "high": 142.11,
+        "low": 137.39,
+        "close": 141.7,
+        "volume": 89272745
+      },
+      {
+        "date": "2026-11-18",
+        "open": 143.24,
+        "high": 146.31,
+        "low": 141.22,
+        "close": 143.5,
+        "volume": 86453875
+      },
+      {
+        "date": "2026-11-19",
+        "open": 144.91,
+        "high": 147.29,
+        "low": 135.5,
+        "close": 138.43,
+        "volume": 119613372
+      },
+      {
+        "date": "2026-11-20",
+        "open": 131.93,
+        "high": 133.84,
+        "low": 126.28,
+        "close": 127.79,
+        "volume": 124602664
+      },
+      {
+        "date": "2026-11-23",
+        "open": 140.04,
+        "high": 141.87,
+        "low": 133.1,
+        "close": 133.35,
+        "volume": 96162783
+      },
+      {
+        "date": "2026-11-24",
+        "open": 131.9,
+        "high": 132.5,
+        "low": 123.52,
+        "close": 125.81,
+        "volume": 104030838
+      },
+      {
+        "date": "2026-11-25",
+        "open": 118.47,
+        "high": 128.45,
+        "low": 112.93,
+        "close": 127.44,
+        "volume": 148279916
+      },
+      {
+        "date": "2026-11-27",
+        "open": 131.19,
+        "high": 134.44,
+        "low": 129.1,
+        "close": 133.59,
+        "volume": 51364369
+      },
+      {
+        "date": "2026-11-30",
+        "open": 131.44,
+        "high": 138.5,
+        "low": 130.06,
+        "close": 137.92,
+        "volume": 93963748
+      },
+      {
+        "date": "2026-12-01",
+        "open": 139.2,
+        "high": 140.41,
+        "low": 137.2,
+        "close": 137.5,
+        "volume": 85992574
+      },
+      {
+        "date": "2026-12-02",
+        "open": 135.25,
+        "high": 140.28,
+        "low": 135.25,
+        "close": 139.87,
+        "volume": 58239806
+      },
+      {
+        "date": "2026-12-03",
+        "open": 138.41,
+        "high": 140.76,
+        "low": 137.71,
+        "close": 138.74,
+        "volume": 68760778
+      },
+      {
+        "date": "2026-12-04",
+        "open": 136.11,
+        "high": 137.68,
+        "low": 130.69,
+        "close": 132.01,
+        "volume": 71974552
+      },
+      {
+        "date": "2026-12-07",
+        "open": 131.66,
+        "high": 132.72,
+        "low": 126.88,
+        "close": 128.2,
+        "volume": 84815413
+      },
+      {
+        "date": "2026-12-08",
+        "open": 128.47,
+        "high": 135.65,
+        "low": 127.98,
+        "close": 135.13,
+        "volume": 80361702
+      },
+      {
+        "date": "2026-12-09",
+        "open": 132.72,
+        "high": 139.34,
+        "low": 130.78,
+        "close": 137.98,
+        "volume": 119593005
+      },
+      {
+        "date": "2026-12-10",
+        "open": 138.6,
+        "high": 143.29,
+        "low": 137.38,
+        "close": 139.22,
+        "volume": 94417565
+      },
+      {
+        "date": "2026-12-11",
+        "open": 138.67,
+        "high": 146.9,
+        "low": 136.6,
+        "close": 144.76,
+        "volume": 220859816
+      },
+      {
+        "date": "2026-12-14",
+        "open": 144.79,
+        "high": 148.83,
+        "low": 143.79,
+        "close": 146.95,
+        "volume": 109517628
+      },
+      {
+        "date": "2026-12-15",
+        "open": 146.98,
+        "high": 150.38,
+        "low": 145.8,
+        "close": 149.25,
+        "volume": 105890738
+      },
+      {
+        "date": "2026-12-16",
+        "open": 150.58,
+        "high": 151.0,
+        "low": 144.33,
+        "close": 147.21,
+        "volume": 122489150
+      },
+      {
+        "date": "2026-12-17",
+        "open": 148.56,
+        "high": 152.71,
+        "low": 145.71,
+        "close": 152.41,
+        "volume": 114062097
+      },
+      {
+        "date": "2026-12-18",
+        "open": 151.58,
+        "high": 156.97,
+        "low": 148.48,
+        "close": 154.0,
+        "volume": 383641749
+      }
+    ],
+    "tsla_context": {
+      "dec18_close": 393.33,
+      "dec18_change_pct": 4.6,
+      "oct30_close": 399.81,
+      "dec7_close": 368.12,
+      "dec7_change_pct": -10.36,
+      "source_url": "https://stockanalysis.com/stocks/tsla/history/"
+    },
+    "stories": [
+      {
+        "id": "spcx-01",
+        "title": "Midterm shock: SPCX slides as Democrats sweep Congress",
+        "date": "2026-11-05",
+        "category": "SPCX Stock",
+        "summary_original": "After Democrats won both chambers of Congress in the November 3 midterms, SPCX fell 3.81% on Nov 4 and another 9.05% on Nov 5, closing at $123.62. Reuters tied the slide to worries that the new Congress and incoming state leaders could slow data-center buildouts and complicate a SpaceX-Tesla merger.",
+        "why_it_matters": "It set the low end of the November range and showed how exposed the stock is to policy risk around AI data centers.",
+        "source_name": "Reuters; price data StockAnalysis",
+        "source_url": "https://www.reuters.com/business/media-telecom/spacex-tesla-extend-losses-midterm-results-cloud-data-center-merger-outlook-2026-11-05/",
+        "tags": [
+          "SPCX",
+          "midterms",
+          "data centers",
+          "politics"
+        ],
+        "supporting_sources": [
+          "https://m.economictimes.com/markets/us-stocks/news/spacex-tesla-extend-losses-as-midterm-results-cloud-data-center-merger-outlook/articleshow/135590387.cms",
+          "https://www.teslarati.com/musk-tesla-tsla-spacex-spcx-decline-after-democratic-midterm-sweep/",
+          "https://stockanalysis.com/stocks/spcx/history/"
+        ],
+        "url_note": "Reuters URL returned HTTP 401 to curl on Dec 19 (access restriction); the Economic Times syndicated copy of the Reuters story returned 200."
+      },
+      {
+        "id": "spcx-02",
+        "title": "Musk says U.S. government work will drop below 10% of SpaceX revenue",
+        "date": "2026-11-06",
+        "category": "SPCX Stock",
+        "summary_original": "Musk said SpaceX expects U.S. government work to fall below 10% of revenue this quarter and toward 5% next year, as AI computing deals such as Anthropic's overtake NASA and Pentagon contracts. A separate Yahoo Finance headline the same day carried his offer to cancel unwanted SpaceX contracts.",
+        "why_it_matters": "Frames the bull case that commercial Starlink and AI compute, not federal contracts, drive the valuation.",
+        "source_name": "Bloomberg",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-11-06/spacex-to-get-under-10-of-revenue-from-us-government-musk-says",
+        "tags": [
+          "SPCX",
+          "government revenue",
+          "Musk"
+        ],
+        "supporting_sources": [
+          "https://www.orbitalpha.cloud/articles/spacex-government-revenue-under-10-percent-musk"
+        ]
+      },
+      {
+        "id": "spcx-03",
+        "title": "Anthropic IPO hangover and an HSBC merger warning hit SPCX",
+        "date": "2026-11-20",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed down 7.69% at $127.79 on Nov 20, in the same stretch Anthropic began trading (Anthropic IPO'd Nov 19). The Motley Fool linked the drop to worries that SpaceX might overpay for Tesla: HSBC's Michael Tyndall suggested SpaceX could end up paying about $507 per Tesla share.",
+        "why_it_matters": "Shows the market treating merger terms as a risk to SpaceX holders, not just a catalyst.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/investing/2026/11/20/why-spacex-stock-dropped-after-the-anthropic-ipo/",
+        "tags": [
+          "SPCX",
+          "Anthropic",
+          "merger",
+          "HSBC"
+        ],
+        "supporting_sources": [
+          "https://www.fool.com/investing/2026/11/19/why-spacex-stock-is-down-today/"
+        ]
+      },
+      {
+        "id": "spcx-04",
+        "title": "SpaceX sells $32 billion of chip-backed debt at junk-like yields",
+        "date": "2026-11-19",
+        "category": "SPCX Stock",
+        "summary_original": "On Nov. 19 SpaceX sold $32 billion of debt to buy Nvidia chips, structured through a trust that leases the chips to SpaceX, with most of it priced at an 8.259% yield versus about 5.95% for the average high-grade bond. The Motley Fool noted SpaceX spent $48.1 billion on capex in the first nine months of 2026 and guides $35-40 billion for Q4 alone.",
+        "why_it_matters": "The cost of funding the AI buildout is a core valuation debate for SPCX.",
+        "source_name": "The Motley Fool (published Dec 19, 2026)",
+        "source_url": "https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/",
+        "tags": [
+          "SPCX",
+          "debt",
+          "Nvidia",
+          "capex",
+          "AI compute"
+        ]
+      },
+      {
+        "id": "spcx-05",
+        "title": "Musk pledges SpaceX shares for U.S. children, every year",
+        "date": "2026-11-27",
+        "category": "SPCX Stock",
+        "summary_original": "SpaceX said on Nov 25 it will donate one newly issued Class A share to every active Trump Account, with Musk matching it personally; on Thanksgiving Musk added that he will donate another SpaceX share to all kids in America every year. Teslarati estimated the first round at about 142 million shares worth roughly $18.1 billion including Shotwell's pledge.",
+        "why_it_matters": "Creates a new, recurring shareholder base and raises dilution and supply questions.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/elon-musk-gift-spacex-share-kid/",
+        "tags": [
+          "SPCX",
+          "Trump Accounts",
+          "share gift",
+          "Musk"
+        ]
+      },
+      {
+        "id": "spcx-06",
+        "title": "Merger talks collapse: TSLA drops 10%, SPCX holds up",
+        "date": "2026-12-07",
+        "category": "SPCX Stock",
+        "summary_original": "Tesla disclosed in an 8-K that the special committees ended merger talks over terms including valuation. Tesla fell 10.36% to $368.12 that day; SPCX closed at $128.20 on Dec 7, down 2.89%.",
+        "why_it_matters": "Removed the merger premium from TSLA while SPCX traded more on its own lockup and launch catalysts.",
+        "source_name": "Electrek; price data StockAnalysis",
+        "source_url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+        "tags": [
+          "SPCX",
+          "TSLA",
+          "merger",
+          "8-K"
+        ]
+      },
+      {
+        "id": "spcx-07",
+        "title": "Final 180-day lockup release: up to 797.6 million shares, and SPCX rises 5.4%",
+        "date": "2026-12-08",
+        "category": "SPCX Stock",
+        "summary_original": "The last tranche of SpaceX's 180-day IPO lockup ended Dec 8, freeing up to 797.6 million shares. SPCX closed at $135.13, up 5.40%, back around its $135 IPO price, a day after the merger talks ended.",
+        "why_it_matters": "The feared unlock selloff did not materialize on the day, and it cleared the biggest scheduled supply event of the archive window.",
+        "source_name": "TipRanks; Orbit Alpha lockup calendar; StockAnalysis",
+        "source_url": "https://www.tipranks.com/news/why-spacex-stock-spcx-is-rising-ahead-of-final-180-day-lockup-expiration-today",
+        "tags": [
+          "SPCX",
+          "lockup",
+          "unlock"
+        ],
+        "supporting_sources": [
+          "https://www.orbitalpha.cloud/spacex-stock/lockup-calendar",
+          "https://anytopic.org/en/spacex-lockup-expiration-schedule/"
+        ]
+      },
+      {
+        "id": "spcx-08",
+        "title": "Citi reiterates Buy, $280 target, cites accelerating Starship cadence",
+        "date": "2026-12-18",
+        "category": "SPCX Stock",
+        "summary_original": "Citi reiterated a Buy rating and $280 target ahead of Flight 16, saying Starship test cadence is accelerating and pointing to the first orbital AI satellite expected in the second half of 2027. Stocktwits noted SPCX gained 6.4% that week.",
+        "why_it_matters": "Analyst framing of Flight 16 and 2027 cadence as the next leg of the story.",
+        "source_name": "Stocktwits",
+        "source_url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-clocks-gains-this-week-citi-points-to-quickening-starship-cadence-before-flight-16-and-a-20-year-competitive-lead/cNdIQLtRa5H",
+        "tags": [
+          "SPCX",
+          "Citi",
+          "analyst",
+          "Starship"
+        ]
+      },
+      {
+        "id": "spcx-09",
+        "title": "Goldman waiver lets Musk donate locked shares to kids; monthly gifts pledged",
+        "date": "2026-12-17",
+        "category": "SPCX Stock",
+        "summary_original": "SpaceX said Goldman Sachs, the lock-up release agent, waived Musk's 366-day lock-up solely for charitable transfers to children's Trump Accounts, effective Dec 18. Musk posted that SpaceX and he will donate incremental shares every month as more parents activate accounts. The waiver does not allow Musk to sell on the open market.",
+        "why_it_matters": "Changes the timing of the share gift but not the tradable float from Musk before June 2027.",
+        "source_name": "TheStreet; Reuters headline via Google News",
+        "source_url": "https://www.thestreet.com/investing/stocks/elon-musks-spacex-stock-giveaway-just-hit-a-new-twist",
+        "tags": [
+          "SPCX",
+          "lockup waiver",
+          "Trump Accounts",
+          "Musk"
+        ]
+      },
+      {
+        "id": "spcx-10",
+        "title": "SPCX closes at $154.00 ahead of Sunday's dual-catch attempt",
+        "date": "2026-12-18",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed Friday Dec 18 at $154.00, up 1.04%, on about 383.6 million shares, more than three times Thursday's volume, on quarterly options expiry and index rebalance day. FinanceFeeds framed Sunday's Starship Flight 16 dual catch as the next stock catalyst, with Monday Dec 21 the first session after it.",
+        "why_it_matters": "Latest verified close and the setup going into the weekend launch.",
+        "source_name": "FinanceFeeds; StockAnalysis history",
+        "source_url": "https://financefeeds.com/spacex-spcx-stock-154-saturday-starship-dual-catch-attempt-before-monday-bull-170-bear-144/",
+        "tags": [
+          "SPCX",
+          "price",
+          "Flight 16"
+        ],
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/history/"
+        ]
+      },
+      {
+        "id": "spcx-11",
+        "title": "Musk denies report of SpaceX-Broadcom in-house AI chip",
+        "date": "2026-12-17",
+        "category": "SPCX Stock",
+        "summary_original": "Musk replied 'Not true' on X to a Reuters report, citing unnamed sources, that SpaceX and Broadcom planned to co-design an in-house AI chip.",
+        "why_it_matters": "Chip supply is central to the AI-compute revenue story priced into SPCX.",
+        "source_name": "Benzinga via Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html",
+        "tags": [
+          "SPCX",
+          "Broadcom",
+          "AI chip",
+          "Musk"
+        ],
+        "status": "denied by Musk"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "date": "2026-11-03",
+      "event": "U.S. midterm elections; Democrats win both chambers",
+      "type": "macro/politics",
+      "status": "past",
+      "source_url": "https://www.teslarati.com/musk-tesla-tsla-spacex-spcx-decline-after-democratic-midterm-sweep/"
+    },
+    {
+      "date": "2026-11-13/14",
+      "event": "Starship Flight 15: first ship catch from orbit (Nov 14)",
+      "type": "launch",
+      "status": "past",
+      "source_url": "https://www.teslarati.com/spacex-catches-starship-first/"
+    },
+    {
+      "date": "2026-11-19",
+      "event": "SpaceX sells $32B chip-backed debt; Anthropic IPO debut",
+      "type": "financing/market",
+      "status": "past",
+      "source_url": "https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/"
+    },
+    {
+      "date": "2026-11-25",
+      "event": "FCC authorizes up to 1 million Starmind satellites; SpaceX announces Trump Accounts share gift",
+      "type": "regulatory/corporate",
+      "status": "past",
+      "source_url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "FCC comment deadline on Grain 800 MHz spectrum transfer (WT Docket 26-313)",
+      "type": "regulatory",
+      "status": "past",
+      "source_url": "https://www.teslarati.com/spacex-fcc-verizon-att-approved/"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Tesla annual shareholder meeting; no merger agreement",
+      "type": "shareholder",
+      "status": "past",
+      "source_url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Tesla and SpaceX terminate merger talks (8-K filings)",
+      "type": "corporate",
+      "status": "past",
+      "source_url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Final 180-day IPO lockup release: up to 797.6M shares; FCC opposition deadline for spectrum transfer",
+      "type": "lockup/regulatory",
+      "status": "past",
+      "source_url": "https://www.orbitalpha.cloud/spacex-stock/lockup-calendar"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Cochise County 7-2 approval of SpaceX data center permit",
+      "type": "regulatory/local",
+      "status": "past",
+      "source_url": "https://www.azcentral.com/story/news/environment/2026/12/09/cochise-county-vote-spacex-colossus/93134289007/"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "FAA license issued for Starship Flight 16 (per NASASpaceflight)",
+      "type": "regulatory",
+      "status": "past",
+      "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Goldman lock-up waiver effective for Musk's charitable share donations; quarterly options expiry",
+      "type": "lockup/market",
+      "status": "past",
+      "source_url": "https://www.thestreet.com/investing/stocks/elon-musks-spacex-stock-giveaway-just-hit-a-new-twist"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Starship Flight 16 targeted, dual catch attempt; Falcon 9 Starlink 15-21",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "First trading session after Flight 16 (if it flies Sunday)",
+      "type": "market",
+      "status": "upcoming",
+      "source_url": "https://financefeeds.com/spacex-spcx-stock-154-saturday-starship-dual-catch-attempt-before-monday-bull-170-bear-144/"
+    },
+    {
+      "date": "2026-12-21/22",
+      "event": "Starship Flight 16 backup dates",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Musk said Treasury will 'most likely' distribute SpaceX shares to kids' Trump Accounts on Tuesday Dec 22 (not confirmed by SpaceX or Treasury)",
+      "type": "share distribution",
+      "status": "tentative",
+      "source_url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Falcon 9 Starlink 15-19; November PCE and Q3 GDP data",
+      "type": "launch/macro",
+      "status": "upcoming",
+      "source_url": "https://financefeeds.com/spacex-spcx-stock-154-saturday-starship-dual-catch-attempt-before-monday-bull-170-bear-144/"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "U.S. markets close early at 1:00 p.m. ET",
+      "type": "market",
+      "status": "upcoming",
+      "source_url": "https://financefeeds.com/spacex-spcx-stock-154-saturday-starship-dual-catch-attempt-before-monday-bull-170-bear-144/"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Falcon 9 USSF-494 (01:48 UTC)",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+    },
+    {
+      "date": "2027-01-03",
+      "event": "New Congress seated; Falcon 9 NROL-195 (TBC)",
+      "type": "politics/launch",
+      "status": "upcoming",
+      "source_url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "Earliest Starship Flight 16 retry if it misses Dec 20-22",
+      "type": "launch",
+      "status": "contingent",
+      "source_url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+    },
+    {
+      "date": "2027-01",
+      "event": "First Starship launch from Florida (Flight 17) targeted for January, no firm date; Falcon Heavy Griffin Mission 1 planned late January",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
+    },
+    {
+      "date": "TBD (Q4 2026 results)",
+      "event": "SpaceX Q4 2026 earnings date not yet announced; second full trading day after results releases up to 351.9M extended-lockup shares",
+      "type": "earnings/lockup",
+      "status": "date not announced",
+      "source_url": "https://anytopic.org/en/spacex-lockup-expiration-schedule/"
+    },
+    {
+      "date": "2027",
+      "event": "Starlink Mobile terrestrial 5G deployment across tens of thousands of U.S. sites scheduled to begin",
+      "type": "telecom",
+      "status": "upcoming",
+      "source_url": "https://www.teslarati.com/spacex-moves-challenge-att-verizon-qualcomm-powered-5g/"
+    },
+    {
+      "date": "2027-03-18",
+      "event": "Extended lockup release (day 280): up to 176.0M shares",
+      "type": "lockup",
+      "status": "upcoming",
+      "source_url": "https://www.orbitalpha.cloud/spacex-stock/lockup-calendar"
+    },
+    {
+      "date": "2027-05-17",
+      "event": "Extended lockup release (day 340): up to 176.0M shares",
+      "type": "lockup",
+      "status": "upcoming",
+      "source_url": "https://www.orbitalpha.cloud/spacex-stock/lockup-calendar"
+    },
+    {
+      "date": "2027-06-12",
+      "event": "Day 366: Musk's lock-up ends (first trading day he could sell: June 14, 2027 per Orbit Alpha); Musk's matching share gift to kids due around then",
+      "type": "lockup",
+      "status": "upcoming",
+      "source_url": "https://www.orbitalpha.cloud/spacex-stock/lockup-calendar"
+    },
+    {
+      "date": "2027-Q3",
+      "event": "Musk expects first Starmind orbital data-center satellites to launch",
+      "type": "tech milestone",
+      "status": "planned",
+      "source_url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+    }
+  ],
+  "stories": {
+    "spcx_stock": [
+      {
+        "id": "spcx-01",
+        "title": "Midterm shock: SPCX slides as Democrats sweep Congress",
+        "date": "2026-11-05",
+        "category": "SPCX Stock",
+        "summary_original": "After Democrats won both chambers of Congress in the November 3 midterms, SPCX fell 3.81% on Nov 4 and another 9.05% on Nov 5, closing at $123.62. Reuters tied the slide to worries that the new Congress and incoming state leaders could slow data-center buildouts and complicate a SpaceX-Tesla merger.",
+        "why_it_matters": "It set the low end of the November range and showed how exposed the stock is to policy risk around AI data centers.",
+        "source_name": "Reuters; price data StockAnalysis",
+        "source_url": "https://www.reuters.com/business/media-telecom/spacex-tesla-extend-losses-midterm-results-cloud-data-center-merger-outlook-2026-11-05/",
+        "tags": [
+          "SPCX",
+          "midterms",
+          "data centers",
+          "politics"
+        ],
+        "supporting_sources": [
+          "https://m.economictimes.com/markets/us-stocks/news/spacex-tesla-extend-losses-as-midterm-results-cloud-data-center-merger-outlook/articleshow/135590387.cms",
+          "https://www.teslarati.com/musk-tesla-tsla-spacex-spcx-decline-after-democratic-midterm-sweep/",
+          "https://stockanalysis.com/stocks/spcx/history/"
+        ],
+        "url_note": "Reuters URL returned HTTP 401 to curl on Dec 19 (access restriction); the Economic Times syndicated copy of the Reuters story returned 200."
+      },
+      {
+        "id": "spcx-02",
+        "title": "Musk says U.S. government work will drop below 10% of SpaceX revenue",
+        "date": "2026-11-06",
+        "category": "SPCX Stock",
+        "summary_original": "Musk said SpaceX expects U.S. government work to fall below 10% of revenue this quarter and toward 5% next year, as AI computing deals such as Anthropic's overtake NASA and Pentagon contracts. A separate Yahoo Finance headline the same day carried his offer to cancel unwanted SpaceX contracts.",
+        "why_it_matters": "Frames the bull case that commercial Starlink and AI compute, not federal contracts, drive the valuation.",
+        "source_name": "Bloomberg",
+        "source_url": "https://www.bloomberg.com/news/articles/2026-11-06/spacex-to-get-under-10-of-revenue-from-us-government-musk-says",
+        "tags": [
+          "SPCX",
+          "government revenue",
+          "Musk"
+        ],
+        "supporting_sources": [
+          "https://www.orbitalpha.cloud/articles/spacex-government-revenue-under-10-percent-musk"
+        ]
+      },
+      {
+        "id": "spcx-03",
+        "title": "Anthropic IPO hangover and an HSBC merger warning hit SPCX",
+        "date": "2026-11-20",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed down 7.69% at $127.79 on Nov 20, in the same stretch Anthropic began trading (Anthropic IPO'd Nov 19). The Motley Fool linked the drop to worries that SpaceX might overpay for Tesla: HSBC's Michael Tyndall suggested SpaceX could end up paying about $507 per Tesla share.",
+        "why_it_matters": "Shows the market treating merger terms as a risk to SpaceX holders, not just a catalyst.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/investing/2026/11/20/why-spacex-stock-dropped-after-the-anthropic-ipo/",
+        "tags": [
+          "SPCX",
+          "Anthropic",
+          "merger",
+          "HSBC"
+        ],
+        "supporting_sources": [
+          "https://www.fool.com/investing/2026/11/19/why-spacex-stock-is-down-today/"
+        ]
+      },
+      {
+        "id": "spcx-04",
+        "title": "SpaceX sells $32 billion of chip-backed debt at junk-like yields",
+        "date": "2026-11-19",
+        "category": "SPCX Stock",
+        "summary_original": "On Nov. 19 SpaceX sold $32 billion of debt to buy Nvidia chips, structured through a trust that leases the chips to SpaceX, with most of it priced at an 8.259% yield versus about 5.95% for the average high-grade bond. The Motley Fool noted SpaceX spent $48.1 billion on capex in the first nine months of 2026 and guides $35-40 billion for Q4 alone.",
+        "why_it_matters": "The cost of funding the AI buildout is a core valuation debate for SPCX.",
+        "source_name": "The Motley Fool (published Dec 19, 2026)",
+        "source_url": "https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/",
+        "tags": [
+          "SPCX",
+          "debt",
+          "Nvidia",
+          "capex",
+          "AI compute"
+        ]
+      },
+      {
+        "id": "spcx-05",
+        "title": "Musk pledges SpaceX shares for U.S. children, every year",
+        "date": "2026-11-27",
+        "category": "SPCX Stock",
+        "summary_original": "SpaceX said on Nov 25 it will donate one newly issued Class A share to every active Trump Account, with Musk matching it personally; on Thanksgiving Musk added that he will donate another SpaceX share to all kids in America every year. Teslarati estimated the first round at about 142 million shares worth roughly $18.1 billion including Shotwell's pledge.",
+        "why_it_matters": "Creates a new, recurring shareholder base and raises dilution and supply questions.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/elon-musk-gift-spacex-share-kid/",
+        "tags": [
+          "SPCX",
+          "Trump Accounts",
+          "share gift",
+          "Musk"
+        ]
+      },
+      {
+        "id": "spcx-06",
+        "title": "Merger talks collapse: TSLA drops 10%, SPCX holds up",
+        "date": "2026-12-07",
+        "category": "SPCX Stock",
+        "summary_original": "Tesla disclosed in an 8-K that the special committees ended merger talks over terms including valuation. Tesla fell 10.36% to $368.12 that day; SPCX closed at $128.20 on Dec 7, down 2.89%.",
+        "why_it_matters": "Removed the merger premium from TSLA while SPCX traded more on its own lockup and launch catalysts.",
+        "source_name": "Electrek; price data StockAnalysis",
+        "source_url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+        "tags": [
+          "SPCX",
+          "TSLA",
+          "merger",
+          "8-K"
+        ]
+      },
+      {
+        "id": "spcx-07",
+        "title": "Final 180-day lockup release: up to 797.6 million shares, and SPCX rises 5.4%",
+        "date": "2026-12-08",
+        "category": "SPCX Stock",
+        "summary_original": "The last tranche of SpaceX's 180-day IPO lockup ended Dec 8, freeing up to 797.6 million shares. SPCX closed at $135.13, up 5.40%, back around its $135 IPO price, a day after the merger talks ended.",
+        "why_it_matters": "The feared unlock selloff did not materialize on the day, and it cleared the biggest scheduled supply event of the archive window.",
+        "source_name": "TipRanks; Orbit Alpha lockup calendar; StockAnalysis",
+        "source_url": "https://www.tipranks.com/news/why-spacex-stock-spcx-is-rising-ahead-of-final-180-day-lockup-expiration-today",
+        "tags": [
+          "SPCX",
+          "lockup",
+          "unlock"
+        ],
+        "supporting_sources": [
+          "https://www.orbitalpha.cloud/spacex-stock/lockup-calendar",
+          "https://anytopic.org/en/spacex-lockup-expiration-schedule/"
+        ]
+      },
+      {
+        "id": "spcx-08",
+        "title": "Citi reiterates Buy, $280 target, cites accelerating Starship cadence",
+        "date": "2026-12-18",
+        "category": "SPCX Stock",
+        "summary_original": "Citi reiterated a Buy rating and $280 target ahead of Flight 16, saying Starship test cadence is accelerating and pointing to the first orbital AI satellite expected in the second half of 2027. Stocktwits noted SPCX gained 6.4% that week.",
+        "why_it_matters": "Analyst framing of Flight 16 and 2027 cadence as the next leg of the story.",
+        "source_name": "Stocktwits",
+        "source_url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-clocks-gains-this-week-citi-points-to-quickening-starship-cadence-before-flight-16-and-a-20-year-competitive-lead/cNdIQLtRa5H",
+        "tags": [
+          "SPCX",
+          "Citi",
+          "analyst",
+          "Starship"
+        ]
+      },
+      {
+        "id": "spcx-09",
+        "title": "Goldman waiver lets Musk donate locked shares to kids; monthly gifts pledged",
+        "date": "2026-12-17",
+        "category": "SPCX Stock",
+        "summary_original": "SpaceX said Goldman Sachs, the lock-up release agent, waived Musk's 366-day lock-up solely for charitable transfers to children's Trump Accounts, effective Dec 18. Musk posted that SpaceX and he will donate incremental shares every month as more parents activate accounts. The waiver does not allow Musk to sell on the open market.",
+        "why_it_matters": "Changes the timing of the share gift but not the tradable float from Musk before June 2027.",
+        "source_name": "TheStreet; Reuters headline via Google News",
+        "source_url": "https://www.thestreet.com/investing/stocks/elon-musks-spacex-stock-giveaway-just-hit-a-new-twist",
+        "tags": [
+          "SPCX",
+          "lockup waiver",
+          "Trump Accounts",
+          "Musk"
+        ]
+      },
+      {
+        "id": "spcx-10",
+        "title": "SPCX closes at $154.00 ahead of Sunday's dual-catch attempt",
+        "date": "2026-12-18",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed Friday Dec 18 at $154.00, up 1.04%, on about 383.6 million shares, more than three times Thursday's volume, on quarterly options expiry and index rebalance day. FinanceFeeds framed Sunday's Starship Flight 16 dual catch as the next stock catalyst, with Monday Dec 21 the first session after it.",
+        "why_it_matters": "Latest verified close and the setup going into the weekend launch.",
+        "source_name": "FinanceFeeds; StockAnalysis history",
+        "source_url": "https://financefeeds.com/spacex-spcx-stock-154-saturday-starship-dual-catch-attempt-before-monday-bull-170-bear-144/",
+        "tags": [
+          "SPCX",
+          "price",
+          "Flight 16"
+        ],
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/history/"
+        ]
+      },
+      {
+        "id": "spcx-11",
+        "title": "Musk denies report of SpaceX-Broadcom in-house AI chip",
+        "date": "2026-12-17",
+        "category": "SPCX Stock",
+        "summary_original": "Musk replied 'Not true' on X to a Reuters report, citing unnamed sources, that SpaceX and Broadcom planned to co-design an in-house AI chip.",
+        "why_it_matters": "Chip supply is central to the AI-compute revenue story priced into SPCX.",
+        "source_name": "Benzinga via Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html",
+        "tags": [
+          "SPCX",
+          "Broadcom",
+          "AI chip",
+          "Musk"
+        ],
+        "status": "denied by Musk"
+      }
+    ],
+    "spacex_musk_moves": [
+      {
+        "id": "musk-01",
+        "title": "SpaceX picks Qualcomm to build Starlink Mobile's terrestrial 5G network",
+        "date": "2026-11-04",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "SpaceX selected Qualcomm to supply radios, baseband units and software for Starlink Mobile's planned nationwide terrestrial 5G network; deployment across tens of thousands of U.S. cell sites is scheduled to start in 2027.",
+        "why_it_matters": "Marks SpaceX's push from satellite broadband toward being a full U.S. mobile carrier.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-moves-challenge-att-verizon-qualcomm-powered-5g/",
+        "tags": [
+          "Starlink Mobile",
+          "Qualcomm",
+          "5G",
+          "telecom"
+        ]
+      },
+      {
+        "id": "musk-02",
+        "title": "NASA names SpaceX among eight CLPS 2 lunar delivery providers",
+        "date": "2026-11-07",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "NASA selected eight companies, including SpaceX and Blue Origin, for CLPS 2, a 10-year multiple-award contract with a combined maximum value of $10 billion for lunar surface deliveries supporting a Moon Base.",
+        "why_it_matters": "Keeps SpaceX inside NASA's lunar cargo pipeline alongside Starship HLS.",
+        "source_name": "NASA",
+        "source_url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+        "tags": [
+          "NASA",
+          "Moon Base",
+          "CLPS",
+          "contracts"
+        ]
+      },
+      {
+        "id": "musk-03",
+        "title": "Anthropic compute deal scrutiny: Musk says the termination clause 'works both ways'",
+        "date": "2026-11-08",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "After Chamath Palihapitiya argued SpaceX could use a 90-day termination clause to reprice its Anthropic compute contract higher, Musk replied that if compute becomes plentiful and cheap, SpaceX revenue will drop.",
+        "why_it_matters": "Anthropic is SpaceX's biggest AI customer; renewal risk is a key SPCX debate.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacexs-anthropic-deal-has-a-catch-and-elon-musk-just-addressed-it/",
+        "tags": [
+          "Anthropic",
+          "AI compute",
+          "Colossus"
+        ]
+      },
+      {
+        "id": "musk-04",
+        "title": "SpaceX puts a ~$50B price on its Arizona supercompute campus",
+        "date": "2026-11-12",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "SpaceX said it is pursuing a roughly $50 billion supercompute campus in Cochise County, Arizona, planned for up to 6 GW in four phases; together with a planned $24 billion Starbase gas plant and supercomputer site, planned investment tops $74 billion.",
+        "why_it_matters": "Ground compute buildout ahead of orbital compute.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-arizona-supercomputer-tombstone/",
+        "tags": [
+          "data centers",
+          "Arizona",
+          "AI compute",
+          "energy"
+        ]
+      },
+      {
+        "id": "musk-05",
+        "title": "FCC authorizes up to 1 million 'Starmind' orbital data-center satellites",
+        "date": "2026-11-25",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "The FCC authorized SpaceX to build and operate a constellation of up to 1 million Starmind satellites for data centers in space, requiring first deployment by Nov 25, 2033 and full deployment by Nov 25, 2040. Musk has said he expects first launches in Q3 2027.",
+        "why_it_matters": "Regulatory green light for the orbital-compute thesis behind much of the valuation.",
+        "source_name": "Spaceflight Now",
+        "source_url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
+        "tags": [
+          "FCC",
+          "Starmind",
+          "orbital data centers"
+        ]
+      },
+      {
+        "id": "musk-06",
+        "title": "SpaceX gives up ~$738M in BEAD subsidies but keeps its rural commitments",
+        "date": "2026-11-25",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "NTIA said SpaceX will serve every location it won under the BEAD broadband program at no cost to the program, giving up roughly $738 million in subsidies (Telecompetitor cited about $636 million).",
+        "why_it_matters": "Starlink trades subsidy compliance for fewer strings in rural broadband.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
+        "tags": [
+          "Starlink",
+          "BEAD",
+          "NTIA"
+        ]
+      },
+      {
+        "id": "musk-07",
+        "title": "Google wants more SpaceX compute, Musk says, amid Anthropic renewal questions",
+        "date": "2026-11-28",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "Musk wrote that Google has expressed interest in renting more compute from SpaceX. Teslarati cited Reuters that Google pays SpaceX $920 million a month for roughly 110,000 Nvidia GPUs under a deal running October 2026 through June 2029.",
+        "why_it_matters": "Customer diversification matters if Anthropic scales back.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/",
+        "tags": [
+          "Google",
+          "AI compute",
+          "Anthropic"
+        ]
+      },
+      {
+        "id": "musk-08",
+        "title": "SpaceX denies Washington Post report that Iran used Starlink against U.S. forces",
+        "date": "2026-11-28",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "The Washington Post reported on Nov 28 that Iran used Starlink in attacks against U.S. forces. SpaceX called the report 'patently false'. Reuters noted the Washington Post stands by its reporting, and the Pentagon said it was not aware of a report to the defense secretary on alleged Iranian Starlink use. Military.com reported Trump said 'It's possible' when asked.",
+        "why_it_matters": "National-security scrutiny of Starlink spilled into investor sentiment.",
+        "source_name": "Reuters; Al Jazeera (AFP/Reuters)",
+        "source_url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
+        "tags": [
+          "Starlink",
+          "Iran",
+          "geopolitics"
+        ],
+        "supporting_sources": [
+          "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+          "https://www.military.com/spacex-denies-iran-used-starlink-against-us-troops-but-pentagon-has-denied-only-a-classified-report"
+        ],
+        "status": "disputed"
+      },
+      {
+        "id": "musk-09",
+        "title": "NVIDIA and SpaceX unveil Kyber Galaxy orbital compute platform",
+        "date": "2026-12-01",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "At GTC Washington, NVIDIA announced NVIDIA Space Computing with Kyber Galaxy, co-designed with SpaceX: 72 Rubin GPUs and 36 Vera CPUs in a space-qualified design one-third the size of the terrestrial system, solar-powered and radiatively cooled.",
+        "why_it_matters": "Hardware roadmap for Starmind orbital data centers.",
+        "source_name": "NVIDIA Newsroom",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+        "tags": [
+          "Nvidia",
+          "Kyber Galaxy",
+          "orbital compute"
+        ]
+      },
+      {
+        "id": "musk-10",
+        "title": "Shotwell: Starlink 'was being misused in the kill chain'",
+        "date": "2026-12-06",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "At the Reagan National Defense Forum, SpaceX president Gwynne Shotwell said Starlink is a civil commercial network that should not be used in the kill chain and had been misused, and that military traffic should move to the government-owned Starshield network, now called the Space Data Network.",
+        "why_it_matters": "Clarifies the line between commercial Starlink and military Starshield.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
+        "tags": [
+          "Starlink",
+          "Starshield",
+          "defense"
+        ]
+      },
+      {
+        "id": "musk-11",
+        "title": "New York Times sues SpaceX's AI unit (SpaceXSI) over copyright",
+        "date": "2026-12-08",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "The New York Times sued SpaceX's AI unit, SpaceX Super Intelligence, for copyright infringement over AI training, alleging Grok recites content verbatim.",
+        "why_it_matters": "Legal overhang on the AI segment that produced the largest share of Q3 revenue.",
+        "source_name": "Teslarati; Reuters headline via Google News",
+        "source_url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+        "tags": [
+          "SpaceXSI",
+          "Grok",
+          "lawsuit",
+          "copyright"
+        ]
+      },
+      {
+        "id": "musk-12",
+        "title": "Cochise County approves SpaceX 6 GW data center permit, 7-2",
+        "date": "2026-12-09",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "Cochise County planning and zoning commissioners voted 7-2 late Dec 9 to grant a special use authorization for SpaceX's 6-gigawatt hyperscale data center, with conditions including net zero water use.",
+        "why_it_matters": "Local approval unlocks the next step for the Arizona campus.",
+        "source_name": "Arizona Republic (azcentral)",
+        "source_url": "https://www.azcentral.com/story/news/environment/2026/12/09/cochise-county-vote-spacex-colossus/93134289007/",
+        "tags": [
+          "Arizona",
+          "data center",
+          "energy"
+        ]
+      },
+      {
+        "id": "musk-13",
+        "title": "Syria grants SpaceX a Starlink license",
+        "date": "2026-12-15",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "Syrian state media reported that Syria granted SpaceX a license to provide Starlink internet services nationwide.",
+        "why_it_matters": "Continued international expansion of Starlink.",
+        "source_name": "Reuters; SANA (Syrian state media)",
+        "source_url": "https://www.reuters.com/technology/syria-grants-musks-spacex-licence-provide-starlink-internet-services-state-media-2026-12-15/",
+        "tags": [
+          "Starlink",
+          "Syria",
+          "international"
+        ],
+        "supporting_sources": [
+          "https://sana.sy/en/syria/2368649/"
+        ],
+        "url_note": "Reuters URL returned HTTP 401 to curl; SANA copy is the alternate."
+      }
+    ],
+    "tsla_merger_watch": [
+      {
+        "id": "mrg-01",
+        "title": "Reports: SpaceX-Tesla merger talks progressing, possible December announcement",
+        "date": "2026-11-12",
+        "category": "TSLA Merger Watch",
+        "summary_original": "Bloomberg reported merger talks between SpaceX and Tesla were progressing, and other outlets said a deal could be announced as soon as December.",
+        "why_it_matters": "Opened the main merger-speculation phase of the window.",
+        "source_name": "Bloomberg/Reuters headlines via Google News; Electrek",
+        "source_url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+        "tags": [
+          "TSLA",
+          "merger",
+          "speculation"
+        ],
+        "status": "reported / speculation"
+      },
+      {
+        "id": "mrg-02",
+        "title": "Five directors named to negotiate; deal teams assembled",
+        "date": "2026-11-23",
+        "category": "TSLA Merger Watch",
+        "summary_original": "The Financial Times reported SpaceX and Tesla appointed five directors to guide merger talks. Electrek later listed Tesla's committee as Robyn Denholm, Kathleen Wilson-Thompson and Jack Hartung (advised by Evercore) and SpaceX's as Roelof Botha and Randy Glein (advised by Morgan Stanley and Goldman Sachs).",
+        "why_it_matters": "Moved talks from rumor toward a formal negotiation.",
+        "source_name": "Reuters headline (FT report) via Google News; Electrek",
+        "source_url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
+        "tags": [
+          "TSLA",
+          "merger",
+          "special committees"
+        ],
+        "status": "reported"
+      },
+      {
+        "id": "mrg-03",
+        "title": "WSJ: SpaceX and Tesla close in on all-stock merger; Tesla rallies",
+        "date": "2026-11-29",
+        "category": "TSLA Merger Watch",
+        "summary_original": "The WSJ reported the companies were getting closer to an all-stock deal that could land by year-end or early 2027, with the exchange ratio the main sticking point and advisers believing Tesla holders would want a premium of 20% or more. Tesla gained 15.7% in the week to Nov 27, closing at $400.",
+        "why_it_matters": "Peak of merger expectations.",
+        "source_name": "Electrek (citing WSJ)",
+        "source_url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
+        "tags": [
+          "TSLA",
+          "merger",
+          "WSJ",
+          "premium"
+        ],
+        "status": "reported / speculation"
+      },
+      {
+        "id": "mrg-04",
+        "title": "Kimbal Musk: Tesla and SpaceX have a better AI shot as one company",
+        "date": "2026-11-30",
+        "category": "TSLA Merger Watch",
+        "summary_original": "Tesla board member Kimbal Musk said at a WSJ event that as one entity Tesla and SpaceX have a shot at being one of the few AI winners, while noting he recused himself from merger discussions.",
+        "why_it_matters": "Insider-adjacent endorsement during talks.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+        "tags": [
+          "TSLA",
+          "merger",
+          "Kimbal Musk"
+        ],
+        "status": "opinion"
+      },
+      {
+        "id": "mrg-05",
+        "title": "Tesla annual meeting: Denholm says no agreement yet, 'we cannot guarantee'",
+        "date": "2026-12-03",
+        "category": "TSLA Merger Watch",
+        "summary_original": "At Tesla's shareholder meeting, chair Robyn Denholm, who led Tesla's special committee, said talks were progressing but the company could not guarantee a deal; CNBC sources had said the companies aimed to announce by Christmas.",
+        "why_it_matters": "Signaled uncertainty days before the collapse.",
+        "source_name": "CNBC/TechCrunch headlines via Google News; Electrek",
+        "source_url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+        "tags": [
+          "TSLA",
+          "merger",
+          "annual meeting",
+          "Denholm"
+        ],
+        "status": "confirmed statement"
+      },
+      {
+        "id": "mrg-06",
+        "title": "OFF: Tesla and SpaceX terminate merger talks over valuation",
+        "date": "2026-12-07",
+        "category": "TSLA Merger Watch",
+        "summary_original": "Tesla's 8-K said the special committees 'have been unable to reach agreement on the terms, including among other things, with respect to valuation,' terminated discussions, and dissolved Tesla's special committee. SpaceX's parallel filing said the parties could not agree on price and other terms and it would pursue its standalone strategy. Tesla fell 10.36%.",
+        "why_it_matters": "Confirmed end of the merger talks; the defining TSLA story of the window.",
+        "source_name": "Teslarati (quoting 8-K); Electrek",
+        "source_url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
+        "tags": [
+          "TSLA",
+          "SPCX",
+          "merger",
+          "terminated",
+          "8-K"
+        ],
+        "status": "confirmed action"
+      },
+      {
+        "id": "mrg-07",
+        "title": "Musk jokes after the collapse: 'That Elon guy is really difficult to deal with'",
+        "date": "2026-12-08",
+        "category": "TSLA Merger Watch",
+        "summary_original": "More than 14 hours after the announcement, Musk replied on X to a suggestion that the CEOs of both companies get in a room: 'That Elon guy is really difficult to deal with'.",
+        "why_it_matters": "His first public comment on the collapse.",
+        "source_name": "Teslarati; X post",
+        "source_url": "https://x.com/elonmusk/status/2130122440768733588",
+        "tags": [
+          "Musk",
+          "merger",
+          "X"
+        ],
+        "status": "confirmed post",
+        "supporting_sources": [
+          "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/"
+        ]
+      },
+      {
+        "id": "mrg-08",
+        "title": "SpaceX CFO: companies will keep working together even without a 'marriage'",
+        "date": "2026-12-09",
+        "category": "TSLA Merger Watch",
+        "summary_original": "At the Wells Fargo TMT Summit, SpaceX CFO Bret Johnsen said SpaceX plans to continue doing business with Tesla even without a merger, citing ties such as Starlink, Megapacks and Terafab.",
+        "why_it_matters": "Signals commercial ties continue after the talks ended.",
+        "source_name": "Business Insider",
+        "source_url": "https://www.businessinsider.com/spacex-cfo-tesla-relationship-merger-relationship-2026-12",
+        "tags": [
+          "TSLA",
+          "SpaceX",
+          "CFO",
+          "partnership"
+        ],
+        "status": "confirmed statement",
+        "supporting_sources": [
+          "https://xcorphub.com/en/spacex/spacex-cfo-bret-johnsen-tesla-starlink-cybercab-megapack-terafab/"
+        ]
+      },
+      {
+        "id": "mrg-09",
+        "title": "Premium gap: SpaceX near 10%, Tesla committee toward 30%",
+        "date": "2026-12-10",
+        "category": "TSLA Merger Watch",
+        "summary_original": "Electrek, citing CNBC, reported the sides haggled over a 10% to 30% premium for Tesla shareholders, with SpaceX wanting to stay near 10%. Dan Ives said Tesla had to be valued above about $475 per share for a deal.",
+        "why_it_matters": "Explains why valuation sank the deal.",
+        "source_name": "Electrek",
+        "source_url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+        "tags": [
+          "TSLA",
+          "merger",
+          "premium"
+        ],
+        "status": "reported",
+        "supporting_sources": [
+          "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/"
+        ]
+      },
+      {
+        "id": "mrg-10",
+        "title": "Musk calls report on his role in merger terms 'Fake news'",
+        "date": "2026-12-11",
+        "category": "TSLA Merger Watch",
+        "summary_original": "Musk replied 'Fake news' on X to a column claiming he had sought a large premium for Tesla holders; SpaceX's filing had said the parties could not agree on price and other terms.",
+        "why_it_matters": "Post-mortem dispute over who wanted what.",
+        "source_name": "Teslarati; X post",
+        "source_url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+        "tags": [
+          "Musk",
+          "merger",
+          "X"
+        ],
+        "status": "confirmed post",
+        "supporting_sources": [
+          "https://x.com/elonmusk/status/2131450210367017159"
+        ]
+      },
+      {
+        "id": "mrg-11",
+        "title": "Tesla keeps marketing Starlink to owners despite arm's-length committees",
+        "date": "2026-12-06",
+        "category": "TSLA Merger Watch",
+        "summary_original": "Tesla emailed U.S. and Canadian owners a holiday offer for a $99 Starlink Mini plus a free first month of Roam, while merger talks were still under way.",
+        "why_it_matters": "Shows commercial overlap between Tesla and SpaceX regardless of merger outcome.",
+        "source_name": "Electrek",
+        "source_url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+        "tags": [
+          "TSLA",
+          "Starlink",
+          "partnership"
+        ],
+        "status": "confirmed commercial tie-up"
+      }
+    ],
+    "rockets_launches": [
+      {
+        "id": "rkt-01",
+        "title": "Starship Flight 15 set for Nov 13 with first double-catch attempt",
+        "date": "2026-11-07",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX released Flight 15 details and targeted Nov 13 for a mission aiming to catch both the Super Heavy booster and the ship with the launch tower.",
+        "why_it_matters": "Set up the biggest Starship milestone of the window.",
+        "source_name": "SpaceX on X; SpaceNews headline",
+        "source_url": "https://x.com/SpaceX/status/2119093662957060389",
+        "tags": [
+          "Starship",
+          "Flight 15",
+          "catch"
+        ]
+      },
+      {
+        "id": "rkt-02",
+        "title": "Flight 15: ship reaches orbit, booster's catch aborted",
+        "date": "2026-11-13",
+        "category": "Rockets & Launches",
+        "summary_original": "Starship Flight 15 lifted off from Starbase Pad 2 on Nov 13 at 22:47 UTC (4:47 pm CST) with Booster 22 and Ship 42. The ship reached orbit and deployed 26 Starlink V3 satellites. Booster 22's boostback ended early on low fuel, it aborted the tower catch and was destroyed after diverting to the Gulf of Mexico.",
+        "why_it_matters": "Half of the double-catch goal failed, setting up the fixes for Flight 16.",
+        "source_name": "NASASpaceflight; Wikipedia flight 15",
+        "source_url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
+        "tags": [
+          "Starship",
+          "Flight 15",
+          "booster",
+          "Raptor"
+        ]
+      },
+      {
+        "id": "rkt-03",
+        "title": "Historic first: tower catches Starship upper stage returning from orbit",
+        "date": "2026-11-14",
+        "category": "Rockets & Launches",
+        "summary_original": "After about 22.5 hours and roughly 14 orbits, Ship 42 returned to Starbase and was caught by the Pad 2 tower arms on Nov 14 at 3:20 pm CST, the first catch of a Starship upper stage from orbit. SpaceX said the flight 'changed everything'.",
+        "why_it_matters": "Major step toward full reusability and a showcase moment for the program.",
+        "source_name": "SpaceX on X; Teslarati; Wikipedia",
+        "source_url": "https://www.teslarati.com/spacex-catches-starship-first/",
+        "tags": [
+          "Starship",
+          "Flight 15",
+          "ship catch",
+          "reusability"
+        ],
+        "supporting_sources": [
+          "https://x.com/SpaceX/status/2121738348804857963"
+        ]
+      },
+      {
+        "id": "rkt-04",
+        "title": "Musk reveals Starship V4: ~70 m ship, nine engines",
+        "date": "2026-11-15",
+        "category": "Rockets & Launches",
+        "summary_original": "Musk said Starship V4 will be about 70 m long, roughly 40% longer with more than 60% more propellant, and will raise the ship engine count to 9 by adding three higher-thrust Raptor Vacuum engines.",
+        "why_it_matters": "Bigger ships cut the tanker flights needed for lunar refueling.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/elon-musk-spacex-starship-v4-moon/",
+        "tags": [
+          "Starship V4",
+          "Raptor",
+          "Moon",
+          "refueling"
+        ]
+      },
+      {
+        "id": "rkt-05",
+        "title": "SLC-4E pad turnaround record on NROL-136",
+        "date": "2026-11-22",
+        "category": "Rockets & Launches",
+        "summary_original": "NROL-136 launched from Vandenberg SLC-4E just 1 day, 8 hours, 3 minutes after the previous launch from the same pad, a record pad turnaround per Wikipedia's launch list.",
+        "why_it_matters": "Shows Falcon 9 pad cadence even as Starlink flights shift to Starship.",
+        "source_name": "Wikipedia launch list; Spaceflight Now",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+        "tags": [
+          "Falcon 9",
+          "Vandenberg",
+          "record",
+          "NRO"
+        ],
+        "supporting_sources": [
+          "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/"
+        ]
+      },
+      {
+        "id": "rkt-06",
+        "title": "Cygnus XL NG-25 flies to ISS on Falcon 9",
+        "date": "2026-11-29",
+        "category": "Rockets & Launches",
+        "summary_original": "A Falcon 9 launched Northrop Grumman's Cygnus XL cargo craft on CRS NG-25 to the ISS from Cape Canaveral; the booster landed at LZ-40.",
+        "why_it_matters": "NASA cargo work continues on Falcon 9 while Antares is delayed.",
+        "source_name": "Spaceflight Now",
+        "source_url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+        "tags": [
+          "Falcon 9",
+          "Cygnus",
+          "ISS",
+          "NASA"
+        ]
+      },
+      {
+        "id": "rkt-07",
+        "title": "November: first month without a Falcon 9 Starlink launch in four years",
+        "date": "2026-12-01",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX went all of November without a Falcon 9 Starlink mission, the first such month since November 2022, as Starlink V3 deployment moves to Starship. Falcon 9 still flew national-security and Cygnus missions.",
+        "why_it_matters": "Signals the planned transition from Falcon 9 to Starship.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
+        "tags": [
+          "Falcon 9",
+          "Starlink",
+          "cadence",
+          "Starship"
+        ]
+      },
+      {
+        "id": "rkt-08",
+        "title": "Flight 16 to shut booster main engines down one second earlier",
+        "date": "2026-12-14",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX said Flight 16 will apply fixes after Flight 15's booster ran low on fuel, including more propellant reserved for boostback and landing; MECO moves about one second earlier. The payload drops to 24 Starlink V3 satellites.",
+        "why_it_matters": "Engineering fix aimed at finally catching the booster on a Starship orbital flight.",
+        "source_name": "Ars Technica",
+        "source_url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+        "tags": [
+          "Starship",
+          "Flight 16",
+          "Raptor",
+          "propellant"
+        ]
+      },
+      {
+        "id": "rkt-09",
+        "title": "First Starship booster for Florida arrives at Kennedy, moves to LC-39A",
+        "date": "2026-12-17",
+        "category": "Rockets & Launches",
+        "summary_original": "Super Heavy Booster 24, shipped from Texas without engines, arrived at Kennedy's turn basin on Dec 12 and was placed on the LC-39A Starship pad on Dec 17 for pad checkouts. NASASpaceflight reported on Dec 19 that Booster 24 completed its first tanking test at 39A.",
+        "why_it_matters": "Prepares the first Starship launch from Florida (Flight 17), expected as early as January 2027.",
+        "source_name": "Spaceflight Now; NASASpaceflight; Teslarati",
+        "source_url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+        "tags": [
+          "Starship",
+          "Booster 24",
+          "LC-39A",
+          "Florida"
+        ],
+        "supporting_sources": [
+          "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+          "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/"
+        ]
+      },
+      {
+        "id": "rkt-10",
+        "title": "Flight 16 set for Dec 20: attempt to catch both booster and ship",
+        "date": "2026-12-17",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX is targeting Starship Flight 16 for as early as Sunday Dec 20 from Starbase, with a 75-minute window opening at 3:00 p.m. CT, backups Dec 21-22, and a holiday stand-down until Jan 4, 2027 if needed. Booster 23 and Ship 43 are fully stacked on Pad 2; the FAA license was issued Dec 15 per NASASpaceflight.",
+        "why_it_matters": "First attempt to catch both stages on one flight, a major catalyst for SPCX.",
+        "source_name": "Teslarati; NASASpaceflight; SpaceX on X",
+        "source_url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+        "tags": [
+          "Starship",
+          "Flight 16",
+          "double catch"
+        ],
+        "supporting_sources": [
+          "https://x.com/SpaceX/status/2132551060375933140",
+          "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+        ]
+      },
+      {
+        "id": "rkt-11",
+        "title": "Amazon Leo LF-04: Falcon 9 launches 24 satellites, last planned Space Coast mission of 2026",
+        "date": "2026-12-19",
+        "category": "Rockets & Launches",
+        "summary_original": "A Falcon 9 launched 24 Amazon Leo satellites (LF-04) from SLC-40 on Dec 19 at 11:18 UTC; booster B1080 flew its 30th flight and targeted a droneship landing.",
+        "why_it_matters": "Latest Falcon 9 launch in the archive window.",
+        "source_name": "Spaceflight Now",
+        "source_url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+        "tags": [
+          "Falcon 9",
+          "Amazon Leo",
+          "Cape Canaveral"
+        ]
+      }
+    ],
+    "tech_deep_dives": [
+      {
+        "id": "tech-01",
+        "title": "Starfall reentry capsule gets a commercial storefront",
+        "date": "2026-11-02",
+        "category": "Tech: Space Engineering",
+        "summary_original": "SpaceX published a commercial page for Starfall, its disk-shaped reentry capsule: up to 1,000 kg payload, 1 kW power, Starlink connectivity, launched on Starship for microgravity manufacturing and research.",
+        "why_it_matters": "New in-space manufacturing business line riding on Starship.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacexs-starfall-just-went-from-secret-to-storefront/",
+        "tags": [
+          "Starfall",
+          "Starship",
+          "microgravity"
+        ]
+      },
+      {
+        "id": "tech-02",
+        "title": "FCC opens review of SpaceX purchase of Grain's 800 MHz spectrum",
+        "date": "2026-11-11",
+        "category": "Tech: Telecommunications",
+        "summary_original": "The FCC accepted for filing SpaceX's applications to acquire Grain Management's 800 MHz licenses: 546 paired licenses across 3,224 counties. Low-band spectrum is meant to help Starlink Mobile reach phones indoors.",
+        "why_it_matters": "Spectrum is the gating item for Starlink Mobile as a carrier.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-fcc-verizon-att-approved/",
+        "tags": [
+          "FCC",
+          "spectrum",
+          "Starlink Mobile",
+          "800 MHz"
+        ]
+      },
+      {
+        "id": "tech-03",
+        "title": "Starlink Mini 2 launches with swappable battery",
+        "date": "2026-11-10",
+        "category": "Tech: Telecommunications",
+        "summary_original": "SpaceX launched Starlink Mini 2, a portable terminal with a quick-swap 71 Wh battery good for up to 4.5 hours, built-in Wi-Fi 6 and USB-C power; invitation preorders were $999 including a year of Roam Unlimited.",
+        "why_it_matters": "Hardware iteration for off-grid satellite broadband.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/starlink-mini-2-arrives-one-feature-true-off-grid-connectivity/",
+        "tags": [
+          "Starlink",
+          "Mini 2",
+          "hardware"
+        ]
+      },
+      {
+        "id": "tech-04",
+        "title": "Starship V3 production speeds up",
+        "date": "2026-12-01",
+        "category": "Tech: Space Engineering",
+        "summary_original": "NASASpaceflight reported the newest Starship V3 ships are being stacked in under three weeks, while booster build times dropped from almost three months to just over a month.",
+        "why_it_matters": "Manufacturing rate is the constraint on Starship cadence.",
+        "source_name": "NASASpaceflight",
+        "source_url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+        "tags": [
+          "Starship V3",
+          "manufacturing",
+          "Starbase"
+        ]
+      },
+      {
+        "id": "tech-05",
+        "title": "SpaceX calls AT&T's 'stalking horse' claim a 'laughable conspiracy theory'",
+        "date": "2026-12-09",
+        "category": "Tech: Telecommunications",
+        "summary_original": "In an FCC filing, SpaceX pushed back on AT&T's objection to its 800 MHz spectrum purchase and disclosed more than 13 million broadband customers and more than 22 million Starlink Mobile customers, with over 11,000 satellites.",
+        "why_it_matters": "Carrier fight over spectrum; new Starlink Mobile scale figures.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
+        "tags": [
+          "FCC",
+          "AT&T",
+          "Starlink Mobile",
+          "spectrum"
+        ]
+      },
+      {
+        "id": "tech-06",
+        "title": "Tesla unveils Powercore 7.4 MW solid-state transformer",
+        "date": "2026-11-17",
+        "category": "Tech: Energy",
+        "summary_original": "Tesla introduced Powercore, a solid-state medium-voltage transformer that also handles inverter and breaker functions, rated 7.4 MW (9 MVA) continuously at 34.5 kV, with first units operating in 2027, aimed at storage, solar and 800 Vdc data centers.",
+        "why_it_matters": "Grid and data-center power hardware, relevant to AI energy demand.",
+        "source_name": "Electrek",
+        "source_url": "https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/",
+        "tags": [
+          "Tesla Energy",
+          "Powercore",
+          "grid",
+          "data centers"
+        ]
+      },
+      {
+        "id": "tech-07",
+        "title": "Tesla wins foreign-trade zone status for Texas Megapack plant",
+        "date": "2026-11-03",
+        "category": "Tech: Energy",
+        "summary_original": "Tesla won foreign-trade zone status for its Texas Megapack megafactory, though China tariffs stay in place.",
+        "why_it_matters": "Cost and supply-chain factor for grid storage.",
+        "source_name": "Electrek",
+        "source_url": "https://electrek.co/2026/11/03/tesla-megapack-texas-foreign-trade-zone-china-tariffs/",
+        "tags": [
+          "Megapack",
+          "Tesla Energy",
+          "tariffs"
+        ]
+      },
+      {
+        "id": "tech-08",
+        "title": "372 Megapacks for 1.4 GWh Dutch grid battery",
+        "date": "2026-12-09",
+        "category": "Tech: Energy",
+        "summary_original": "Project Mufasa in Vlissingen, the Netherlands' biggest grid battery, uses 372 Tesla Megapacks and is rated 350 MW / 1.4 GWh, due online in 2027, with Tesla acting as EPC contractor.",
+        "why_it_matters": "Large-scale storage deployment in Europe.",
+        "source_name": "Electrek",
+        "source_url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
+        "tags": [
+          "Megapack",
+          "grid storage",
+          "Netherlands"
+        ]
+      },
+      {
+        "id": "tech-09",
+        "title": "SpaceX $24B Starbase gas plant and supercomputer seeks tax break",
+        "date": "2026-11-11",
+        "category": "Tech: Energy",
+        "summary_original": "SpaceX proposed a $24 billion gas-fired power plant and supercompute facility at Starbase on about 444 acres; it applied to Texas regulators for air permits covering 35 mobile gas turbines producing roughly 750 MW, per Politico as cited by Teslarati.",
+        "why_it_matters": "On-site power generation for AI compute, bypassing grid interconnection queues.",
+        "source_name": "Teslarati",
+        "source_url": "https://www.teslarati.com/spacexs-24b-starbase-supercomputer-plan-slipped-past-a-key-roadblock/",
+        "tags": [
+          "energy",
+          "gas turbines",
+          "data center",
+          "Starbase"
+        ]
+      },
+      {
+        "id": "tech-10",
+        "title": "Orbital compute energy: Starmind approval and solar-powered Kyber Galaxy",
+        "date": "2026-12-01",
+        "category": "Tech: Energy",
+        "summary_original": "NVIDIA said orbital data centers can use abundant solar power and radiative cooling in space; SpaceX's Starmind plan received FCC authorization on Nov 25.",
+        "why_it_matters": "Space-based power and compute is a headline theme for Lenny's tech beat.",
+        "source_name": "NVIDIA Newsroom; Spaceflight Now",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+        "tags": [
+          "orbital compute",
+          "solar",
+          "Starmind"
+        ],
+        "supporting_sources": [
+          "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+        ]
+      }
+    ]
+  },
+  "launch_manifest": {
+    "completed_nov1_dec19": [
+      {
+        "date_utc": "2026-11-07",
+        "time_utc": "00:48",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-432 (R-4)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+        "note": "Local date Nov 6 Pacific; Spaceflight Now headline dated Nov 6."
+      },
+      {
+        "date_utc": "2026-11-12",
+        "time_utc": "04:36",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-627 (R-5)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+        "note": "Local date Nov 11 Pacific."
+      },
+      {
+        "date_utc": "2026-11-13",
+        "time_utc": "22:47:36",
+        "vehicle": "Starship (Flight 15)",
+        "mission": "Starlink Group 31-2, 26 Starlink V3",
+        "site": "Starbase OLP-2",
+        "outcome": "Ship reached orbit; booster catch aborted, booster lost in Gulf; ship caught by tower Nov 14",
+        "source_url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future"
+      },
+      {
+        "date_utc": "2026-11-21",
+        "time_utc": "04:20",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-317 (R-6)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+        "note": "Local date Nov 20 Pacific."
+      },
+      {
+        "date_utc": "2026-11-22",
+        "time_utc": "12:23",
+        "vehicle": "Falcon 9",
+        "mission": "NROL-136",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+        "note": "SLC-4E pad turnaround record."
+      },
+      {
+        "date_utc": "2026-11-24",
+        "time_utc": "16:08",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-266 (TH-3)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+      },
+      {
+        "date_utc": "2026-11-29",
+        "time_utc": "15:47",
+        "vehicle": "Falcon 9",
+        "mission": "Cygnus NG-25 (CRS)",
+        "site": "Cape Canaveral SLC-40",
+        "outcome": "Success",
+        "source_url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/"
+      },
+      {
+        "date_utc": "2026-11-30",
+        "time_utc": "04:22",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-380 (R-7)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+        "note": "Local date Nov 29 Pacific."
+      },
+      {
+        "date_utc": "2026-12-04",
+        "time_utc": "12:55",
+        "vehicle": "Falcon 9",
+        "mission": "MDA CHORUS + rideshares",
+        "site": "Cape Canaveral SLC-40",
+        "outcome": "Success",
+        "source_url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
+      },
+      {
+        "date_utc": "2026-12-05",
+        "time_utc": "21:00",
+        "vehicle": "Falcon 9",
+        "mission": "NROL-132",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+      },
+      {
+        "date_utc": "2026-12-07",
+        "time_utc": "15:50",
+        "vehicle": "Falcon 9",
+        "mission": "OneWeb #21 (32 satellites, Eutelsat)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/"
+      },
+      {
+        "date_utc": "2026-12-11",
+        "time_utc": "14:00",
+        "vehicle": "Falcon 9",
+        "mission": "NROL-53",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+      },
+      {
+        "date_utc": "2026-12-14",
+        "time_utc": "02:10",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-321 (TH-4)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+        "note": "Local date Dec 13 Pacific."
+      },
+      {
+        "date_utc": "2026-12-17",
+        "time_utc": "06:19",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-491 (R-8)",
+        "site": "Vandenberg SLC-4E",
+        "outcome": "Success",
+        "source_url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+        "note": "Local date Dec 16 Pacific."
+      },
+      {
+        "date_utc": "2026-12-19",
+        "time_utc": "11:18",
+        "vehicle": "Falcon 9",
+        "mission": "Amazon Leo LF-04 (24 satellites)",
+        "site": "Cape Canaveral SLC-40",
+        "outcome": "Success; booster B1080 landed on droneship A Shortfall of Gravitas (Wikipedia launch list)",
+        "source_url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
+      }
+    ],
+    "upcoming": [
+      {
+        "date": "2026-12-20",
+        "time": "20:45 UTC (12:45 PM MST)",
+        "vehicle": "Falcon 9",
+        "mission": "Starlink Group 15-21 (27 satellites)",
+        "site": "Vandenberg SLC-4E",
+        "status": "Scheduled",
+        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net",
+        "note": "Earlier preview listed Dec 19; moved to Dec 20."
+      },
+      {
+        "date": "2026-12-20",
+        "time": "21:00 UTC / 3:00 PM CT (2:00 PM MST), 75-min window",
+        "vehicle": "Starship (Flight 16)",
+        "mission": "Starlink Group 31-3, 24 Starlink V3; attempt to catch both booster and ship",
+        "site": "Starbase Pad 2, Texas",
+        "status": "Targeted; backups Dec 21-22; else NET Jan 4, 2027",
+        "source_url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "20:02 UTC",
+        "vehicle": "Falcon 9",
+        "mission": "Starlink Group 15-19",
+        "site": "Vandenberg SLC-4E",
+        "status": "Scheduled",
+        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "01:48 UTC (Dec 27 evening US)",
+        "vehicle": "Falcon 9",
+        "mission": "USSF-494 (R-9)",
+        "site": "Vandenberg SLC-4E",
+        "status": "Scheduled",
+        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "08:50 UTC",
+        "vehicle": "Falcon 9",
+        "mission": "NROL-195",
+        "site": "Vandenberg SLC-4E",
+        "status": "To be confirmed",
+        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+      },
+      {
+        "date": "2027-01",
+        "time": "NET January 2027",
+        "vehicle": "Falcon 9",
+        "mission": "Amazon Leo LF-05 and LF-06",
+        "site": "Cape Canaveral SLC-40",
+        "status": "Date not set",
+        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+      },
+      {
+        "date": "2027-01",
+        "time": "January 2027",
+        "vehicle": "Falcon 9",
+        "mission": "Axiom Mission 5 (Ax-5)",
+        "site": "Cape Canaveral SLC-40",
+        "status": "Date not set",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+      },
+      {
+        "date": "2027-01",
+        "time": "Late January 2027",
+        "vehicle": "Falcon Heavy",
+        "mission": "Astrobotic Griffin Mission 1 (lunar)",
+        "site": "Kennedy LC-39A",
+        "status": "Planned",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+      },
+      {
+        "date": "2027-01",
+        "time": "January 2027 (Musk: 'next month' as of Dec 7)",
+        "vehicle": "Starship (Flight 17)",
+        "mission": "First Starship launch from Florida; Booster 24",
+        "site": "Kennedy LC-39A",
+        "status": "Planned, no firm date",
+        "source_url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
+      }
+    ],
+    "notes": [
+      "No Falcon Heavy launch occurred in Nov 1 - Dec 19, 2026 per the Wikipedia launch list and SpaceBytes recent-launch table.",
+      "Completed count: 15 SpaceX launches (14 Falcon 9 + 1 Starship)."
+    ]
+  },
+  "licensed_images": [
+    {
+      "id": "img-01",
+      "subject": "Falcon 9 booster landing after NG-25 Cygnus launch, Nov 29, 2026",
+      "direct_url": "https://images-assets.nasa.gov/image/KSC-20261129-PH-SPX01_0006/KSC-20261129-PH-SPX01_0006~orig.jpg",
+      "source_page": "https://images.nasa.gov/details/KSC-20261129-PH-SPX01_0006",
+      "license": "CC0 1.0 public domain dedication (embedded copyright field: 'Here is our public domain dedication')",
+      "attribution": "SpaceX, via NASA Image and Video Library",
+      "dimensions": "3000x2000",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-02",
+      "subject": "Super Heavy Booster 24 transport at Kennedy, in front of VAB, Dec 17, 2026",
+      "direct_url": "https://images-assets.nasa.gov/image/NHQ20261217_admin_0001/NHQ20261217_admin_0001~orig.jpg",
+      "source_page": "https://images.nasa.gov/details/NHQ20261217_admin_0001",
+      "license": "NASA media (generally not copyrighted; NASA media usage guidelines apply)",
+      "attribution": "NASA/John Kraus",
+      "dimensions": "2153x3230",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-03",
+      "subject": "Falcon 9 first stage descending to land at LZ-40 after NASA's Crew-13 launch, Oct 1, 2026 (before the archive window)",
+      "direct_url": "https://images-assets.nasa.gov/image/NHQ20261001_admin_0012/NHQ20261001_admin_0012~orig.jpg",
+      "source_page": "https://images.nasa.gov/details/NHQ20261001_admin_0012",
+      "license": "NASA media (generally not copyrighted; NASA media usage guidelines apply)",
+      "attribution": "NASA/John Kraus",
+      "dimensions": "3435x2290",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "note": "Replaces the Booster 24 arrival photo, which on inspection shows the transport barge beside the VAB rather than the booster."
+    },
+    {
+      "id": "img-04",
+      "subject": "Falcon 9 CRS-35 long-exposure launch and booster return streak, Oct 13, 2026",
+      "direct_url": "https://images-assets.nasa.gov/image/NHQ20261013_admin_0001/NHQ20261013_admin_0001~orig.jpg",
+      "source_page": "https://images.nasa.gov/details/NHQ20261013_admin_0001",
+      "license": "NASA media (generally not copyrighted; NASA media usage guidelines apply)",
+      "attribution": "NASA/John Kraus",
+      "dimensions": "5215x3477",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-05",
+      "subject": "Falcon 9 night launch of USSF-380 from Vandenberg, Nov 2026",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Falcom_9_delivers_USSF-380_into_LEO_%2810123595%29.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Falcom_9_delivers_USSF-380_into_LEO_(10123595).jpg",
+      "license": "Public domain (U.S. Space Force photo)",
+      "attribution": "U.S. Space Force photo by Staff Sgt. Kevin Hernandez, via Wikimedia Commons",
+      "dimensions": "6048x4024",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-06",
+      "subject": "Starship ignition during IFT-5 on the pad at Starbase",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_ignition_during_IFT-5.jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+      "dimensions": "2308x2470",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-07",
+      "subject": "Starship booster being caught by the tower arms ('Mechazilla') during Flight 5 (October 2024)",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Starship_Booster_Landing_on_Mechzilla_%2854064036815%29.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Landing_on_Mechzilla_(54064036815).jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+      "dimensions": "2974x3335",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-08",
+      "subject": "Raptor engine test firing (2016)",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Raptor-test-9-25-2016.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Raptor-test-9-25-2016.jpg",
+      "license": "CC0",
+      "attribution": "Elon Musk / SpaceX, CC0, via Wikimedia Commons",
+      "dimensions": "4752x3168",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-09",
+      "subject": "Starlink satellites stacked before deployment, seen from orbit above Earth",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg",
+      "license": "CC0 (Official SpaceX Photos)",
+      "attribution": "SpaceX, CC0, via Wikimedia Commons",
+      "dimensions": "960x540 (low resolution)",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": "img-10",
+      "subject": "Falcon 9 booster night landing at LZ-40 after the Crew-12 launch, February 2026",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Crew_12_Launches_from_Cape_Canaveral_Space_Force_Station_%289521197%29.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Crew_12_Launches_from_Cape_Canaveral_Space_Force_Station_(9521197).jpg",
+      "license": "Public domain (U.S. Space Force photo)",
+      "attribution": "U.S. Space Force photo by Gwendolyn Kurzen, via Wikimedia Commons",
+      "dimensions": "6048x4024",
+      "http_status": 200,
+      "content_type": "image/jpeg"
+    }
+  ],
+  "gaps_and_caveats": [
+    "URL check on Dec 19, 2026: 101 cited URLs requested with curl. Most returned HTTP 200. Reuters returned 401, Bloomberg 403, TheStreet 403, TipRanks 403, azcentral 402, and U.S. News timed out; these are access restrictions on automated requests, not evidence the pages are missing. Alternate copies are listed where available.",
+    "Q4 2026 earnings date for SpaceX had not been announced as of the sources checked.",
+    "StockAnalysis overview showed a 'Volume' figure (135.3M) that differs from the history table's Dec 18 volume (383.6M); the history table and FinanceFeeds agree on ~383.6M.",
+    "StockAnalysis lists TTM net income as -$3.43B, while Q3 2026 alone showed $4.40B net income; definitions/periods differ, so both are shown with sources.",
+    "Lockup tracker dates differ slightly on Musk's date (June 12 vs June 14 first tradable day); both are presented.",
+    "Images: several are older archival photos (Starship IFT-5 era, Raptor 2016) because no freely licensed photo of the Nov 14, 2026 ship catch was found on Commons or NASA.",
+    "StockAnalysis overview page was read through a fetch tool because curl received HTTP 403.",
+    "Google News redirect links could not be decoded (HTTP 429), so publisher URLs were taken from publisher feeds and web searches. No story now cites only a publisher homepage.",
+    "NROL-195 date conflict: Next Spaceflight, Wikipedia and Flight Atlas list Jan 3, 2027 (to be confirmed); one aggregator listed Jan 10.",
+    "Flight 16 FAA license: NASASpaceflight says issued Dec 15; FinanceFeeds says the FAA updated the license Dec 14."
+  ]
+}
