@@ -2,6 +2,15 @@ import { useEffect, useRef } from 'react'
 
 const PHOSPHOR = '#39ff14'
 const HEAD = '#eafff0'
+const GOLD = '#ffe7a3'
+const GOLD_GLOW = '#f5d76e'
+
+function glyphFor(index: number, step: number, y: number): string {
+  const tick = Math.floor(y)
+  const roll = Math.abs(index * 17 + step * 31 + tick * 13) % 100
+  if (roll < 7) return '$'
+  return (index + step + tick) % 2 === 0 ? '0' : '1'
+}
 
 interface Column {
   y: number
@@ -50,8 +59,14 @@ export function MatrixRain() {
       context.font = '13px "IBM Plex Mono", monospace'
       for (let x = 6; x < width; x += 16) {
         for (let y = 14; y < height; y += 18) {
-          context.fillStyle = (x + y) % 5 === 0 ? 'rgba(57,255,20,0.38)' : 'rgba(0,255,65,0.2)'
-          context.fillText((x + y) % 3 === 0 ? '1' : '0', x, y)
+          const glyph = glyphFor(x, y, x + y)
+          context.fillStyle =
+            glyph === '$'
+              ? 'rgba(255, 226, 150, 0.62)'
+              : (x + y) % 5 === 0
+                ? 'rgba(57,255,20,0.38)'
+                : 'rgba(0,255,65,0.2)'
+          context.fillText(glyph, x, y)
         }
       }
     }
@@ -65,14 +80,19 @@ export function MatrixRain() {
         for (let step = column.trail; step >= 0; step -= 1) {
           const y = column.y - step * column.size
           if (y < -20 || y > height + 20) continue
-          const glyph = (index + step + Math.floor(column.y)) % 2 === 0 ? '0' : '1'
-          if (step === 0) {
+          const glyph = glyphFor(index, step, column.y)
+          const fade = 1 - step / (column.trail + 1)
+          if (glyph === '$') {
+            context.shadowColor = GOLD_GLOW
+            context.shadowBlur = step === 0 ? 14 : 6
+            context.fillStyle =
+              step === 0 ? GOLD : `rgba(255, 226, 150, ${0.46 + fade * 0.42})`
+          } else if (step === 0) {
             context.shadowColor = PHOSPHOR
             context.shadowBlur = 10
             context.fillStyle = HEAD
           } else {
             context.shadowBlur = 0
-            const fade = 1 - step / (column.trail + 1)
             context.fillStyle =
               index % 2 === 0
                 ? `rgba(0, 255, 65, ${0.18 + fade * 0.7})`

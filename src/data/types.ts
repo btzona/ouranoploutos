@@ -12,6 +12,37 @@ export type RoboticsBeat = 'tesla_optimus' | 'spacex_aerospace_robotics' | 'comp
 
 export type CalendarBucket = 'stock' | 'launch' | 'regulatory' | 'corporate' | 'robotics'
 
+export interface XAccount {
+  handle: string
+  name: string
+  url: string
+}
+
+export interface XPostMetrics {
+  bookmark_count: number
+  impression_count: number
+  like_count: number
+  quote_count: number
+  reply_count: number
+  retweet_count: number
+}
+
+export interface XPost {
+  id: string
+  handle: string
+  name: string
+  created_at: string
+  text: string
+  url: string
+  metrics: XPostMetrics
+}
+
+export interface XFeed {
+  fetched_at: string
+  accounts: XAccount[]
+  posts: XPost[]
+}
+
 export interface Story {
   id: string
   title: string

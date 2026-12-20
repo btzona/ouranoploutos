@@ -5,6 +5,11 @@ import { formatShortDate, formatUsd, formatVolume } from '../lib/format'
 const WIDTH = 920
 const HEIGHT = 396
 const PAD = { top: 28, right: 18, bottom: 92, left: 52 }
+export const SPCX_FULL_CHART_URL = 'https://www.tradingview.com/chart/?symbol=NASDAQ%3ASPCX'
+
+function openFullChart() {
+  window.open(SPCX_FULL_CHART_URL, '_blank', 'noopener,noreferrer')
+}
 
 export function PriceChart() {
   const prices = archive.spcx_stock.daily_prices
@@ -59,10 +64,7 @@ export function PriceChart() {
           const rect = event.currentTarget.getBoundingClientRect()
           setActive(indexFromClientX(event.clientX, rect))
         }}
-        onClick={(event) => {
-          const rect = event.currentTarget.getBoundingClientRect()
-          setActive(indexFromClientX(event.clientX, rect))
-        }}
+        onClick={openFullChart}
       >
         {[0, 0.25, 0.5, 0.75, 1].map((tick) => {
           const value = geometry.max - tick * (geometry.max - geometry.min)
@@ -155,6 +157,14 @@ export function PriceChart() {
           />
         ) : null}
       </svg>
+      <a
+        className="chart-open"
+        href={SPCX_FULL_CHART_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View full chart ↗
+      </a>
       {hover && active !== null ? (
         <div
           className="chart-tooltip"

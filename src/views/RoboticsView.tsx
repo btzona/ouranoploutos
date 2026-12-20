@@ -123,7 +123,7 @@ export function RoboticsView({ onOpen }: Props) {
           </button>
         ))}
       </div>
-      <p className="feed-count">{stories.length} of {roboticsArchive.stories.robotics.length} verified robotics dispatches</p>
+      <p className="feed-count">{stories.length} of {roboticsArchive.stories.robotics.length} robotics dispatches</p>
       <div className="story-list">
         {stories.map((story) => (
           <StoryRow key={story.id} story={story} onOpen={onOpen} />

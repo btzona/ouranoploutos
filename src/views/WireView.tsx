@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { LicensedImage } from '../components/LicensedImage'
 import { StoryRow } from '../components/StoryRow'
+import { XComms } from '../components/XComms'
 import {
   FEATURED_STORY_IDS,
   HERO_STORY_ID,
@@ -62,11 +63,12 @@ export function WireView({ onOpen }: Props) {
   const heroImage = imageForStory(hero.id)
 
   return (
-    <section>
+    <section className="wire-layout">
+      <div className="wire-main">
       <div className="section-head">
         <div>
           <h2>Wire</h2>
-          <p>Front-page dispatches from the verified Nov 1–Dec 19 archive.</p>
+          <p>Front-page dispatches.</p>
         </div>
       </div>
 
@@ -167,7 +169,7 @@ export function WireView({ onOpen }: Props) {
       </div>
 
       <p className="feed-count">
-        {filtered.length} of {dispatches.length} verified dispatches
+        {filtered.length} of {dispatches.length} dispatches
       </p>
       {filtered.length === 0 ? (
         <div className="empty">No dispatches match the current filters.</div>
@@ -178,6 +180,8 @@ export function WireView({ onOpen }: Props) {
           ))}
         </div>
       )}
+      </div>
+      <XComms />
     </section>
   )
 }

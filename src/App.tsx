@@ -1,10 +1,10 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState, type MouseEvent } from 'react'
 import { ElonHologram } from './components/ElonHologram'
 import { MatrixRain } from './components/MatrixRain'
+import { SignalStrip } from './components/SignalStrip'
 import { StoryModal } from './components/StoryModal'
 import { archive, dispatchById, dispatches } from './data'
 import { formatPct, formatUsd } from './lib/format'
-import { MergerView } from './views/MergerView'
 import { OrbitView } from './views/OrbitView'
 import { RoboticsView } from './views/RoboticsView'
 import { SpcxView } from './views/SpcxView'
@@ -16,16 +16,16 @@ const VIEWS = [
   { id: 'spcx', label: 'SPCX' },
   { id: 'orbit', label: 'Orbit' },
   { id: 'robotics', label: 'Robotics' },
-  { id: 'merger', label: 'Merger' },
   { id: 'systems', label: 'Systems' },
 ] as const
 
 type ViewId = (typeof VIEWS)[number]['id']
 
 function parseHash(): { view: ViewId | null; storyId: string | null } {
-  const raw = window.location.hash.replace(/^#\/?/, '')
+  const raw = window.location.hash.replace(/^#\/?/, '').replace(/\/+$/, '')
   const [head, tail] = raw.split('/')
   if (head === 'story' && tail) return { view: null, storyId: tail }
+  if (head === 'merger') return { view: 'spcx', storyId: null }
   if (VIEWS.some((item) => item.id === head)) {
     return { view: head as ViewId, storyId: null }
   }
@@ -39,12 +39,20 @@ export default function App() {
 
   useEffect(() => {
     const onHash = () => {
+      const raw = window.location.hash.replace(/^#\/?/, '').replace(/\/+$/, '')
+      if (raw === 'merger') {
+        window.history.replaceState(null, '', '#/spcx')
+        setView('spcx')
+        setStoryId(null)
+        return
+      }
       const next = parseHash()
       if (next.view) setView(next.view)
       setStoryId(next.storyId)
     }
     window.addEventListener('hashchange', onHash)
     if (!window.location.hash) window.location.hash = '#/wire'
+    else onHash()
     return () => window.removeEventListener('hashchange', onHash)
   }, [])
 
@@ -60,6 +68,18 @@ export default function App() {
     window.location.hash = `#/${next}`
   }, [])
 
+  const goHome = useCallback((event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return
+    event.preventDefault()
+    if (window.location.hash !== '#wire') window.location.hash = '#wire'
+    else {
+      setView('wire')
+      setStoryId(null)
+    }
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+  }, [])
+
   const story = storyId ? dispatchById.get(storyId) : undefined
   const latest = archive.spcx_stock.latest_price
   const since = archive.spcx_stock.performance_since_nov1.change_pct_from_oct30_close
@@ -68,7 +88,6 @@ export default function App() {
     if (view === 'spcx') return <SpcxView onOpen={openStory} />
     if (view === 'orbit') return <OrbitView onOpen={openStory} />
     if (view === 'robotics') return <RoboticsView onOpen={openStory} />
-    if (view === 'merger') return <MergerView onOpen={openStory} />
     if (view === 'systems') return <SystemsView onOpen={openStory} />
     return <WireView onOpen={openStory} />
   }, [openStory, view])
@@ -90,22 +109,26 @@ export default function App() {
 
       <header className="masthead chamfer">
         <div>
-          <p className="kicker">OURANOPLOUTOS // SKY-WEALTH TERMINAL</p>
-          <h1>
-            <span className="greek-mark">ΟΥΡΑΝΟΠΛΟΥΤΟΣ</span>
-            <span className="latin-mark">DISPATCH</span>
-          </h1>
+          <a className="masthead-home" href="#wire" onClick={goHome}>
+            <p className="kicker">OURANOPLOUTOS // SKY-WEALTH TERMINAL</p>
+            <h1>
+              <span className="greek-mark">ΟΥΡΑΝΟΠΛΟΥΤΟΣ</span>
+              <span className="latin-mark">DISPATCH</span>
+            </h1>
+          </a>
           <p>
-            Verified SpaceX, SPCX, robotics, Musk corporate, merger, and frontier-tech dispatches.
-            Figures, dates, and sources come only from the Nov 1–Dec 19, 2026 archives.
+            SpaceX, SPCX, robotics, Musk corporate, merger, and frontier-tech dispatches.
           </p>
         </div>
-        <div className="edition">
-          <span className="led on" /> Edition close
-          <br />
-          Dec 19, 2026
-          <br />
-          {dispatches.length} dispatches
+        <div className="masthead-side">
+          <div className="edition">
+            <span className="led on" /> Edition close
+            <br />
+            Dec 19, 2026
+            <br />
+            {dispatches.length} dispatches
+          </div>
+          <ElonHologram placement="masthead" />
         </div>
       </header>
 
@@ -122,13 +145,14 @@ export default function App() {
         ))}
       </nav>
 
+      <SignalStrip />
+
       <main>{body}</main>
 
       <footer className="site-footer">
         <p>
-          ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH · OURANOPLOUTOS // SKY-WEALTH TERMINAL. Data compiled{' '}
-          {archive.metadata.compiled_on}. Licensed imagery is public domain or Creative Commons;
-          credits sit under each photograph.
+          ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH · OURANOPLOUTOS // SKY-WEALTH TERMINAL. Licensed imagery is public
+          domain or Creative Commons; credits sit under each photograph.
         </p>
         <ElonHologram />
       </footer>

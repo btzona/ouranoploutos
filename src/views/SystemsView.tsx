@@ -47,7 +47,7 @@ export function SystemsView({ onOpen }: Props) {
           </button>
         ))}
       </div>
-      <p className="feed-count">{stories.length} verified tech dispatches</p>
+      <p className="feed-count">{stories.length} tech dispatches</p>
       <div className="story-list">
         {stories.map((story) => (
           <StoryRow key={story.id} story={story} onOpen={onOpen} />

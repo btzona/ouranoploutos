@@ -11,11 +11,13 @@
  *   - stories.robotics
  *   - calendar
  *   - licensed_images
+ * X posts append to `x-feed.json`.
  * Then refresh latest_price, key_metrics, and metadata.archive_end.
  * Do not invent prices, dates, stories, or URLs.
  */
 import raw from './archive.json'
 import roboticsRaw from './robotics.json'
+import xFeedRaw from './x-feed.json'
 import type {
   Archive,
   CalendarBucket,
@@ -27,10 +29,12 @@ import type {
   Story,
   StorySection,
   TechBeat,
+  XFeed,
 } from './types'
 
 export const archive = raw as unknown as Archive
 export const roboticsArchive = roboticsRaw as unknown as RoboticsArchive
+export const xFeed = xFeedRaw as unknown as XFeed
 
 export const SECTION_LABELS: Record<StorySection, string> = {
   spcx: 'SPCX Stock',

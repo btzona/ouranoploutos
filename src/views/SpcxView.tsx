@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
-import { PriceChart } from '../components/PriceChart'
+import { MergerWatch } from '../components/MergerWatch'
+import { PriceChart, SPCX_FULL_CHART_URL } from '../components/PriceChart'
 import { StoryRow } from '../components/StoryRow'
 import {
   archive,
@@ -142,7 +143,17 @@ export function SpcxView({ onOpen }: Props) {
       </div>
 
       <div className="panel hud-frame">
-        <h3>Daily closes and volume · Nov 2 – Dec 18</h3>
+        <div className="chart-toolbar">
+          <h3>Daily closes and volume · Nov 2 – Dec 18</h3>
+          <a
+            className="btn chart-full"
+            href={SPCX_FULL_CHART_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            VIEW FULL CHART ↗
+          </a>
+        </div>
         <PriceChart />
         <p className="note">
           {perf.trading_sessions} sessions. Nov 30 close {formatUsd(perf.nov30_close)}. From Nov 2 close:{' '}
@@ -150,6 +161,8 @@ export function SpcxView({ onOpen }: Props) {
           {formatVolume(latest.volume_dec18)}.
         </p>
       </div>
+
+      <MergerWatch onOpen={onOpen} />
 
       <div className="panel">
         <h3>SPCX stock news</h3>
@@ -188,7 +201,7 @@ export function SpcxView({ onOpen }: Props) {
             </button>
           ))}
         </div>
-        <p className="feed-count">{events.length} of {calendarEvents.length} verified events</p>
+        <p className="feed-count">{events.length} of {calendarEvents.length} events</p>
         {events.map((event) => (
           <article key={`${event.date}-${event.event}`} className="cal-row">
             <div className="story-date">{event.date}</div>
