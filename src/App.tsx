@@ -102,7 +102,6 @@ export default function App() {
         <span className="cyan">Starship Flight 16: Dec 20 double catch</span>
         <span>TSLA merger: talks ended Dec 7</span>
         <span className="green">Optimus line commissioned Dec 3</span>
-        <span>Archive: Nov 1 – Dec 19, 2026</span>
       </div>
 
       <header className="masthead chamfer">
