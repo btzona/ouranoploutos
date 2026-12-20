@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useState, type MouseEvent } from 'react'
 import { ElonHologram } from './components/ElonHologram'
-import { MatrixRain } from './components/MatrixRain'
 import { SignalStrip } from './components/SignalStrip'
 import { StoryModal } from './components/StoryModal'
 import { archive, dispatchById, dispatches } from './data'
@@ -94,7 +93,6 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <MatrixRain />
       <div className="crt-scan" aria-hidden="true" />
 
       <div className="telemetry" aria-label="Market and mission telemetry">
