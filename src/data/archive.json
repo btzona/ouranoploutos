@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "title": "Lenny's SpaceX / SPCX archive dossier, Nov 1 - Dec 19, 2026",
+    "title": "ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH archive, Nov 1 – Dec 21, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-19",
-    "compiled_on": "2026-12-19 (America/Phoenix)",
+    "archive_end": "2026-12-21",
+    "compiled_on": "2026-12-21 ~7:05 PM MST (America/Phoenix)",
     "prepared_for": "Private Blade Runner-style news site for Lenny",
     "verification": "All items drawn from live web pages, RSS feeds, Wikipedia data pages and public X posts checked on Dec 19, 2026. Summaries are original paraphrases. Launch dates in logs are UTC unless noted.",
     "counts": {
-      "spcx_stories": 11,
-      "spacex_musk_stories": 13,
+      "spcx_stories": 14,
+      "spacex_musk_stories": 15,
       "tsla_merger_stories": 11,
-      "rocket_stories": 11,
-      "tech_stories": 10,
-      "total_stories": 56,
-      "calendar_items": 27,
-      "launches_completed": 15,
+      "rocket_stories": 15,
+      "tech_stories": 14,
+      "total_stories": 69,
+      "calendar_items": 39,
+      "launches_completed": 16,
       "launches_upcoming": 9,
       "licensed_images": 10
     }
@@ -27,34 +27,39 @@
       "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
     ],
     "latest_price": {
-      "close": 154.0,
-      "change": 1.59,
-      "change_pct": 1.04,
-      "as_of": "Friday Dec 18, 2026 close (4:00 PM ET / 2:00 PM MST)",
-      "after_hours": 154.59,
+      "close": 151.77,
+      "change": -2.23,
+      "change_pct": -1.45,
+      "as_of": "Monday Dec 21, 2026 close (4:00 PM ET / 2:00 PM MST)",
+      "after_hours": 153.39,
       "day_range": [
-        148.48,
-        156.97
+        150.83,
+        156.76
       ],
       "volume_dec18": 383641749,
-      "note": "Markets closed Saturday Dec 19; Dec 18 is the latest session.",
-      "source_url": "https://stockanalysis.com/stocks/spcx/history/"
+      "note": "After hours $153.39 (+$1.62, +1.07%) at 5:59 PM MST. Starship lifted off about 14 minutes after the 2:00 PM MST close.",
+      "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+      "after_hours_change": 1.62,
+      "after_hours_change_pct": 1.07,
+      "after_hours_as_of": "Dec 21, 2026, 7:59 PM EST (5:59 PM MST)",
+      "open": 154.92,
+      "volume_dec21": 97149626
     },
     "key_metrics": {
-      "market_cap": "$2.09T",
+      "market_cap": "$2.06T",
       "shares_outstanding": "13.58B",
       "revenue_ttm": "$32.04B",
       "net_income_ttm_stockanalysis": "-3.43B",
-      "forward_pe": 49.61,
+      "forward_pe": 48.89,
       "fifty_two_week_range": [
         104.83,
         225.64
       ],
-      "analyst_consensus": "Buy (42 analysts)",
-      "avg_price_target": 253.03,
+      "analyst_consensus": "Buy (43 analysts)",
+      "avg_price_target": 251.36,
       "ipo_price": 135.0,
       "last_reported_earnings": "Q3 2026 results, Oct 20, 2026",
-      "next_earnings": "Q4 2026 date not yet announced",
+      "next_earnings": "Q4 2026 date not found announced in sources checked",
       "source_url": "https://stockanalysis.com/stocks/spcx/"
     },
     "q3_2026_results_context": {
@@ -72,9 +77,9 @@
     },
     "performance_since_nov1": {
       "baseline": "Oct 30, 2026 close $134.72 (last session before Nov 1)",
-      "latest": "Dec 18, 2026 close $154.00",
-      "change_pct_from_oct30_close": 14.31,
-      "change_pct_from_nov2_close": 12.93,
+      "latest": "Dec 21, 2026 close $151.77",
+      "change_pct_from_oct30_close": 12.66,
+      "change_pct_from_nov2_close": 11.29,
       "nov30_close": 137.92,
       "period_intraday_low": {
         "date": "2026-11-25",
@@ -88,10 +93,10 @@
         "date": "2026-11-05",
         "close": 123.62
       },
-      "vs_ipo_price_pct": 14.07,
-      "vs_52w_high_pct": -31.75,
-      "trading_sessions": 34,
-      "calculation_note": "Percentages computed from StockAnalysis daily closes."
+      "vs_ipo_price_pct": 12.42,
+      "vs_52w_high_pct": -32.74,
+      "trading_sessions": 35,
+      "calculation_note": "Percentages computed from StockAnalysis daily closes. Dec 21 close $151.77 vs Oct 30 close $134.72 is +12.66%; vs $135 IPO is +12.42%; vs Nov 2 close $136.37 is the recomputed figure."
     },
     "daily_prices": [
       {
@@ -365,6 +370,14 @@
         "low": 148.48,
         "close": 154.0,
         "volume": 383641749
+      },
+      {
+        "date": "2026-12-21",
+        "open": 154.92,
+        "high": 156.76,
+        "low": 150.83,
+        "close": 151.77,
+        "volume": 97149626
       }
     ],
     "tsla_context": {
@@ -373,9 +386,74 @@
       "oct30_close": 399.81,
       "dec7_close": 368.12,
       "dec7_change_pct": -10.36,
-      "source_url": "https://stockanalysis.com/stocks/tsla/history/"
+      "source_url": "https://stockanalysis.com/stocks/tsla/history/",
+      "dec21_close": 391.54,
+      "dec21_change_pct": -0.46
     },
     "stories": [
+      {
+        "id": "spcx-14",
+        "title": "Trump Accounts share gift lands: about 18.4 million shares, roughly $2.8 billion",
+        "date": "2026-12-21",
+        "category": "SPCX Stock",
+        "summary_original": "SpaceX confirmed on Dec 21 that one newly distributed Class A share went into each of 9.2 million claimed Trump Accounts, with Musk adding one of his own per account. Not a Tesla App counted about 18.4 million shares worth roughly $2.8 billion at about $151 per share. SpaceX said more contributions will follow as accounts are claimed. Donated shares generally cannot be sold for five years or until the end of the year the child turns 17, whichever comes first (Axios, TechRepublic).",
+        "why_it_matters": "Newly issued shares add to the share count over time, while the holding restrictions limit near-term selling from these accounts.",
+        "source_name": "SpaceX Investor Relations; Not a Tesla App",
+        "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+        "tags": [
+          "SPCX",
+          "Trump Accounts",
+          "share supply",
+          "dilution"
+        ],
+        "supporting_sources": [
+          "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+          "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts",
+          "https://www.techrepublic.com/article/news-spacex-elon-musk-shares-trump-accounts/"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-13",
+        "title": "Analysts on Dec 21: Freedom Capital Markets starts at Buy, $220; Morgan Stanley holds $300; Jefferies holds $210",
+        "date": "2026-12-21",
+        "category": "SPCX Stock",
+        "summary_original": "StockAnalysis's ratings table (TipRanks data) lists three Dec 21 actions: Freedom Capital Markets (Lyaysyan Sedova) initiated coverage at Buy with a $220 target; Morgan Stanley (Adam Jonas) maintained Buy with a $300 target; Jefferies (Sheila Kahyaoglu) maintained Buy with a $210 target. The overview page shows a Buy consensus from 43 analysts with an average target of $251.36.",
+        "why_it_matters": "New coverage and reiterations around Flight 16 keep the consensus Buy.",
+        "source_name": "StockAnalysis analyst ratings",
+        "source_url": "https://stockanalysis.com/stocks/spcx/ratings/",
+        "tags": [
+          "SPCX",
+          "analysts",
+          "price target"
+        ],
+        "supporting_sources": [
+          "https://www.benzinga.com/news/26/12/64333152/freedom-broker-initiates-coverage-spacex-buy-rating-announces-price-target-220",
+          "https://stockanalysis.com/stocks/spcx/"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-12",
+        "title": "SPCX closes at $151.77, down 1.45%; Flight 16 lifted off about 14 minutes after the bell",
+        "date": "2026-12-21",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed Monday Dec 21 at $151.77, down $2.23 (-1.45%) from Friday's $154.00. It opened at $154.92, traded between $150.83 and $156.76, and volume was 97,149,626 shares. Starship lifted off at about 2:14 p.m. MST, around the 2:00 p.m. MST close, so the booster catch landed after hours; StockAnalysis showed $153.39 (+1.62, +1.07%) after hours at 7:59 p.m. EST (5:59 p.m. MST). Market cap was $2.06T.",
+        "why_it_matters": "The first session after the Sunday scrub; the market's reaction to the booster catch shows up after hours, and the ship catch is set for Tuesday afternoon.",
+        "source_name": "StockAnalysis price history (S&P Global data)",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "tags": [
+          "SPCX",
+          "close",
+          "Flight 16",
+          "after hours"
+        ],
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/",
+          "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-up-after-hours-space-x-catches-super-heavy-booster-after-21-months-on-flight-16/cNdWDWkRaEN"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-01",
         "title": "Midterm shock: SPCX slides as Democrats sweep Congress",
@@ -574,6 +652,90 @@
   },
   "calendar": [
     {
+      "date": "Monthly",
+      "event": "Further SpaceX share distributions (two shares per newly claimed Trump Account) as more accounts are claimed",
+      "type": "share distribution",
+      "status": "upcoming",
+      "source_url": "https://x.com/elonmusk/status/2135050659636400221"
+    },
+    {
+      "date": "2027-01",
+      "event": "Booster 24 static fire planned in Florida; first Florida Starship launch expected January",
+      "type": "launch",
+      "status": "planned",
+      "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Falcon 9 Starlink Group 15-19, 18:21 UTC, Vandenberg SLC-4E (archive listed Dec 23)",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Falcon 9 USSF-494, 01:48 UTC, Vandenberg SLC-4E",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Wednesday: Musk says he will do an hour of Q&A with the SpaceX team about Grok Bot (Dec 20 post)",
+      "type": "corporate",
+      "status": "upcoming",
+      "source_url": "https://x.com/elonmusk/status/2134718289553346720"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Falcon 9 Starlink Group 15-21, 20:02 UTC, Vandenberg SLC-4E (moved from Dec 20)",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Ship 43 tower catch attempt, about 19:45 UTC (12:45 PM MST), if cleared",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Starship Flight 16 launches ~21:14 UTC; Booster 23 caught by tower; Ship 43 reaches orbit and deploys 24 Starlink V3",
+      "type": "launch",
+      "status": "past",
+      "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "SpaceX shares distributed to 9.2 million claimed Trump Accounts (two shares each, SpaceX + Musk)",
+      "type": "share distribution",
+      "status": "past",
+      "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Crew-13 Dragon port relocation at ISS",
+      "type": "space station",
+      "status": "past",
+      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Starship Flight 16 attempt scrubbed: ground-side propellant leak",
+      "type": "launch",
+      "status": "past",
+      "source_url": "https://x.com/SpaceX/status/2134762953823904135"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Super Heavy Booster 24 completes first propellant-loading test at LC-39A",
+      "type": "launch",
+      "status": "past",
+      "source_url": "https://x.com/SpaceX/status/2134459230656864631"
+    },
+    {
       "date": "2026-11-03",
       "event": "U.S. midterm elections; Democrats win both chambers",
       "type": "macro/politics",
@@ -765,6 +927,69 @@
   ],
   "stories": {
     "spcx_stock": [
+      {
+        "id": "spcx-14",
+        "title": "Trump Accounts share gift lands: about 18.4 million shares, roughly $2.8 billion",
+        "date": "2026-12-21",
+        "category": "SPCX Stock",
+        "summary_original": "SpaceX confirmed on Dec 21 that one newly distributed Class A share went into each of 9.2 million claimed Trump Accounts, with Musk adding one of his own per account. Not a Tesla App counted about 18.4 million shares worth roughly $2.8 billion at about $151 per share. SpaceX said more contributions will follow as accounts are claimed. Donated shares generally cannot be sold for five years or until the end of the year the child turns 17, whichever comes first (Axios, TechRepublic).",
+        "why_it_matters": "Newly issued shares add to the share count over time, while the holding restrictions limit near-term selling from these accounts.",
+        "source_name": "SpaceX Investor Relations; Not a Tesla App",
+        "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+        "tags": [
+          "SPCX",
+          "Trump Accounts",
+          "share supply",
+          "dilution"
+        ],
+        "supporting_sources": [
+          "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+          "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts",
+          "https://www.techrepublic.com/article/news-spacex-elon-musk-shares-trump-accounts/"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-13",
+        "title": "Analysts on Dec 21: Freedom Capital Markets starts at Buy, $220; Morgan Stanley holds $300; Jefferies holds $210",
+        "date": "2026-12-21",
+        "category": "SPCX Stock",
+        "summary_original": "StockAnalysis's ratings table (TipRanks data) lists three Dec 21 actions: Freedom Capital Markets (Lyaysyan Sedova) initiated coverage at Buy with a $220 target; Morgan Stanley (Adam Jonas) maintained Buy with a $300 target; Jefferies (Sheila Kahyaoglu) maintained Buy with a $210 target. The overview page shows a Buy consensus from 43 analysts with an average target of $251.36.",
+        "why_it_matters": "New coverage and reiterations around Flight 16 keep the consensus Buy.",
+        "source_name": "StockAnalysis analyst ratings",
+        "source_url": "https://stockanalysis.com/stocks/spcx/ratings/",
+        "tags": [
+          "SPCX",
+          "analysts",
+          "price target"
+        ],
+        "supporting_sources": [
+          "https://www.benzinga.com/news/26/12/64333152/freedom-broker-initiates-coverage-spacex-buy-rating-announces-price-target-220",
+          "https://stockanalysis.com/stocks/spcx/"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-12",
+        "title": "SPCX closes at $151.77, down 1.45%; Flight 16 lifted off about 14 minutes after the bell",
+        "date": "2026-12-21",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed Monday Dec 21 at $151.77, down $2.23 (-1.45%) from Friday's $154.00. It opened at $154.92, traded between $150.83 and $156.76, and volume was 97,149,626 shares. Starship lifted off at about 2:14 p.m. MST, around the 2:00 p.m. MST close, so the booster catch landed after hours; StockAnalysis showed $153.39 (+1.62, +1.07%) after hours at 7:59 p.m. EST (5:59 p.m. MST). Market cap was $2.06T.",
+        "why_it_matters": "The first session after the Sunday scrub; the market's reaction to the booster catch shows up after hours, and the ship catch is set for Tuesday afternoon.",
+        "source_name": "StockAnalysis price history (S&P Global data)",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "tags": [
+          "SPCX",
+          "close",
+          "Flight 16",
+          "after hours"
+        ],
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/",
+          "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-up-after-hours-space-x-catches-super-heavy-booster-after-21-months-on-flight-16/cNdWDWkRaEN"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-01",
         "title": "Midterm shock: SPCX slides as Democrats sweep Congress",
@@ -961,6 +1186,50 @@
       }
     ],
     "spacex_musk_moves": [
+      {
+        "id": "musk-15",
+        "title": "Chamath Palihapitiya says his startup 8090 placed a seven-figure order with SpaceX's AI unit",
+        "date": "2026-12-21",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "Benzinga reported that Chamath Palihapitiya said on Friday (Dec 18) he had signed his first seven-figure purchase order with the AI unit of SpaceX on behalf of his startup 8090, writing on X: \"i see this bill going up...\". He did not disclose the product or contract length.",
+        "why_it_matters": "A visible outside customer for SpaceX's AI business, which produced $7.56B of Q3 2026 revenue.",
+        "source_name": "Benzinga (Dec 21, 2026)",
+        "source_url": "https://www.benzinga.com/markets/prediction-markets/26/12/64334589/chamath-spacexai-seven-figure-order",
+        "tags": [
+          "SpaceX",
+          "AI",
+          "xAI",
+          "customers"
+        ],
+        "url_note": "Benzinga returned HTTP 403 to curl; the article text was read through the fetch tool.",
+        "desk": "WIRE"
+      },
+      {
+        "id": "musk-14",
+        "title": "SpaceX and Musk put two SpaceX shares in each of 9.2 million kids' Trump Accounts",
+        "date": "2026-12-21",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "In a Dec 21 investor release, SpaceX said it had distributed one share of its Class A common stock into every Trump Account claimed as of Dec 17, 2026, funding 9.2 million accounts, and that Musk matched the gift with one additional share of his own per account. That is two shares per child, about 18.4 million shares in total. SpaceX said it will make additional contributions as more accounts are claimed; Musk wrote on X that every month, as more children sign up, they will each receive two SpaceX shares. All children born on or before Dec 31, 2026 are eligible, and families have until December 2028 to claim. Outlets put the first round at about $2.8 billion (Not a Tesla App: about $151 per share, roughly $302 per child). Axios reported the gift came months earlier than expected because Goldman Sachs waived Musk's post-IPO lockup for this purpose. The release also notes Gwynne and Robert Shotwell's separate gift to about 2 million accounts of children ages 11 to 17 this month, and says over 70 million accounts have been created.",
+        "why_it_matters": "It is the first payout of the share gift announced Nov 25, it arrived a day earlier than the Tuesday Dec 22 date Musk had floated, and monthly follow-on distributions are now promised.",
+        "source_name": "SpaceX Investor Relations (Dec 21, 2026)",
+        "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+        "tags": [
+          "SpaceX",
+          "Musk",
+          "Trump Accounts",
+          "share gift",
+          "SPCX"
+        ],
+        "supporting_sources": [
+          "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+          "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts",
+          "https://www.forbes.com/sites/saradorn/2026/12/21/spacex-shares-hit-trump-accounts/",
+          "https://www.techrepublic.com/article/news-spacex-elon-musk-shares-trump-accounts/",
+          "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
+          "https://x.com/elonmusk/status/2135050659636400221"
+        ],
+        "desk": "WIRE"
+      },
       {
         "id": "musk-01",
         "title": "SpaceX picks Qualcomm to build Starlink Mobile's terrestrial 5G network",
@@ -1367,6 +1636,96 @@
     ],
     "rockets_launches": [
       {
+        "id": "rkt-15",
+        "title": "Crew-13 Dragon relocates to Harmony's space-facing port",
+        "date": "2026-12-21",
+        "category": "Rockets & Launches",
+        "summary_original": "At 7:08 a.m. EST (5:08 a.m. MST) on Dec 21, the Crew-13 astronauts relocated their SpaceX Dragon from the Harmony module's forward port to its space-facing port, opening the forward port for NASA's Boeing Starliner-1 mission. NASA called it the sixth port relocation of a crewed Dragon. Crew-13 is scheduled to return in spring 2027.",
+        "why_it_matters": "Routine ISS operations by a SpaceX crew vehicle.",
+        "source_name": "NASA space station blog",
+        "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+        "tags": [
+          "Dragon",
+          "ISS",
+          "Crew-13"
+        ],
+        "supporting_sources": [
+          "https://x.com/SpaceX/status/2134984552179261783"
+        ],
+        "desk": "ORBIT"
+      },
+      {
+        "id": "rkt-13",
+        "title": "Flight 16 flies Dec 21: Booster 23 caught by the tower, Ship 43 reaches orbit and deploys 24 Starlink V3",
+        "date": "2026-12-21",
+        "category": "Rockets & Launches",
+        "summary_original": "Booster 23 and Ship 43 lifted off from Starbase Pad 2 on Monday Dec 21 at about 21:14 UTC (2:14 p.m. MST). The tower's arms caught Super Heavy Booster 23 about 6.5 minutes later; SpaceX posted \"Super Heavy has been caught by Mechazilla!\" at 21:21 UTC. It was the first catch of a V3 booster, the first booster catch at Pad 2, and the fourth Super Heavy catch overall, the first since Flight 8 in March 2025. NASASpaceflight reports the booster overcame an engine out during its landing burn. Ship 43 got a \"Go for orbit\" call, performed its orbital insertion burn (SpaceX, 21:41 UTC) into an orbit of about 275 km, and deployed all 24 Starlink V3 satellites, confirmed at 22:30 UTC (3:30 p.m. MST). SpaceX then said the ship was in a long coast phase of about 21 hours. The ship catch, the second half of the double catch, is planned for Tuesday Dec 22 at about 2:45 p.m. EST (19:45 UTC / 12:45 p.m. MST), only if flight controllers clear the ship to return to the launch site.",
+        "why_it_matters": "Half of the first double catch is done; the ship catch on Tuesday would complete the first full recovery of an orbital launch system.",
+        "source_name": "NASASpaceflight; Teslarati; Space.com; Spaceflight Now",
+        "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+        "tags": [
+          "Starship",
+          "Flight 16",
+          "booster catch",
+          "Booster 23",
+          "Ship 43",
+          "Starlink V3"
+        ],
+        "supporting_sources": [
+          "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+          "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+          "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
+          "https://www.inquirer.com/wires/ap/spacex-starship-blasts-off-test-flight-redo-booster-returns-pad-this-time-20261221.html",
+          "https://x.com/SpaceX/status/2135123539711697034",
+          "https://x.com/SpaceX/status/2135140756843069584"
+        ],
+        "status": "Booster caught; ship catch pending Tue Dec 22",
+        "desk": "ORBIT"
+      },
+      {
+        "id": "rkt-14",
+        "title": "Florida: Super Heavy Booster 24 completes first propellant-loading test at LC-39A",
+        "date": "2026-12-20",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX said on Dec 20 (01:21 UTC, Dec 19 evening MST) that its Cape team had conducted the first propellant loading operation with Super Heavy Booster 24 on the Starship pad at LC-39A. The booster will return to the Gigabay in Florida for engine installs ahead of a planned static fire in January. The tanking test itself took place Friday Dec 18.",
+        "why_it_matters": "A ground-test step toward the first Starship launch from Florida, expected in January.",
+        "source_name": "SpaceX on X; Space.com",
+        "source_url": "https://x.com/SpaceX/status/2134459230656864631",
+        "tags": [
+          "Starship",
+          "Florida",
+          "LC-39A",
+          "Booster 24"
+        ],
+        "supporting_sources": [
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+        ],
+        "desk": "ORBIT"
+      },
+      {
+        "id": "rkt-12",
+        "title": "Starship Flight 16 scrubbed Dec 20 by a ground-side propellant leak",
+        "date": "2026-12-20",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX stood down from the Sunday Dec 20 Flight 16 attempt, posting 'Standing down from today's launch attempt due to a ground side issue' and later explaining that during propellant load it experienced a significant leak in the ground side propellant system. NASASpaceflight reports an automatic abort and hold at T-00:20:54. Musk cited 'questionable weather, some ships too close to flight path and launchpad glitches.' SpaceX retargeted Monday Dec 21 with the same 75-minute window opening at 3:00 p.m. CT.",
+        "why_it_matters": "Pushed the first double-catch attempt back a day, to Monday.",
+        "source_name": "SpaceX on X; NASASpaceflight; Space.com",
+        "source_url": "https://x.com/SpaceX/status/2134762953823904135",
+        "tags": [
+          "Starship",
+          "Flight 16",
+          "scrub"
+        ],
+        "supporting_sources": [
+          "https://x.com/SpaceX/status/2134754168870969669",
+          "https://x.com/elonmusk/status/2134756778826990060",
+          "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+        ],
+        "desk": "ORBIT"
+      },
+      {
         "id": "rkt-01",
         "title": "Starship Flight 15 set for Nov 13 with first double-catch attempt",
         "date": "2026-11-07",
@@ -1556,6 +1915,73 @@
     ],
     "tech_deep_dives": [
       {
+        "id": "tech-14",
+        "title": "Tesla installing two new Powerwall lines at Giga Nevada, building one every 25 seconds",
+        "date": "2026-12-21",
+        "category": "Tech: Energy",
+        "summary_original": "Drive Tesla reported, citing a Tesla Recruiting video posted Monday, that Tesla is installing two new Powerwall production lines at Giga Nevada and builds a Powerwall every 25 seconds. Giga Nevada has built more than one million home energy storage systems and is the only place Tesla makes Powerwall.",
+        "why_it_matters": "Capacity expansion for Tesla's home energy storage.",
+        "source_name": "Drive Tesla",
+        "source_url": "https://driveteslacanada.ca/news/tesla-two-new-powerwall-production-lines-nevada/",
+        "tags": [
+          "Tesla",
+          "Powerwall",
+          "energy",
+          "Giga Nevada"
+        ],
+        "desk": "SYSTEMS"
+      },
+      {
+        "id": "tech-11",
+        "title": "AT&T, T-Mobile and Verizon joint venture picks AST SpaceMobile as its first direct-to-device satellite partner",
+        "date": "2026-12-21",
+        "category": "Tech: Telecom",
+        "summary_original": "The joint venture formed by AT&T, T-Mobile and Verizon announced it has selected AST SpaceMobile as its first strategic direct-to-device satellite partner, to extend coverage beyond terrestrial networks using carrier spectrum and existing phones. The partnership is subject to definitive agreements, and AST expects to begin commercial service in 2027. The release says existing carrier-satellite agreements remain in place.",
+        "why_it_matters": "A competitive move against Starlink Mobile's direct-to-cell service, backed by all three big U.S. carriers.",
+        "source_name": "Verizon newsroom (joint release)",
+        "source_url": "https://www.verizon.com/about/news/att-tmobile-verizon-jv-selects-ast-spacemobile-satellite-partner",
+        "tags": [
+          "Starlink Mobile",
+          "AST SpaceMobile",
+          "telecom",
+          "direct-to-device"
+        ],
+        "desk": "SYSTEMS"
+      },
+      {
+        "id": "tech-13",
+        "title": "MIT study: Colossus 2 nitrogen oxide emissions averaged about 19 times controlled-turbine levels",
+        "date": "2026-12-20",
+        "category": "Tech: Energy",
+        "summary_original": "TechRadar reported MIT researchers' findings, based on NASA's TEMPO satellite, that SpaceX's Colossus 2 AI data center in Memphis released about 870 kg of nitrogen oxides per hour on average, peaking at 1,250 kg, roughly 19 times the expected output from turbines with conventional pollution controls. Only 14 of 69 planned turbines had selective catalytic reduction equipment by July 2026.",
+        "why_it_matters": "Environmental scrutiny of the gas-turbine power behind SpaceX's AI buildout.",
+        "source_name": "TechRadar",
+        "source_url": "https://www.techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space",
+        "tags": [
+          "Colossus",
+          "energy",
+          "gas turbines",
+          "AI data centers"
+        ],
+        "desk": "SYSTEMS"
+      },
+      {
+        "id": "tech-12",
+        "title": "Starlink's 1 Gbps Aviation Performance Kit ready to ship for business jets",
+        "date": "2026-12-19",
+        "category": "Tech: Telecom",
+        "summary_original": "Starlink said its Aviation Performance Kit is ready to ship in limited quantities, bringing downloads of up to 1 Gbps to supported business jets, twice the 500 Mbps ceiling listed for its earlier aviation antenna. Listed specs include uploads up to 100 Mbps and latency as low as 20 ms. The 1 Gbps maximum is tied to the Aviation Global Unlimited plan at $20,000 per month before taxes. Not in the Nov 1-Dec 19 archive, so included here.",
+        "why_it_matters": "Starlink pushes into high-value aviation connectivity; Musk said Dec 19 that gigabit Starlink will also come to commercial airliners.",
+        "source_name": "Tesla North",
+        "source_url": "https://teslanorth.com/2026/12/19/starlink-aviation-performance-kit-private-jets/",
+        "tags": [
+          "Starlink",
+          "aviation",
+          "telecom"
+        ],
+        "desk": "SYSTEMS"
+      },
+      {
         "id": "tech-01",
         "title": "Starfall reentry capsule gets a commercial storefront",
         "date": "2026-11-02",
@@ -1717,6 +2143,15 @@
   "launch_manifest": {
     "completed_nov1_dec19": [
       {
+        "date_utc": "2026-12-21",
+        "time_utc": "~21:14",
+        "vehicle": "Starship (Flight 16)",
+        "mission": "Starlink Group 31-3, 24 Starlink V3; double-catch attempt",
+        "site": "Starbase Pad 2",
+        "outcome": "Booster 23 caught by tower; Ship 43 in orbit, all 24 satellites deployed; ship catch pending Tue Dec 22",
+        "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+      },
+      {
         "date_utc": "2026-11-07",
         "time_utc": "00:48",
         "vehicle": "Falcon 9",
@@ -1861,41 +2296,40 @@
     ],
     "upcoming": [
       {
-        "date": "2026-12-20",
-        "time": "20:45 UTC (12:45 PM MST)",
-        "vehicle": "Falcon 9",
-        "mission": "Starlink Group 15-21 (27 satellites)",
-        "site": "Vandenberg SLC-4E",
-        "status": "Scheduled",
-        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net",
-        "note": "Earlier preview listed Dec 19; moved to Dec 20."
-      },
-      {
-        "date": "2026-12-20",
-        "time": "21:00 UTC / 3:00 PM CT (2:00 PM MST), 75-min window",
-        "vehicle": "Starship (Flight 16)",
-        "mission": "Starlink Group 31-3, 24 Starlink V3; attempt to catch both booster and ship",
-        "site": "Starbase Pad 2, Texas",
-        "status": "Targeted; backups Dec 21-22; else NET Jan 4, 2027",
-        "source_url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+        "date": "2026-12-22",
+        "time": "~19:45 UTC (12:45 PM MST)",
+        "vehicle": "Starship Ship 43",
+        "mission": "Flight 16 ship return and tower catch attempt",
+        "site": "Starbase Pad 2",
+        "status": "Planned, subject to systems checks",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
       },
       {
         "date": "2026-12-23",
         "time": "20:02 UTC",
         "vehicle": "Falcon 9",
-        "mission": "Starlink Group 15-19",
+        "mission": "Starlink Group 15-21 (27 satellites)",
         "site": "Vandenberg SLC-4E",
         "status": "Scheduled",
-        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
       },
       {
         "date": "2026-12-28",
-        "time": "01:48 UTC (Dec 27 evening US)",
+        "time": "01:48 UTC",
         "vehicle": "Falcon 9",
         "mission": "USSF-494 (R-9)",
         "site": "Vandenberg SLC-4E",
         "status": "Scheduled",
-        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "18:21 UTC",
+        "vehicle": "Falcon 9",
+        "mission": "Starlink Group 15-19 (27 satellites)",
+        "site": "Vandenberg SLC-4E",
+        "status": "Scheduled",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
       },
       {
         "date": "2027-01-03",
@@ -1917,20 +2351,20 @@
       },
       {
         "date": "2027-01",
-        "time": "January 2027",
-        "vehicle": "Falcon 9",
-        "mission": "Axiom Mission 5 (Ax-5)",
-        "site": "Cape Canaveral SLC-40",
-        "status": "Date not set",
-        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
-      },
-      {
-        "date": "2027-01",
         "time": "Late January 2027",
         "vehicle": "Falcon Heavy",
         "mission": "Astrobotic Griffin Mission 1 (lunar)",
         "site": "Kennedy LC-39A",
         "status": "Planned",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+      },
+      {
+        "date": "2027-01",
+        "time": "January 2027",
+        "vehicle": "Falcon 9",
+        "mission": "Axiom Mission 5 (Ax-5)",
+        "site": "Cape Canaveral SLC-40",
+        "status": "Date not set",
         "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
       },
       {
@@ -1945,7 +2379,11 @@
     ],
     "notes": [
       "No Falcon Heavy launch occurred in Nov 1 - Dec 19, 2026 per the Wikipedia launch list and SpaceBytes recent-launch table.",
-      "Completed count: 15 SpaceX launches (14 Falcon 9 + 1 Starship)."
+      "Completed count: 15 SpaceX launches (14 Falcon 9 + 1 Starship).",
+      "No Falcon 9 launches appear between Dec 19 (Amazon Leo LF-04) and Dec 23 on Wikipedia's launch list; Starlink 15-21 moved to Dec 23 and Starlink 15-19 to Dec 30.",
+      "Dec 20: Super Heavy Booster 24 completed its first propellant-loading test at LC-39A. SpaceX said the booster returns to the Florida Gigabay for engine installs ahead of a January static fire. Source: https://x.com/SpaceX/status/2134459230656864631",
+      "Dec 21: Crew-13 Dragon relocated from Harmony forward port to the space-facing port. Source: https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+      "Flight 16: Sunday Dec 20 scrubbed for a ground-side propellant leak. Monday Dec 21 liftoff ~21:14 UTC. Booster 23 caught ~21:21 UTC. 24 Starlink V3 deployed ~22:30 UTC. Ship 43 catch targeted Tuesday Dec 22 ~19:45 UTC."
     ]
   },
   "licensed_images": [
@@ -2071,6 +2509,16 @@
     "StockAnalysis overview page was read through a fetch tool because curl received HTTP 403.",
     "Google News redirect links could not be decoded (HTTP 429), so publisher URLs were taken from publisher feeds and web searches. No story now cites only a publisher homepage.",
     "NROL-195 date conflict: Next Spaceflight, Wikipedia and Flight Atlas list Jan 3, 2027 (to be confirmed); one aggregator listed Jan 10.",
-    "Flight 16 FAA license: NASASpaceflight says issued Dec 15; FinanceFeeds says the FAA updated the license Dec 14."
+    "Flight 16 FAA license: NASASpaceflight says issued Dec 15; FinanceFeeds says the FAA updated the license Dec 14.",
+    "Ship 43 catch had not happened as of ~7:00 PM MST Dec 21; it is planned for Tuesday Dec 22 afternoon. The double catch is therefore not complete.",
+    "No verified Tesla Optimus news dated Dec 19-21 was found in Teslarati, Electrek, Not a Tesla App feeds or web searches; only low-reliability aggregator pages.",
+    "No new SpaceX-Tesla merger development found for Dec 19-21; commentary pieces only (e.g., Motley Fool Dec 20 recap that talks fell apart).",
+    "Dollar value of the Trump Accounts gift (~$2.8B, ~18.4M shares) comes from Not a Tesla App and a Reuters headline listed on StockAnalysis; SpaceX's own release gives account counts but no dollar value.",
+    "Liftoff time differs by a minute across outlets (21:13 vs 21:14 UTC).",
+    "SpaceX overview 'Volume' differs from history table (see SPCX notes).",
+    "Q4 2026 earnings date for SpaceX not found.",
+    "Forbes, Axios and Benzinga returned HTTP 403 to curl but were read through the fetch tool.",
+    "X posts: fetched originals only (no retweets or replies) from @SpaceX and @elonmusk after the Dec 19 feed; long posts use full note text. Two long SpaceX posts (coast phase, children shares) are truncated in X's returned text.",
+    "Regular update cadence: the prior conversation record was not accessible from this run, so the existing cadence could not be confirmed here."
   ]
 }

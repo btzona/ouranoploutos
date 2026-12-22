@@ -112,8 +112,8 @@ export function imageById(id: string): LicensedImage {
   return image
 }
 
-export const HERO_STORY_ID = 'rkt-10'
-export const FEATURED_STORY_IDS = ['spcx-10', 'mrg-06', 'rkt-03'] as const
+export const HERO_STORY_ID = 'rkt-13'
+export const FEATURED_STORY_IDS = ['musk-14', 'spcx-12', 'rkt-12'] as const
 
 export const STORY_IMAGES: Record<string, string> = {
   'rkt-10': 'img-06',
@@ -125,6 +125,9 @@ export const STORY_IMAGES: Record<string, string> = {
   'rkt-09': 'img-02',
   'rkt-06': 'img-01',
   'rkt-11': 'img-05',
+  'rkt-12': 'img-06',
+  'rkt-13': 'img-07',
+  'rkt-14': 'img-05',
   'rkt-05': 'img-05',
   'rkt-07': 'img-04',
   'spcx-10': 'img-04',
@@ -180,6 +183,11 @@ export const CHART_CATALYSTS = [
     label: 'Dec 18 surge',
     detail: 'Close $154.00 on 383.6M shares',
   },
+  {
+    date: '2026-12-21',
+    label: 'Flight 16 close',
+    detail: 'Close $151.77, down 1.45%',
+  },
 ] as const
 
 export function calendarBuckets(event: CalendarEvent): CalendarBucket[] {
@@ -220,8 +228,8 @@ export function isUpcomingCalendarStatus(status: string): boolean {
   return status !== 'past'
 }
 
-export const flight16 = archive.launch_manifest.upcoming.find((launch) =>
-  launch.vehicle.includes('Flight 16'),
+export const flight16 = archive.launch_manifest.upcoming.find(
+  (launch) => launch.vehicle.includes('Flight 16') || launch.mission.includes('Flight 16'),
 )
 
 export const latestClose = archive.spcx_stock.daily_prices.at(-1)

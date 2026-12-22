@@ -132,8 +132,13 @@ export interface Archive {
       change_pct: number
       as_of: string
       after_hours: number
+      after_hours_change?: number
+      after_hours_change_pct?: number
+      after_hours_as_of?: string
+      open?: number
       day_range: [number, number]
       volume_dec18: number
+      volume_dec21?: number
       note: string
       source_url: string
     }
@@ -178,6 +183,8 @@ export interface Archive {
     tsla_context: {
       dec18_close: number
       dec18_change_pct: number
+      dec21_close?: number
+      dec21_change_pct?: number
       oct30_close: number
       dec7_close: number
       dec7_change_pct: number

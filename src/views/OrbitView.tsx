@@ -8,6 +8,8 @@ interface Props {
   onOpen: (id: string) => void
 }
 
+const SHIP_CATCH_AT = new Date('2026-12-22T19:45:00Z')
+
 function remaining(target: Date) {
   const delta = Math.max(0, target.getTime() - Date.now())
   const days = Math.floor(delta / 86_400_000)
@@ -20,13 +22,13 @@ function remaining(target: Date) {
 export function OrbitView({ onOpen }: Props) {
   const [query, setQuery] = useState('')
   const [vehicle, setVehicle] = useState('all')
-  const [clock, setClock] = useState(() => remaining(new Date('2026-12-20T21:00:00Z')))
+  const [clock, setClock] = useState(() => remaining(SHIP_CATCH_AT))
   const rocketStories = dispatches.filter((story) => story.section === 'orbit')
-  const flightStory = dispatches.find((story) => story.id === 'rkt-10')
+  const flightStory = dispatches.find((story) => story.id === 'rkt-13')
 
   useEffect(() => {
     const id = window.setInterval(() => {
-      setClock(remaining(new Date('2026-12-20T21:00:00Z')))
+      setClock(remaining(SHIP_CATCH_AT))
     }, 1000)
     return () => window.clearInterval(id)
   }, [])
@@ -44,7 +46,7 @@ export function OrbitView({ onOpen }: Props) {
       <div className="section-head">
         <div>
           <h2>Orbit</h2>
-          <p>Starship, Falcon, and the Nov 1–Dec 19 launch log.</p>
+          <p>Starship, Falcon, and the Nov 1–Dec 21 launch log.</p>
         </div>
       </div>
 
@@ -54,15 +56,20 @@ export function OrbitView({ onOpen }: Props) {
             <span>Mission brief</span>
             <span>Starship Flight 16</span>
           </div>
-          <h3>Double-catch attempt · Dec 20</h3>
+          <h3>In flight — Booster 23 caught Dec 21</h3>
+          <p>
+            IN FLIGHT — BOOSTER 23 CAUGHT DEC 21; SHIP 43 CATCH TARGETED TUE DEC 22 ~12:45 PM MST
+            (19:45 UTC)
+          </p>
+          <p className="note">
+            Sun Dec 20 scrub for a ground-side propellant leak. Mon Dec 21 liftoff ~2:14 PM MST.
+            Mechazilla caught Booster 23 at 2:21 PM MST. 24 Starlink V3 satellites deployed at 3:30 PM
+            MST.
+          </p>
           {flight16 ? (
-            <>
-              <p>{flight16.mission}</p>
-              <p className="note">
-                {flight16.date} · {flight16.time} · {flight16.site}
-              </p>
-              <p className="note">{flight16.status}</p>
-            </>
+            <p className="note">
+              Next: {flight16.date} · {flight16.time} · {flight16.site} · {flight16.status}
+            </p>
           ) : null}
           <div className="countdown-clock" aria-live="polite">
             <div><b>{clock.days}</b><span>Days</span></div>
@@ -71,7 +78,8 @@ export function OrbitView({ onOpen }: Props) {
             <div><b>{clock.seconds}</b><span>Sec</span></div>
           </div>
           <p className="note">
-            Countdown targets the verified 21:00 UTC window open on Dec 20, 2026.
+            Countdown targets the verified Ship 43 catch window, about 19:45 UTC on Dec 22, 2026, only
+            if flight controllers clear the ship to return.
             {clock.done ? ' Window open or elapsed; check the source for the live call.' : ''}
           </p>
           {flightStory ? (

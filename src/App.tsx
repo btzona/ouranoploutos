@@ -97,9 +97,11 @@ export default function App() {
 
       <div className="telemetry" aria-label="Market and mission telemetry">
         <span className="amber">
-          SPCX {formatUsd(latest.close)} ({formatPct(latest.change_pct)} · {formatPct(since)} since Nov 1)
+          SPCX {formatUsd(latest.close)} ({formatPct(latest.change_pct)} · {formatPct(since)} since Nov 1 · AH{' '}
+          {formatUsd(latest.after_hours)})
         </span>
-        <span className="cyan">Starship Flight 16: Dec 20 double catch</span>
+        <span className="cyan">Starship Flight 16: Booster 23 caught Dec 21 · Ship 43 catch Dec 22</span>
+        <span>Trump Accounts: 2 SPCX shares paid to 9.2M kids Dec 21</span>
         <span>TSLA merger: talks ended Dec 7</span>
         <span className="green">Optimus line commissioned Dec 3</span>
       </div>
@@ -121,7 +123,7 @@ export default function App() {
           <div className="edition">
             <span className="led on" /> Edition close
             <br />
-            Dec 19, 2026
+            Dec 21, 2026
             <br />
             {dispatches.length} dispatches
           </div>

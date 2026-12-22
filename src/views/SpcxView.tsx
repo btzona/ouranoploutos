@@ -75,19 +75,27 @@ export function SpcxView({ onOpen }: Props) {
           <div className="ticker">SPCX · NASDAQ · CLASS A</div>
           <strong>{formatUsd(latest.close)}</strong>
           <div className={latest.change >= 0 ? 'up' : 'down'}>
-            {latest.change >= 0 ? '+' : ''}
-            {formatUsd(latest.change)} ({formatPct(latest.change_pct)}) ·{' '}
+            {latest.change >= 0 ? '+' : '-'}
+            {formatUsd(Math.abs(latest.change))} ({formatPct(latest.change_pct)}) ·{' '}
             {formatPct(perf.change_pct_from_oct30_close)} since Nov 1
           </div>
           <p className="note">{latest.as_of}. {latest.note}</p>
         </div>
         <div className="panel">
           <h3>Session tape</h3>
-          <p className="note">After-hours {formatUsd(latest.after_hours)}</p>
+          <p className="note">
+            After-hours {formatUsd(latest.after_hours)}
+            {latest.after_hours_change_pct !== undefined
+              ? ` (${formatPct(latest.after_hours_change_pct)})`
+              : ''}
+            {latest.after_hours_as_of ? ` · ${latest.after_hours_as_of}` : ''}
+          </p>
           <p className="note">
             Day range {formatUsd(latest.day_range[0])} – {formatUsd(latest.day_range[1])}
           </p>
-          <p className="note">Volume {latest.volume_dec18.toLocaleString('en-US')}</p>
+          <p className="note">
+            Volume {(latest.volume_dec21 ?? latest.volume_dec18).toLocaleString('en-US')}
+          </p>
           <p className="note">
             Window intraday low {formatUsd(perf.period_intraday_low.low)} on {formatDate(perf.period_intraday_low.date)}
           </p>
@@ -144,7 +152,7 @@ export function SpcxView({ onOpen }: Props) {
 
       <div className="panel hud-frame">
         <div className="chart-toolbar">
-          <h3>Daily closes and volume · Nov 2 – Dec 18</h3>
+          <h3>Daily closes and volume · Nov 2 – Dec 21</h3>
           <a
             className="btn chart-full"
             href={SPCX_FULL_CHART_URL}
@@ -157,8 +165,8 @@ export function SpcxView({ onOpen }: Props) {
         <PriceChart />
         <p className="note">
           {perf.trading_sessions} sessions. Nov 30 close {formatUsd(perf.nov30_close)}. From Nov 2 close:{' '}
-          {formatPct(perf.change_pct_from_nov2_close)}. Volume on Dec 18:{' '}
-          {formatVolume(latest.volume_dec18)}.
+          {formatPct(perf.change_pct_from_nov2_close)}. Volume on Dec 21:{' '}
+          {formatVolume(latest.volume_dec21 ?? latest.volume_dec18)}.
         </p>
       </div>
 

@@ -18,6 +18,28 @@
   "stories": {
     "robotics": [
       {
+        "id": "robo-13",
+        "title": "Mechazilla's arms catch Super Heavy Booster 23 on Flight 16",
+        "date": "2026-12-21",
+        "category": "Robotics: SpaceX Robotics",
+        "summary_original": "The launch tower's robotic chopstick arms caught Super Heavy Booster 23 about 6.5 minutes after Flight 16 lifted off on Dec 21. NASASpaceflight describes the booster pitching and sliding toward the tower during the landing burn, rolling to align its grid fins, then pitching away to settle into the arms, and says teams lowered the booster back onto the Pad 2 mount afterward. The same arms are due to attempt the Ship 43 catch on Tuesday Dec 22.",
+        "why_it_matters": "The tower arms are SpaceX's core recovery robot; catching both stages depends on them.",
+        "source_name": "NASASpaceflight; SpaceX on X",
+        "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+        "tags": [
+          "Mechazilla",
+          "booster catch",
+          "Starship",
+          "robotics"
+        ],
+        "supporting_sources": [
+          "https://x.com/SpaceX/status/2135123539711697034",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+        ],
+        "desk": "ROBOTICS",
+        "subcategory": "spacex_aerospace_robotics"
+      },
+      {
         "id": "robo-01",
         "title": "Musk: Tesla will 'probably rent' Optimus robots instead of selling them",
         "date": "2026-11-06",

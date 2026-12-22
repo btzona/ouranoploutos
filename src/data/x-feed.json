@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T12:57:00-07:00",
+  "fetched_at": "2026-12-21T19:02:00-07:00",
   "accounts": [
     {
       "handle": "SpaceX",
@@ -13,6 +13,486 @@
     }
   ],
   "posts": [
+    {
+      "id": "2135169835537469642",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T00:25:32.000Z",
+      "text": "Liftoff and return of Super Heavy Booster 23, the first V3 booster to launch and return for catch https://t.co/A0xVIIPper",
+      "url": "https://x.com/SpaceX/status/2135169835537469642",
+      "metrics": {
+        "bookmark_count": 271,
+        "impression_count": 215746,
+        "like_count": 6136,
+        "quote_count": 80,
+        "reply_count": 181,
+        "retweet_count": 779
+      }
+    },
+    {
+      "id": "2135148326664495266",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T23:00:04.000Z",
+      "text": "🇺🇸🇺🇸 https://t.co/0hHvfQJn39",
+      "url": "https://x.com/elonmusk/status/2135148326664495266",
+      "metrics": {
+        "bookmark_count": 105,
+        "impression_count": 740871,
+        "like_count": 5599,
+        "quote_count": 25,
+        "reply_count": 434,
+        "retweet_count": 523
+      }
+    },
+    {
+      "id": "2135148038163190229",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T22:58:56.000Z",
+      "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
+      "url": "https://x.com/elonmusk/status/2135148038163190229",
+      "metrics": {
+        "bookmark_count": 748,
+        "impression_count": 1771688,
+        "like_count": 36658,
+        "quote_count": 263,
+        "reply_count": 1726,
+        "retweet_count": 3229
+      }
+    },
+    {
+      "id": "2135141196024430752",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T22:31:44.000Z",
+      "text": "Starship is now in a long coast phase around Earth. Teams will monitor Starship’s systems as it orbits Earth for the next ~21 hours. The flight control team has several options to end the mission early and return Starship to precleared areas of the Pacific Ocean if needed, but",
+      "url": "https://x.com/SpaceX/status/2135141196024430752",
+      "metrics": {
+        "bookmark_count": 178,
+        "impression_count": 368565,
+        "like_count": 11481,
+        "quote_count": 57,
+        "reply_count": 190,
+        "retweet_count": 890
+      }
+    },
+    {
+      "id": "2135140756843069584",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T22:30:00.000Z",
+      "text": "Payload deploy complete. All 24 @Starlink V3 satellites are in orbit https://t.co/sUH9bq9PJj",
+      "url": "https://x.com/SpaceX/status/2135140756843069584",
+      "metrics": {
+        "bookmark_count": 163,
+        "impression_count": 431663,
+        "like_count": 6857,
+        "quote_count": 93,
+        "reply_count": 166,
+        "retweet_count": 760
+      }
+    },
+    {
+      "id": "2135137118473035847",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T22:15:32.000Z",
+      "text": "Views from orbit powered by @Starlink https://t.co/DrjZgYouCY",
+      "url": "https://x.com/SpaceX/status/2135137118473035847",
+      "metrics": {
+        "bookmark_count": 333,
+        "impression_count": 557212,
+        "like_count": 7357,
+        "quote_count": 90,
+        "reply_count": 191,
+        "retweet_count": 844
+      }
+    },
+    {
+      "id": "2135133225840472487",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T22:00:04.000Z",
+      "text": "Each Starlink V3 satellite has >10X the bandwidth of V2 https://t.co/usIA08Dpil",
+      "url": "https://x.com/elonmusk/status/2135133225840472487",
+      "metrics": {
+        "bookmark_count": 192,
+        "impression_count": 927981,
+        "like_count": 9279,
+        "quote_count": 61,
+        "reply_count": 592,
+        "retweet_count": 912
+      }
+    },
+    {
+      "id": "2135132957543161906",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:59:00.000Z",
+      "text": "Deployment of 24 @Starlink V3 satellites underway https://t.co/aVXdExlCON",
+      "url": "https://x.com/SpaceX/status/2135132957543161906",
+      "metrics": {
+        "bookmark_count": 137,
+        "impression_count": 716564,
+        "like_count": 4804,
+        "quote_count": 67,
+        "reply_count": 122,
+        "retweet_count": 498
+      }
+    },
+    {
+      "id": "2135128828116611551",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:42:36.000Z",
+      "text": "Starship now in orbit https://t.co/Vy5GAVEa3T",
+      "url": "https://x.com/elonmusk/status/2135128828116611551",
+      "metrics": {
+        "bookmark_count": 183,
+        "impression_count": 937218,
+        "like_count": 11668,
+        "quote_count": 76,
+        "reply_count": 781,
+        "retweet_count": 1167
+      }
+    },
+    {
+      "id": "2135128499014787518",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:41:17.000Z",
+      "text": "Starship performs its orbital insertion burn and is now orbiting Earth https://t.co/p1FQZWPc4W",
+      "url": "https://x.com/SpaceX/status/2135128499014787518",
+      "metrics": {
+        "bookmark_count": 184,
+        "impression_count": 945704,
+        "like_count": 7478,
+        "quote_count": 104,
+        "reply_count": 170,
+        "retweet_count": 780
+      }
+    },
+    {
+      "id": "2135127761740050755",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:38:21.000Z",
+      "text": "Fourth catch today https://t.co/PmgtlqIhGy",
+      "url": "https://x.com/elonmusk/status/2135127761740050755",
+      "metrics": {
+        "bookmark_count": 506,
+        "impression_count": 1088038,
+        "like_count": 26400,
+        "quote_count": 200,
+        "reply_count": 1396,
+        "retweet_count": 2741
+      }
+    },
+    {
+      "id": "2135127636913377552",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:37:52.000Z",
+      "text": "Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth https://t.co/tL2WAJfGHa",
+      "url": "https://x.com/SpaceX/status/2135127636913377552",
+      "metrics": {
+        "bookmark_count": 148,
+        "impression_count": 428316,
+        "like_count": 5491,
+        "quote_count": 53,
+        "reply_count": 127,
+        "retweet_count": 604
+      }
+    },
+    {
+      "id": "2135126646072168483",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:33:55.000Z",
+      "text": "K3 or bust! https://t.co/jahV8RNR8a",
+      "url": "https://x.com/elonmusk/status/2135126646072168483",
+      "metrics": {
+        "bookmark_count": 182,
+        "impression_count": 787255,
+        "like_count": 5659,
+        "quote_count": 37,
+        "reply_count": 303,
+        "retweet_count": 587
+      }
+    },
+    {
+      "id": "2135124498743464277",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:25:23.000Z",
+      "text": "Starship launch livestream https://t.co/TO1mtzTDnU",
+      "url": "https://x.com/elonmusk/status/2135124498743464277",
+      "metrics": {
+        "bookmark_count": 185,
+        "impression_count": 1085011,
+        "like_count": 7892,
+        "quote_count": 51,
+        "reply_count": 576,
+        "retweet_count": 804
+      }
+    },
+    {
+      "id": "2135124257197773185",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:24:26.000Z",
+      "text": "Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are good to proceed to orbit today https://t.co/L4HuWcjiNZ",
+      "url": "https://x.com/SpaceX/status/2135124257197773185",
+      "metrics": {
+        "bookmark_count": 162,
+        "impression_count": 449059,
+        "like_count": 5919,
+        "quote_count": 50,
+        "reply_count": 139,
+        "retweet_count": 631
+      }
+    },
+    {
+      "id": "2135124215925707195",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:24:16.000Z",
+      "text": "We caught the Booster!! 🚀🚀❤️❤️ https://t.co/NnEtPIrI2j",
+      "url": "https://x.com/elonmusk/status/2135124215925707195",
+      "metrics": {
+        "bookmark_count": 1780,
+        "impression_count": 2558521,
+        "like_count": 100311,
+        "quote_count": 659,
+        "reply_count": 4507,
+        "retweet_count": 8520
+      }
+    },
+    {
+      "id": "2135123539711697034",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:21:35.000Z",
+      "text": "Super Heavy has been caught by Mechazilla! https://t.co/lqsrIwiS50",
+      "url": "https://x.com/SpaceX/status/2135123539711697034",
+      "metrics": {
+        "bookmark_count": 2908,
+        "impression_count": 4199730,
+        "like_count": 59500,
+        "quote_count": 2150,
+        "reply_count": 1753,
+        "retweet_count": 8846
+      }
+    },
+    {
+      "id": "2135122586644189635",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:17:47.000Z",
+      "text": "Hot-staging separation! Starship’s Raptor engines have ignited, and the Super Heavy is boosting back toward Starbase for a catch https://t.co/YmFf7JxJdW",
+      "url": "https://x.com/SpaceX/status/2135122586644189635",
+      "metrics": {
+        "bookmark_count": 228,
+        "impression_count": 484148,
+        "like_count": 6846,
+        "quote_count": 59,
+        "reply_count": 153,
+        "retweet_count": 876
+      }
+    },
+    {
+      "id": "2135121847352004900",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:14:51.000Z",
+      "text": "Liftoff of Starship! https://t.co/yumdoNmyGE",
+      "url": "https://x.com/SpaceX/status/2135121847352004900",
+      "metrics": {
+        "bookmark_count": 595,
+        "impression_count": 643534,
+        "like_count": 12955,
+        "quote_count": 275,
+        "reply_count": 377,
+        "retweet_count": 2052
+      }
+    },
+    {
+      "id": "2135121444560388385",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:13:15.000Z",
+      "text": "Clock has resumed counting down",
+      "url": "https://x.com/SpaceX/status/2135121444560388385",
+      "metrics": {
+        "bookmark_count": 50,
+        "impression_count": 432169,
+        "like_count": 3512,
+        "quote_count": 10,
+        "reply_count": 60,
+        "retweet_count": 206
+      }
+    },
+    {
+      "id": "2135120670585754087",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:10:11.000Z",
+      "text": "T-60 seconds and holding. Teams are using this time for final checks. All systems continue to look good for today’s flight test",
+      "url": "https://x.com/SpaceX/status/2135120670585754087",
+      "metrics": {
+        "bookmark_count": 45,
+        "impression_count": 371224,
+        "like_count": 2573,
+        "quote_count": 10,
+        "reply_count": 59,
+        "retweet_count": 216
+      }
+    },
+    {
+      "id": "2135120199313657889",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:08:18.000Z",
+      "text": "Starship T-0 in 2 minutes",
+      "url": "https://x.com/elonmusk/status/2135120199313657889",
+      "metrics": {
+        "bookmark_count": 172,
+        "impression_count": 2048323,
+        "like_count": 13753,
+        "quote_count": 85,
+        "reply_count": 984,
+        "retweet_count": 823
+      }
+    },
+    {
+      "id": "2135119342614245502",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:04:54.000Z",
+      "text": "Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet https://t.co/AW4xlzPkqA",
+      "url": "https://x.com/SpaceX/status/2135119342614245502",
+      "metrics": {
+        "bookmark_count": 134,
+        "impression_count": 426745,
+        "like_count": 4373,
+        "quote_count": 36,
+        "reply_count": 110,
+        "retweet_count": 514
+      }
+    },
+    {
+      "id": "2135119189954449479",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:04:18.000Z",
+      "text": "The mission profile for Starship Flight 16 https://t.co/5rgTraIINP",
+      "url": "https://x.com/SpaceX/status/2135119189954449479",
+      "metrics": {
+        "bookmark_count": 235,
+        "impression_count": 360622,
+        "like_count": 3882,
+        "quote_count": 37,
+        "reply_count": 61,
+        "retweet_count": 443
+      }
+    },
+    {
+      "id": "2135119159746851230",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:04:10.000Z",
+      "text": "Our Starlink production facility in Bastrop, Texas, is home to the production of @Starlink user terminals and where our future SI satellites, Starmind, will be built https://t.co/3iz9UPloZj",
+      "url": "https://x.com/SpaceX/status/2135119159746851230",
+      "metrics": {
+        "bookmark_count": 176,
+        "impression_count": 614513,
+        "like_count": 2574,
+        "quote_count": 26,
+        "reply_count": 67,
+        "retweet_count": 296
+      }
+    },
+    {
+      "id": "2135118325709426849",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:00:52.000Z",
+      "text": "At our supercomputer sites, we are committed to creating jobs and hiring locally, investing in critical infrastructure, expanding local tax bases, and working alongside communities to build a future that benefits the people who live there → https://t.co/vLsyeGEVOF https://t.co/oue9J7DDBG",
+      "url": "https://x.com/SpaceX/status/2135118325709426849",
+      "metrics": {
+        "bookmark_count": 89,
+        "impression_count": 255080,
+        "like_count": 2470,
+        "quote_count": 10,
+        "reply_count": 55,
+        "retweet_count": 288
+      }
+    },
+    {
+      "id": "2135116430555091436",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T20:53:20.000Z",
+      "text": "Starship is changing how humanity launches to space. Full and rapid reusability will make space access look like air travel—thousands of vehicles moving safely through the skies. After Flight 15’s first return and tower catch, a new era is underway https://t.co/rHcgxC5aiN",
+      "url": "https://x.com/SpaceX/status/2135116430555091436",
+      "metrics": {
+        "bookmark_count": 161,
+        "impression_count": 412671,
+        "like_count": 4283,
+        "quote_count": 35,
+        "reply_count": 128,
+        "retweet_count": 491
+      }
+    },
+    {
+      "id": "2135112233546108970",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T20:36:39.000Z",
+      "text": "Propellant load is underway for today’s launch",
+      "url": "https://x.com/SpaceX/status/2135112233546108970",
+      "metrics": {
+        "bookmark_count": 63,
+        "impression_count": 409202,
+        "like_count": 4160,
+        "quote_count": 29,
+        "reply_count": 107,
+        "retweet_count": 378
+      }
+    },
+    {
+      "id": "2135109818964717922",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T20:27:03.000Z",
+      "text": "Watch Starship Flight 16 https://t.co/Hn6kdGP8w2",
+      "url": "https://x.com/SpaceX/status/2135109818964717922",
+      "metrics": {
+        "bookmark_count": 3140,
+        "impression_count": 1979781,
+        "like_count": 36760,
+        "quote_count": 864,
+        "reply_count": 2408,
+        "retweet_count": 5051
+      }
+    },
+    {
+      "id": "2135109466072957273",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T20:25:39.000Z",
+      "text": "Starship liftoff in 45 minutes! https://t.co/o9isEYQOQC",
+      "url": "https://x.com/elonmusk/status/2135109466072957273",
+      "metrics": {
+        "bookmark_count": 249,
+        "impression_count": 1113748,
+        "like_count": 13421,
+        "quote_count": 132,
+        "reply_count": 1004,
+        "retweet_count": 1327
+      }
+    },
     {
       "id": "2134363928826159404",
       "handle": "SpaceX",
@@ -114,7 +594,7 @@
       "handle": "SpaceX",
       "name": "SpaceX",
       "created_at": "2026-12-19T11:27:07.000Z",
-      "text": "Falcon 9\u2019s first stage has landed on the A Shortfall of Gravitas droneship https://t.co/wz8pNbC9ID",
+      "text": "Falcon 9’s first stage has landed on the A Shortfall of Gravitas droneship https://t.co/wz8pNbC9ID",
       "url": "https://x.com/SpaceX/status/2134249162304557263",
       "metrics": {
         "bookmark_count": 95,
@@ -274,7 +754,7 @@
       "handle": "SpaceX",
       "name": "SpaceX",
       "created_at": "2026-12-19T00:03:35.000Z",
-      "text": "Every American deserves access to affordable, reliable high-speed broadband. \n \nNot only is SpaceX providing ubiquitous broadband connectivity in America today, we have agreed to go \u201cabove and beyond\u201d and provide it to BEAD-eligible households without taking any taxpayer money. https://t.co/1l3aKHirIt",
+      "text": "Every American deserves access to affordable, reliable high-speed broadband. \n \nNot only is SpaceX providing ubiquitous broadband connectivity in America today, we have agreed to go “above and beyond” and provide it to BEAD-eligible households without taking any taxpayer money. https://t.co/1l3aKHirIt",
       "url": "https://x.com/SpaceX/status/2134077146549158116",
       "metrics": {
         "bookmark_count": 709,
@@ -370,7 +850,7 @@
       "handle": "elonmusk",
       "name": "Elon Musk",
       "created_at": "2026-12-18T18:32:48.000Z",
-      "text": "In case you\u2019re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects https://t.co/Md7mla1Xl1",
+      "text": "In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects https://t.co/Md7mla1Xl1",
       "url": "https://x.com/elonmusk/status/2133993902692548961",
       "metrics": {
         "bookmark_count": 2739,
@@ -402,7 +882,7 @@
       "handle": "SpaceX",
       "name": "SpaceX",
       "created_at": "2026-12-18T01:21:17.000Z",
-      "text": "Super Heavy Booster 24 on the launch mount at pad 39A at NASA\u2019s Kennedy Space Center in Florida https://t.co/Cgd1oBkVqc",
+      "text": "Super Heavy Booster 24 on the launch mount at pad 39A at NASA’s Kennedy Space Center in Florida https://t.co/Cgd1oBkVqc",
       "url": "https://x.com/SpaceX/status/2133734313174729170",
       "metrics": {
         "bookmark_count": 548,
@@ -418,7 +898,7 @@
       "handle": "SpaceX",
       "name": "SpaceX",
       "created_at": "2026-12-17T17:47:52.000Z",
-      "text": "Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA\u2019s Kennedy Space Center in Florida. The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday https://t.co/RDhgnbTM4C",
+      "text": "Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday https://t.co/RDhgnbTM4C",
       "url": "https://x.com/SpaceX/status/2133620207138586924",
       "metrics": {
         "bookmark_count": 572,
@@ -450,7 +930,7 @@
       "handle": "SpaceX",
       "name": "SpaceX",
       "created_at": "2026-12-17T06:31:36.000Z",
-      "text": "Falcon 9\u2019s first stage lands on the Of Course I Still Love You droneship https://t.co/1VTffVPUtu",
+      "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/1VTffVPUtu",
       "url": "https://x.com/SpaceX/status/2133450016438018557",
       "metrics": {
         "bookmark_count": 175,
