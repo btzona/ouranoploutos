@@ -46,6 +46,14 @@ export function MergerWatch({ onOpen }: Props) {
             </b>
           </span>
         ) : null}
+        {tsla.dec22_close !== undefined && tsla.dec22_change_pct !== undefined ? (
+          <span>
+            TSLA Dec 22 {formatUsd(tsla.dec22_close)}{' '}
+            <b className={tsla.dec22_change_pct >= 0 ? 'up' : 'down'}>
+              {formatPct(tsla.dec22_change_pct)}
+            </b>
+          </span>
+        ) : null}
         <span>Oct 30 close {formatUsd(tsla.oct30_close)}</span>
       </div>
       {ended ? (

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T19:02:00-07:00",
+  "fetched_at": "2026-12-22T17:30:00-07:00",
   "accounts": [
     {
       "handle": "SpaceX",
@@ -13,6 +13,310 @@
     }
   ],
   "posts": [
+    {
+      "id": "2135514014935302604",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T23:13:11.000Z",
+      "text": "✨To the Stars ✨ https://t.co/UJmm8p8pUO",
+      "url": "https://x.com/elonmusk/status/2135514014935302604",
+      "metrics": {
+        "bookmark_count": 317,
+        "impression_count": 633974,
+        "like_count": 14453,
+        "quote_count": 164,
+        "reply_count": 1087,
+        "retweet_count": 1418
+      }
+    },
+    {
+      "id": "2135491927021932996",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T21:45:25.000Z",
+      "text": "Humanity now has a fully reusable rocket.\n \nStarship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary → https://t.co/nMgQ5gtfUi https://t.co/GisEzMkHH4",
+      "url": "https://x.com/SpaceX/status/2135491927021932996",
+      "metrics": {
+        "bookmark_count": 2460,
+        "impression_count": 924250,
+        "like_count": 33144,
+        "quote_count": 908,
+        "reply_count": 856,
+        "retweet_count": 6000
+      }
+    },
+    {
+      "id": "2135474433292898325",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:35:54.000Z",
+      "text": "Catch as catch can  https://t.co/qqgi5gF8yZ",
+      "url": "https://x.com/elonmusk/status/2135474433292898325",
+      "metrics": {
+        "bookmark_count": 1014,
+        "impression_count": 1717730,
+        "like_count": 40567,
+        "quote_count": 411,
+        "reply_count": 2016,
+        "retweet_count": 3454
+      }
+    },
+    {
+      "id": "2135465970013499459",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:02:16.000Z",
+      "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets. \n\nCongratulations to the incredible SpaceX team! Best rocket engineers ever.\n\n✨ Ad Astra ✨",
+      "url": "https://x.com/elonmusk/status/2135465970013499459",
+      "metrics": {
+        "bookmark_count": 4977,
+        "impression_count": 2796624,
+        "like_count": 160297,
+        "quote_count": 2215,
+        "reply_count": 7465,
+        "retweet_count": 20853
+      }
+    },
+    {
+      "id": "2135462210201907359",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:47:20.000Z",
+      "text": "This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the entire SpaceX team!",
+      "url": "https://x.com/SpaceX/status/2135462210201907359",
+      "metrics": {
+        "bookmark_count": 612,
+        "impression_count": 617119,
+        "like_count": 27397,
+        "quote_count": 370,
+        "reply_count": 669,
+        "retweet_count": 3279
+      }
+    },
+    {
+      "id": "2135462114399494413",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:46:57.000Z",
+      "text": "Mechazilla catches Starship! https://t.co/LkOmRfawyQ",
+      "url": "https://x.com/SpaceX/status/2135462114399494413",
+      "metrics": {
+        "bookmark_count": 3346,
+        "impression_count": 3616908,
+        "like_count": 66116,
+        "quote_count": 3453,
+        "reply_count": 2549,
+        "retweet_count": 11380
+      }
+    },
+    {
+      "id": "2135461413741011085",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:44:10.000Z",
+      "text": "Starship is executing a banking maneuver and final approach as it returns to Starbase for a catch https://t.co/mFplzYBnoM",
+      "url": "https://x.com/SpaceX/status/2135461413741011085",
+      "metrics": {
+        "bookmark_count": 282,
+        "impression_count": 417507,
+        "like_count": 9262,
+        "quote_count": 79,
+        "reply_count": 210,
+        "retweet_count": 851
+      }
+    },
+    {
+      "id": "2135458009702666748",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T19:30:39.000Z",
+      "text": "Starship entering the atmosphere  https://t.co/XEhvIlaet7",
+      "url": "https://x.com/elonmusk/status/2135458009702666748",
+      "metrics": {
+        "bookmark_count": 1053,
+        "impression_count": 1738895,
+        "like_count": 32040,
+        "quote_count": 263,
+        "reply_count": 1623,
+        "retweet_count": 3023
+      }
+    },
+    {
+      "id": "2135456917824696570",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:26:18.000Z",
+      "text": "Starship is reentering Earth’s atmosphere https://t.co/jqgkNmItvK",
+      "url": "https://x.com/SpaceX/status/2135456917824696570",
+      "metrics": {
+        "bookmark_count": 372,
+        "impression_count": 1517583,
+        "like_count": 9486,
+        "quote_count": 156,
+        "reply_count": 196,
+        "retweet_count": 1134
+      }
+    },
+    {
+      "id": "2135451845967634938",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T19:06:09.000Z",
+      "text": "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. \n\nIt is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys. https://t.co/1Hbi5x0t1U",
+      "url": "https://x.com/elonmusk/status/2135451845967634938",
+      "metrics": {
+        "bookmark_count": 2206,
+        "impression_count": 2071240,
+        "like_count": 44079,
+        "quote_count": 743,
+        "reply_count": 2038,
+        "retweet_count": 5354
+      }
+    },
+    {
+      "id": "2135450804199043284",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T19:02:01.000Z",
+      "text": "Neuralink is many leagues ahead of any other brain interface technology. \n\nIt is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them. https://t.co/gzFgQFnaFZ",
+      "url": "https://x.com/elonmusk/status/2135450804199043284",
+      "metrics": {
+        "bookmark_count": 523,
+        "impression_count": 2285333,
+        "like_count": 8832,
+        "quote_count": 66,
+        "reply_count": 675,
+        "retweet_count": 1127
+      }
+    },
+    {
+      "id": "2135448007923401142",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T18:50:54.000Z",
+      "text": "Deorbit burn complete. Starship is on course to reenter Earth’s atmosphere ahead of a planned catch at Starbase in ~1 hour https://t.co/VPWGBnAhNj",
+      "url": "https://x.com/SpaceX/status/2135448007923401142",
+      "metrics": {
+        "bookmark_count": 208,
+        "impression_count": 546160,
+        "like_count": 7345,
+        "quote_count": 122,
+        "reply_count": 155,
+        "retweet_count": 800
+      }
+    },
+    {
+      "id": "2135446949251985744",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T18:46:42.000Z",
+      "text": "Teams moved the Super Heavy booster from the pad overnight, clearing the way for Starship’s return https://t.co/X1XOcEvBW8",
+      "url": "https://x.com/SpaceX/status/2135446949251985744",
+      "metrics": {
+        "bookmark_count": 492,
+        "impression_count": 475219,
+        "like_count": 9379,
+        "quote_count": 43,
+        "reply_count": 108,
+        "retweet_count": 810
+      }
+    },
+    {
+      "id": "2135436168946676112",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:03:51.000Z",
+      "text": "Starship is about to reentry the atmosphere and attempt to be caught by the tower! https://t.co/TO1mtzTDnU",
+      "url": "https://x.com/elonmusk/status/2135436168946676112",
+      "metrics": {
+        "bookmark_count": 480,
+        "impression_count": 1337916,
+        "like_count": 17810,
+        "quote_count": 158,
+        "reply_count": 1097,
+        "retweet_count": 1803
+      }
+    },
+    {
+      "id": "2135431949602717767",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T17:47:05.000Z",
+      "text": "Starship is proceeding past the final checkpoint and is go for return to launch site. Tune in as coverage resumes for Starship’s catch in ~60 minutes → https://t.co/Hn6kdGP8w2 https://t.co/8ZxXYRgb9m",
+      "url": "https://x.com/SpaceX/status/2135431949602717767",
+      "metrics": {
+        "bookmark_count": 309,
+        "impression_count": 588611,
+        "like_count": 7910,
+        "quote_count": 140,
+        "reply_count": 203,
+        "retweet_count": 939
+      }
+    },
+    {
+      "id": "2135413992436748494",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T16:35:44.000Z",
+      "text": "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month https://t.co/y5R2zmqY96",
+      "url": "https://x.com/elonmusk/status/2135413992436748494",
+      "metrics": {
+        "bookmark_count": 339,
+        "impression_count": 1274557,
+        "like_count": 12672,
+        "quote_count": 67,
+        "reply_count": 621,
+        "retweet_count": 1412
+      }
+    },
+    {
+      "id": "2135404936447889785",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T15:59:45.000Z",
+      "text": "Arizona Attorney General Kris Mayes continues to mislead Arizonans about SpaceX’s proposed supercomputer project in Cochise County.\n\nThe project represents a $50 billion investment, thousands of good paying jobs, and significant tax revenue for local schools and public services. https://t.co/3UmQaUdvzD https://t.co/zJGtLHtlGQ",
+      "url": "https://x.com/SpaceX/status/2135404936447889785",
+      "metrics": {
+        "bookmark_count": 331,
+        "impression_count": 766935,
+        "like_count": 8635,
+        "quote_count": 121,
+        "reply_count": 405,
+        "retweet_count": 1255
+      }
+    },
+    {
+      "id": "2135247217934176670",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T05:33:02.000Z",
+      "text": "@XFreeze It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
+      "url": "https://x.com/elonmusk/status/2135247217934176670",
+      "metrics": {
+        "bookmark_count": 95,
+        "impression_count": 128199,
+        "like_count": 4405,
+        "quote_count": 9,
+        "reply_count": 186,
+        "retweet_count": 246
+      }
+    },
+    {
+      "id": "2135227328619819122",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T04:14:00.000Z",
+      "text": "Team has polled go to proceed past the mid-Chile checkpoint. Starship remains healthy on orbit and on track for a return to Starbase tomorrow https://t.co/QmJG7qLSCr",
+      "url": "https://x.com/SpaceX/status/2135227328619819122",
+      "metrics": {
+        "bookmark_count": 291,
+        "impression_count": 964197,
+        "like_count": 14180,
+        "quote_count": 143,
+        "reply_count": 334,
+        "retweet_count": 1058
+      }
+    },
     {
       "id": "2135169835537469642",
       "handle": "SpaceX",

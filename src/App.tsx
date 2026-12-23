@@ -100,8 +100,8 @@ export default function App() {
           SPCX {formatUsd(latest.close)} ({formatPct(latest.change_pct)} · {formatPct(since)} since Nov 1 · AH{' '}
           {formatUsd(latest.after_hours)})
         </span>
-        <span className="cyan">Starship Flight 16: Booster 23 caught Dec 21 · Ship 43 catch Dec 22</span>
-        <span>Trump Accounts: 2 SPCX shares paid to 9.2M kids Dec 21</span>
+        <span className="cyan">Starship Flight 16: DOUBLE CATCH COMPLETE — Booster 23 &amp; Ship 43 recovered</span>
+        <span>AZ $50B campus: appeal deadline Dec 24</span>
         <span>TSLA merger: talks ended Dec 7</span>
         <span className="green">Optimus line commissioned Dec 3</span>
       </div>
@@ -123,7 +123,7 @@ export default function App() {
           <div className="edition">
             <span className="led on" /> Edition close
             <br />
-            Dec 21, 2026
+            Dec 22, 2026
             <br />
             {dispatches.length} dispatches
           </div>

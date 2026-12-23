@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "title": "ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH archive, Nov 1 – Dec 21, 2026",
+    "title": "ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH archive, Nov 1 – Dec 22, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-21",
-    "compiled_on": "2026-12-21 ~7:05 PM MST (America/Phoenix)",
+    "archive_end": "2026-12-22",
+    "compiled_on": "2026-12-22 ~5:30 PM MST (America/Phoenix)",
     "prepared_for": "Private Blade Runner-style news site for Lenny",
     "verification": "All items drawn from live web pages, RSS feeds, Wikipedia data pages and public X posts checked on Dec 19, 2026. Summaries are original paraphrases. Launch dates in logs are UTC unless noted.",
     "counts": {
-      "spcx_stories": 14,
-      "spacex_musk_stories": 15,
+      "spcx_stories": 16,
+      "spacex_musk_stories": 17,
       "tsla_merger_stories": 11,
-      "rocket_stories": 15,
-      "tech_stories": 14,
-      "total_stories": 69,
-      "calendar_items": 39,
+      "rocket_stories": 16,
+      "tech_stories": 16,
+      "total_stories": 76,
+      "calendar_items": 40,
       "launches_completed": 16,
-      "launches_upcoming": 9,
+      "launches_upcoming": 8,
       "licensed_images": 10
     }
   },
@@ -27,30 +27,31 @@
       "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
     ],
     "latest_price": {
-      "close": 151.77,
-      "change": -2.23,
-      "change_pct": -1.45,
-      "as_of": "Monday Dec 21, 2026 close (4:00 PM ET / 2:00 PM MST)",
-      "after_hours": 153.39,
+      "close": 150.35,
+      "change": -1.42,
+      "change_pct": -0.94,
+      "as_of": "Tuesday Dec 22, 2026 close (4:00 PM ET / 2:00 PM MST)",
+      "after_hours": 151.59,
       "day_range": [
-        150.83,
-        156.76
+        146.95,
+        152.60
       ],
       "volume_dec18": 383641749,
-      "note": "After hours $153.39 (+$1.62, +1.07%) at 5:59 PM MST. Starship lifted off about 14 minutes after the 2:00 PM MST close.",
+      "note": "After hours $151.59 (+$1.24, +0.82%) at 5:26 PM MST. Starship Ship 43 was caught at ~12:46 PM MST (2:46 PM EST) during regular trading, completing the first full orbital rocket recovery.",
       "source_url": "https://stockanalysis.com/stocks/spcx/history/",
-      "after_hours_change": 1.62,
-      "after_hours_change_pct": 1.07,
-      "after_hours_as_of": "Dec 21, 2026, 7:59 PM EST (5:59 PM MST)",
-      "open": 154.92,
-      "volume_dec21": 97149626
+      "after_hours_change": 1.24,
+      "after_hours_change_pct": 0.82,
+      "after_hours_as_of": "Dec 22, 2026, 7:26 PM EST (5:26 PM MST)",
+      "open": 151.10,
+      "volume_dec21": 97149626,
+      "volume_dec22": 86874159
     },
     "key_metrics": {
-      "market_cap": "$2.06T",
+      "market_cap": "$2.04T",
       "shares_outstanding": "13.58B",
       "revenue_ttm": "$32.04B",
       "net_income_ttm_stockanalysis": "-3.43B",
-      "forward_pe": 48.89,
+      "forward_pe": 48.43,
       "fifty_two_week_range": [
         104.83,
         225.64
@@ -77,9 +78,9 @@
     },
     "performance_since_nov1": {
       "baseline": "Oct 30, 2026 close $134.72 (last session before Nov 1)",
-      "latest": "Dec 21, 2026 close $151.77",
-      "change_pct_from_oct30_close": 12.66,
-      "change_pct_from_nov2_close": 11.29,
+      "latest": "Dec 22, 2026 close $150.35",
+      "change_pct_from_oct30_close": 11.6,
+      "change_pct_from_nov2_close": 10.25,
       "nov30_close": 137.92,
       "period_intraday_low": {
         "date": "2026-11-25",
@@ -93,10 +94,10 @@
         "date": "2026-11-05",
         "close": 123.62
       },
-      "vs_ipo_price_pct": 12.42,
-      "vs_52w_high_pct": -32.74,
-      "trading_sessions": 35,
-      "calculation_note": "Percentages computed from StockAnalysis daily closes. Dec 21 close $151.77 vs Oct 30 close $134.72 is +12.66%; vs $135 IPO is +12.42%; vs Nov 2 close $136.37 is the recomputed figure."
+      "vs_ipo_price_pct": 11.37,
+      "vs_52w_high_pct": -33.37,
+      "trading_sessions": 36,
+      "calculation_note": "Percentages computed from StockAnalysis daily closes. Dec 22 close $150.35 vs Oct 30 close $134.72 is +11.60%; vs $135 IPO is +11.37%; vs Nov 2 close $136.37 is +10.25%."
     },
     "daily_prices": [
       {
@@ -378,6 +379,14 @@
         "low": 150.83,
         "close": 151.77,
         "volume": 97149626
+      },
+      {
+        "date": "2026-12-22",
+        "open": 151.10,
+        "high": 152.60,
+        "low": 146.95,
+        "close": 150.35,
+        "volume": 86874159
       }
     ],
     "tsla_context": {
@@ -388,9 +397,55 @@
       "dec7_change_pct": -10.36,
       "source_url": "https://stockanalysis.com/stocks/tsla/history/",
       "dec21_close": 391.54,
-      "dec21_change_pct": -0.46
+      "dec21_change_pct": -0.46,
+      "dec22_close": 392.16,
+      "dec22_change_pct": 0.16,
+      "dec22_after_hours": 392.69,
+      "dec22_volume": 18414998
     },
     "stories": [
+      {
+        "id": "spcx-15",
+        "title": "SPCX closes at $150.35 (-0.94%) as historic Ship 43 catch lands before the bell; climbs in after-hours",
+        "date": "2026-12-22",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX opened at $151.10, traded between $146.95 and $152.60, and closed at $150.35 (down $1.42, -0.94%) on volume of 86.87 million shares, even as Ship 43 was caught by the Starbase tower at ~2:46 p.m. EST during regular trading. In after-hours trading, SPCX ticked up to $151.59 (+$1.24, +0.82%) as of 7:26 p.m. EST (5:26 p.m. MST). Market cap stood at $2.04T and forward P/E at 48.43. TSLA finished at $392.16 (+$0.62, +0.16%).",
+        "why_it_matters": "Shares gave back a small portion of recent gains despite the historic Starship double catch, keeping SPCX +11.60% since Oct 30 and +11.37% above its $135 IPO price.",
+        "source_name": "StockAnalysis",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/",
+          "https://stockanalysis.com/stocks/tsla/history/"
+        ],
+        "tags": [
+          "SPCX",
+          "stock price",
+          "after-hours",
+          "Flight 16",
+          "TSLA"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-16",
+        "title": "BofA reiterates Buy and $275 price target on SPCX",
+        "date": "2026-12-22",
+        "category": "SPCX Stock",
+        "summary_original": "Bank of America Securities analyst Ronald Epstein reiterated a Buy rating and $275 price target on SPCX on Dec 22, implying about 82.91% upside from the $150.35 close. Consensus across 43 analysts remains Buy with an average target of $251.36 (+67.18% upside). Separately, The Coin Republic noted that donated Trump Accounts shares edged from $304 to roughly $300.32 per account intraday during Tuesday's dip.",
+        "why_it_matters": "Wall Street kept bullish targets intact following the first full Starship recovery, well above the current trading range.",
+        "source_name": "StockAnalysis; The Coin Republic",
+        "source_url": "https://stockanalysis.com/stocks/spcx/ratings/",
+        "supporting_sources": [
+          "https://www.thecoinrepublic.com/2026/12/22/spacex-stock-price-dips-but-analyst-sees-spcx-upside-to-275-heres-all/"
+        ],
+        "tags": [
+          "SPCX",
+          "analyst rating",
+          "BofA",
+          "price target"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-14",
         "title": "Trump Accounts share gift lands: about 18.4 million shares, roughly $2.8 billion",
@@ -652,6 +707,13 @@
   },
   "calendar": [
     {
+      "date": "2026-12-24",
+      "event": "Cochise County SpaceX $50B supercomputer campus appeal deadline (5:00 p.m.)",
+      "type": "regulatory",
+      "status": "upcoming",
+      "source_url": "https://fourweekmba.com/ai-spacex-arizona-ag-clash-on-50b-site-appeals-end-dec-24/"
+    },
+    {
       "date": "Monthly",
       "event": "Further SpaceX share distributions (two shares per newly claimed Trump Account) as more accounts are claimed",
       "type": "share distribution",
@@ -695,10 +757,10 @@
     },
     {
       "date": "2026-12-22",
-      "event": "Ship 43 tower catch attempt, about 19:45 UTC (12:45 PM MST), if cleared",
+      "event": "Ship 43 caught by Starbase Pad 2 tower at ~19:46 UTC (12:46 PM MST), completing first full orbital rocket recovery",
       "type": "launch",
-      "status": "upcoming",
-      "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+      "status": "past",
+      "source_url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
     },
     {
       "date": "2026-12-21",
@@ -835,9 +897,9 @@
     },
     {
       "date": "2026-12-22",
-      "event": "Musk said Treasury will 'most likely' distribute SpaceX shares to kids' Trump Accounts on Tuesday Dec 22 (not confirmed by SpaceX or Treasury)",
+      "event": "Musk said Treasury will 'most likely' distribute SpaceX shares to kids' Trump Accounts on Tuesday Dec 22 (not confirmed by SpaceX or Treasury) (superseded — distributed Dec 21)",
       "type": "share distribution",
-      "status": "tentative",
+      "status": "past",
       "source_url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/"
     },
     {
@@ -927,6 +989,48 @@
   ],
   "stories": {
     "spcx_stock": [
+      {
+        "id": "spcx-15",
+        "title": "SPCX closes at $150.35 (-0.94%) as historic Ship 43 catch lands before the bell; climbs in after-hours",
+        "date": "2026-12-22",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX opened at $151.10, traded between $146.95 and $152.60, and closed at $150.35 (down $1.42, -0.94%) on volume of 86.87 million shares, even as Ship 43 was caught by the Starbase tower at ~2:46 p.m. EST during regular trading. In after-hours trading, SPCX ticked up to $151.59 (+$1.24, +0.82%) as of 7:26 p.m. EST (5:26 p.m. MST). Market cap stood at $2.04T and forward P/E at 48.43. TSLA finished at $392.16 (+$0.62, +0.16%).",
+        "why_it_matters": "Shares gave back a small portion of recent gains despite the historic Starship double catch, keeping SPCX +11.60% since Oct 30 and +11.37% above its $135 IPO price.",
+        "source_name": "StockAnalysis",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/",
+          "https://stockanalysis.com/stocks/tsla/history/"
+        ],
+        "tags": [
+          "SPCX",
+          "stock price",
+          "after-hours",
+          "Flight 16",
+          "TSLA"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-16",
+        "title": "BofA reiterates Buy and $275 price target on SPCX",
+        "date": "2026-12-22",
+        "category": "SPCX Stock",
+        "summary_original": "Bank of America Securities analyst Ronald Epstein reiterated a Buy rating and $275 price target on SPCX on Dec 22, implying about 82.91% upside from the $150.35 close. Consensus across 43 analysts remains Buy with an average target of $251.36 (+67.18% upside). Separately, The Coin Republic noted that donated Trump Accounts shares edged from $304 to roughly $300.32 per account intraday during Tuesday's dip.",
+        "why_it_matters": "Wall Street kept bullish targets intact following the first full Starship recovery, well above the current trading range.",
+        "source_name": "StockAnalysis; The Coin Republic",
+        "source_url": "https://stockanalysis.com/stocks/spcx/ratings/",
+        "supporting_sources": [
+          "https://www.thecoinrepublic.com/2026/12/22/spacex-stock-price-dips-but-analyst-sees-spcx-upside-to-275-heres-all/"
+        ],
+        "tags": [
+          "SPCX",
+          "analyst rating",
+          "BofA",
+          "price target"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-14",
         "title": "Trump Accounts share gift lands: about 18.4 million shares, roughly $2.8 billion",
@@ -1186,6 +1290,48 @@
       }
     ],
     "spacex_musk_moves": [
+      {
+        "id": "musk-16",
+        "title": "SpaceX clashes with Arizona AG Kris Mayes over $50B Cochise County supercomputer ahead of Dec. 24 appeal deadline",
+        "date": "2026-12-22",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "On Dec 22, SpaceX posted on X accusing Arizona Attorney General Kris Mayes of continuing to mislead Arizonans about its proposed $50 billion supercomputer campus in Cochise County, which the county planning commission approved 7–2 on Dec 9. SpaceX highlighted thousands of jobs, local tax revenue, a planned $3.6 billion in company-funded grid improvements, and a pledge of no temporary turbines or on-site power plants. Mayes's Dec 8 letter raised 42 questions (15 on power, 6 on water) and she said Dec 11 she had not received answers; SpaceX says it responded and briefed her staff, though FourWeekMBA found no published reply on the AG's page as of Dec 22. Any appeal of the county approval must be filed by Thursday, Dec 24, at 5 p.m.",
+        "why_it_matters": "Local permitting, utility contracts, and legal appeals could shape the timeline for SpaceX's massive AI compute expansion.",
+        "source_name": "SpaceX on X; FourWeekMBA; Tesla North",
+        "source_url": "https://x.com/SpaceX/status/2135404936447889785",
+        "supporting_sources": [
+          "https://fourweekmba.com/ai-spacex-arizona-ag-clash-on-50b-site-appeals-end-dec-24/",
+          "https://teslanorth.com/2026/12/22/spacex-arizona-supercomputer-attorney-general/"
+        ],
+        "tags": [
+          "SpaceX",
+          "Arizona",
+          "Cochise County",
+          "supercomputer",
+          "Kris Mayes"
+        ],
+        "desk": "WIRE"
+      },
+      {
+        "id": "musk-17",
+        "title": "Musk says Neuralink Blindsight is 'ready for the first human implant,' awaiting FDA approval — no trial listed yet",
+        "date": "2026-12-22",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "On Dec 22 at 2:06 p.m. ET (12:06 p.m. MST), Elon Musk posted on X that Neuralink's Blindsight implant is 'ready for the first human implant, just awaiting FDA approval,' saying it can restore sight to completely blind people and has worked in monkeys for five years. FourWeekMBA checked ClinicalTrials.gov on Dec 22 and found no listed Blindsight trial (Neuralink sponsors eight listed studies covering device control and speech). Blindsight has held FDA breakthrough status since September 2024, which speeds review but is not approval to implant or sell.",
+        "why_it_matters": "Signals continued regulatory focus for Musk's neurotech venture, though independent trial registry confirmation is still pending.",
+        "source_name": "Elon Musk on X; FourWeekMBA",
+        "source_url": "https://x.com/elonmusk/status/2135451845967634938",
+        "supporting_sources": [
+          "https://fourweekmba.com/ai-neuralink-blindsight-ready-musk-fda-no-trial-listed/"
+        ],
+        "tags": [
+          "Neuralink",
+          "Blindsight",
+          "FDA",
+          "Elon Musk"
+        ],
+        "desk": "WIRE"
+      },
       {
         "id": "musk-15",
         "title": "Chamath Palihapitiya says his startup 8090 placed a seven-figure order with SpaceX's AI unit",
@@ -1636,6 +1782,31 @@
     ],
     "rockets_launches": [
       {
+        "id": "rkt-16",
+        "title": "Starship Flight 16 completes first-ever full orbital rocket recovery with Ship 43 catch",
+        "date": "2026-12-22",
+        "category": "Rockets & Launches",
+        "summary_original": "After ~22.5 hours in space and 14 orbits, Starship Ship 43 fired a single engine to deorbit, crossed northern Mexico and South Texas, banked over the Gulf, flipped upright with three engines, and was caught by the Starbase Pad 2 tower arms at ~19:46 UTC (2:46 p.m. EST / 12:46 p.m. MST) on Dec 22. Combined with Super Heavy Booster 23's catch on Dec 21 — where one of three center engines failed to light for landing and the others compensated — Flight 16 marks the first time an orbital launch vehicle has been recovered in full back on its launch pad. SpaceX made contact with all 24 Starlink V3 satellites; three carried cameras to inspect the heat shield, with ~2 of roughly 19,000 tiles lost on ascent and none in an area of concern (Dan Huot). Crews moved Booster 23 off the pad overnight to clear the tower. Musk posted on X that both ship and booster 'are in good shape and will be reflown.' Flight 16 was the fifth and final Starship launch of 2026; the next flight could be the first from Kennedy LC-39A as soon as late January 2027 (no firm date announced).",
+        "why_it_matters": "Full two-stage recovery is SpaceX's core reusability breakthrough toward rapid Starlink V3 deployment, orbital refueling, lunar landings, and lower launch costs.",
+        "source_name": "Spaceflight Now; SpaceX",
+        "source_url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+        "supporting_sources": [
+          "https://www.spacex.com/launches/starship-flight-16",
+          "https://x.com/SpaceX/status/2135462114399494413",
+          "https://x.com/SpaceX/status/2135491927021932996",
+          "https://x.com/elonmusk/status/2135465970013499459"
+        ],
+        "tags": [
+          "Starship",
+          "Flight 16",
+          "Ship 43",
+          "Booster 23",
+          "double catch",
+          "reusability"
+        ],
+        "desk": "ORBIT"
+      },
+      {
         "id": "rkt-15",
         "title": "Crew-13 Dragon relocates to Harmony's space-facing port",
         "date": "2026-12-21",
@@ -1915,6 +2086,48 @@
     ],
     "tech_deep_dives": [
       {
+        "id": "tech-15",
+        "title": "Musk says Starlink capturing 51% of global internet is 'quite likely,' projects >2M terminals/month",
+        "date": "2026-12-22",
+        "category": "Tech: Telecom",
+        "summary_original": "Replying on X early Dec 22 UTC to SpaceX's post describing a goal of Starlink becoming 51% of the internet, Elon Musk wrote that it is 'quite likely at this point,' adding 'the rest of the communications industry will grow too, just much slower than SpaceX.' Later on Dec 22, Musk posted that SpaceX delivers ~90% of total Earth payload to orbit and 'will soon exceed 2M phased array Starlink terminals per month.' He did not provide a timeframe or metric definition for the 51% figure.",
+        "why_it_matters": "Links Starship V3 launch capacity directly to Starlink's terminal manufacturing ramp and long-term broadband share ambition.",
+        "source_name": "Benzinga; Elon Musk on X",
+        "source_url": "https://www.benzinga.com/markets/tech/26/12/64366928/elon-musk-says-starlink-capturing-51-of-global-internet-is-quite-likely-sees-rest-of-industry-growing-much-slower",
+        "supporting_sources": [
+          "https://x.com/elonmusk/status/2135247217934176670",
+          "https://x.com/elonmusk/status/2135413992436748494"
+        ],
+        "tags": [
+          "Starlink",
+          "telecom",
+          "phased array",
+          "Starship V3"
+        ],
+        "desk": "SYSTEMS"
+      },
+      {
+        "id": "tech-16",
+        "title": "Cochise County grid dispute spotlights SpaceX's 6 GW Arizona compute blueprint",
+        "date": "2026-12-22",
+        "category": "Tech: Compute & Energy",
+        "summary_original": "SpaceX's public exchange with Arizona Attorney General Kris Mayes outlines the infrastructure footprint of its proposed Cochise County supercomputer campus: up to 6 gigawatts of power, nine supercompute and support buildings, construction targeted to start in 2027, $3.6 billion in company-funded grid improvements, and a pledge against on-site power plants or temporary turbines. Mayes's Dec 8 letter focuses heavily on power (15 of 42 questions) and water (6 questions), asking for binding assurances covering off-site gas generation, grid overrun costs, and groundwater pumping ahead of the Dec 24 county appeal deadline.",
+        "why_it_matters": "Highlights the utility-scale power, transmission, and water commitments increasingly governing hyperscale AI buildouts in the U.S. Southwest.",
+        "source_name": "FourWeekMBA; Tesla North",
+        "source_url": "https://fourweekmba.com/ai-spacex-arizona-ag-clash-on-50b-site-appeals-end-dec-24/",
+        "supporting_sources": [
+          "https://teslanorth.com/2026/12/22/spacex-arizona-supercomputer-attorney-general/"
+        ],
+        "tags": [
+          "energy",
+          "grid",
+          "AI compute",
+          "Cochise County",
+          "Arizona"
+        ],
+        "desk": "SYSTEMS"
+      },
+      {
         "id": "tech-14",
         "title": "Tesla installing two new Powerwall lines at Giga Nevada, building one every 25 seconds",
         "date": "2026-12-21",
@@ -2148,8 +2361,8 @@
         "vehicle": "Starship (Flight 16)",
         "mission": "Starlink Group 31-3, 24 Starlink V3; double-catch attempt",
         "site": "Starbase Pad 2",
-        "outcome": "Booster 23 caught by tower; Ship 43 in orbit, all 24 satellites deployed; ship catch pending Tue Dec 22",
-        "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+        "outcome": "Booster 23 caught Dec 21; Ship 43 caught Dec 22 ~19:46 UTC (12:46 PM MST) — first full orbital rocket recovery; all 24 Starlink V3 satellites deployed & contacted",
+        "source_url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
       },
       {
         "date_utc": "2026-11-07",
@@ -2296,22 +2509,13 @@
     ],
     "upcoming": [
       {
-        "date": "2026-12-22",
-        "time": "~19:45 UTC (12:45 PM MST)",
-        "vehicle": "Starship Ship 43",
-        "mission": "Flight 16 ship return and tower catch attempt",
-        "site": "Starbase Pad 2",
-        "status": "Planned, subject to systems checks",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
-      },
-      {
         "date": "2026-12-23",
         "time": "20:02 UTC",
         "vehicle": "Falcon 9",
         "mission": "Starlink Group 15-21 (27 satellites)",
         "site": "Vandenberg SLC-4E",
-        "status": "Scheduled",
-        "source_url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+        "status": "Go for launch (20:02 UTC)",
+        "source_url": "https://spacerightnow.com/launches/falcon-9-block-5-starlink-group-15-21"
       },
       {
         "date": "2026-12-28",

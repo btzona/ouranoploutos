@@ -2,21 +2,43 @@
   "metadata": {
     "title": "Lenny's Musk Ox - ROBOTICS research pack, Nov 1 - Dec 19, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-19",
-    "compiled_on": "2026-12-19 (America/Phoenix)",
+    "archive_end": "2026-12-22",
+    "compiled_on": "2026-12-22 ~5:30 PM MST (America/Phoenix)",
     "prepared_for": "New ROBOTICS desk on the private Blade Runner-style news site for Lenny",
     "verification": "All items drawn from live web pages, publisher sitemaps/feeds, Google News listings and image libraries checked on Dec 19, 2026. Summaries are original paraphrases. Article dates are publication dates (UTC-based metadata) unless the story date is stated in the text. All cited story URLs returned HTTP 200 on curl at compile time.",
     "counts": {
       "tesla_optimus_stories": 7,
-      "spacex_robotics_stories": 2,
+      "spacex_robotics_stories": 4,
       "competitive_context_stories": 3,
-      "total_stories": 12,
+      "total_stories": 14,
       "calendar_items": 6,
       "licensed_images": 4
     }
   },
   "stories": {
     "robotics": [
+      {
+        "id": "robo-14",
+        "title": "Mechazilla catches Ship 43 to complete SpaceX's first double robotic tower catch",
+        "date": "2026-12-22",
+        "category": "Robotics: SpaceX Robotics",
+        "summary_original": "Less than 24 hours after catching Super Heavy Booster 23, Starbase Pad 2's robotic chopstick arms caught Starship Ship 43 at ~19:46 UTC (12:46 PM MST) on Dec 22. Overnight, crews moved Booster 23 off the pad so the same tower arms could reset for the returning upper stage, completing the first full orbital launch vehicle recovery cycle back on the launch pad.",
+        "why_it_matters": "Demonstrates repeatable heavy-lift precision capture of both stages by SpaceX's tower recovery robotics.",
+        "source_name": "SpaceX on X; Spaceflight Now",
+        "source_url": "https://x.com/SpaceX/status/2135462114399494413",
+        "supporting_sources": [
+          "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+        ],
+        "tags": [
+          "Mechazilla",
+          "Ship 43",
+          "double catch",
+          "robotics",
+          "Starship"
+        ],
+        "desk": "ROBOTICS",
+        "subcategory": "spacex_aerospace_robotics"
+      },
       {
         "id": "robo-13",
         "title": "Mechazilla's arms catch Super Heavy Booster 23 on Flight 16",
