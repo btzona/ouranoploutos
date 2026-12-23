@@ -151,7 +151,8 @@ export default function App() {
       <footer className="site-footer">
         <p>
           ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH · OURANOPLOUTOS // SKY-WEALTH TERMINAL. Licensed imagery is public
-          domain or Creative Commons; credits sit under each photograph.
+          domain or Creative Commons; credits sit under each photograph.{' '}
+          <span className="footer-cadence">{'Updated Mondays & Thursdays · 8:00 PM MST'}</span>
         </p>
         <ElonHologram />
       </footer>

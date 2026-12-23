@@ -948,6 +948,12 @@ main {
   max-width: 46rem;
 }
 
+.site-footer .footer-cadence {
+  color: var(--dim);
+  font-size: 0.66rem;
+  letter-spacing: 0.02em;
+}
+
 .elon-holo {
   flex: 0 0 auto;
   width: 118px;
