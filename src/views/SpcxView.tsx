@@ -94,7 +94,7 @@ export function SpcxView({ onOpen }: Props) {
             Day range {formatUsd(latest.day_range[0])} – {formatUsd(latest.day_range[1])}
           </p>
           <p className="note">
-            Volume {(latest.volume_dec22 ?? latest.volume_dec21 ?? latest.volume_dec18).toLocaleString('en-US')}
+            Volume {(latest.volume_dec24 ?? latest.volume_dec23 ?? latest.volume_dec22 ?? latest.volume_dec18).toLocaleString('en-US')}
           </p>
           <p className="note">
             Window intraday low {formatUsd(perf.period_intraday_low.low)} on {formatDate(perf.period_intraday_low.date)}
@@ -152,7 +152,7 @@ export function SpcxView({ onOpen }: Props) {
 
       <div className="panel hud-frame">
         <div className="chart-toolbar">
-          <h3>Daily closes and volume · Nov 2 – Dec 22</h3>
+          <h3>Daily closes and volume · Nov 2 – Dec 24</h3>
           <a
             className="btn chart-full"
             href={SPCX_FULL_CHART_URL}
@@ -165,8 +165,8 @@ export function SpcxView({ onOpen }: Props) {
         <PriceChart />
         <p className="note">
           {perf.trading_sessions} sessions. Nov 30 close {formatUsd(perf.nov30_close)}. From Nov 2 close:{' '}
-          {formatPct(perf.change_pct_from_nov2_close)}. Volume on Dec 22:{' '}
-          {formatVolume(latest.volume_dec22 ?? latest.volume_dec21 ?? latest.volume_dec18)}.
+          {formatPct(perf.change_pct_from_nov2_close)}. Volume on Dec 24:{' '}
+          {formatVolume(latest.volume_dec24 ?? latest.volume_dec23 ?? latest.volume_dec22 ?? latest.volume_dec18)}.
         </p>
       </div>
 

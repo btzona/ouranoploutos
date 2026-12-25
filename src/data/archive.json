@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "title": "ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH archive, Nov 1 – Dec 22, 2026",
+    "title": "ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH archive, Nov 1 – Dec 24, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-22",
-    "compiled_on": "2026-12-22 ~5:30 PM MST (America/Phoenix)",
+    "archive_end": "2026-12-24",
+    "compiled_on": "2026-12-24 ~8:10 PM MST (America/Phoenix)",
     "prepared_for": "Private Blade Runner-style news site for Lenny",
     "verification": "All items drawn from live web pages, RSS feeds, Wikipedia data pages and public X posts checked on Dec 19, 2026. Summaries are original paraphrases. Launch dates in logs are UTC unless noted.",
     "counts": {
-      "spcx_stories": 16,
-      "spacex_musk_stories": 17,
-      "tsla_merger_stories": 11,
-      "rocket_stories": 16,
-      "tech_stories": 16,
-      "total_stories": 76,
-      "calendar_items": 40,
+      "spcx_stories": 19,
+      "spacex_musk_stories": 21,
+      "tsla_merger_stories": 12,
+      "rocket_stories": 17,
+      "tech_stories": 18,
+      "total_stories": 87,
+      "calendar_items": 43,
       "launches_completed": 16,
       "launches_upcoming": 8,
       "licensed_images": 10
@@ -27,40 +27,42 @@
       "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
     ],
     "latest_price": {
-      "close": 150.35,
-      "change": -1.42,
-      "change_pct": -0.94,
-      "as_of": "Tuesday Dec 22, 2026 close (4:00 PM ET / 2:00 PM MST)",
-      "after_hours": 151.59,
+      "close": 155.15,
+      "change": 0.24,
+      "change_pct": 0.15,
+      "as_of": "Thursday Dec 24, 2026 early close (1:00 PM EST / 11:00 AM MST)",
+      "after_hours": 154.99,
       "day_range": [
-        146.95,
-        152.60
+        154.9,
+        157.2
       ],
       "volume_dec18": 383641749,
-      "note": "After hours $151.59 (+$1.24, +0.82%) at 5:26 PM MST. Starship Ship 43 was caught at ~12:46 PM MST (2:46 PM EST) during regular trading, completing the first full orbital rocket recovery.",
+      "note": "Christmas Eve early close (1:00 PM EST / 11:00 AM MST). SPCX rallied +3.03% on Dec 23 ($154.91, intraday high $159.90) on NYT's $250B Nvidia chip report and post-Flight 16 analyst upgrades, then held $155.15 (+0.15%) on Dec 24. Markets closed Friday Dec 25; reopen Monday Dec 28.",
       "source_url": "https://stockanalysis.com/stocks/spcx/history/",
-      "after_hours_change": 1.24,
-      "after_hours_change_pct": 0.82,
-      "after_hours_as_of": "Dec 22, 2026, 7:26 PM EST (5:26 PM MST)",
-      "open": 151.10,
+      "after_hours_change": -0.16,
+      "after_hours_change_pct": -0.1,
+      "after_hours_as_of": "Dec 24, 2026, 4:59 PM EST (2:59 PM MST)",
+      "open": 156.47,
       "volume_dec21": 97149626,
-      "volume_dec22": 86874159
+      "volume_dec22": 86874159,
+      "volume_dec23": 112844741,
+      "volume_dec24": 44272822
     },
     "key_metrics": {
-      "market_cap": "$2.04T",
+      "market_cap": "$2.11T",
       "shares_outstanding": "13.58B",
       "revenue_ttm": "$32.04B",
       "net_income_ttm_stockanalysis": "-3.43B",
-      "forward_pe": 48.43,
+      "forward_pe": 50.06,
       "fifty_two_week_range": [
         104.83,
         225.64
       ],
       "analyst_consensus": "Buy (43 analysts)",
-      "avg_price_target": 251.36,
+      "avg_price_target": 254.1,
       "ipo_price": 135.0,
       "last_reported_earnings": "Q3 2026 results, Oct 20, 2026",
-      "next_earnings": "Q4 2026 date not found announced in sources checked",
+      "next_earnings": "Projected Feb 17, 2027 after close (Q4 2026 est., per NextEarningsDate; not yet officially announced by SpaceX)",
       "source_url": "https://stockanalysis.com/stocks/spcx/"
     },
     "q3_2026_results_context": {
@@ -78,26 +80,26 @@
     },
     "performance_since_nov1": {
       "baseline": "Oct 30, 2026 close $134.72 (last session before Nov 1)",
-      "latest": "Dec 22, 2026 close $150.35",
-      "change_pct_from_oct30_close": 11.6,
-      "change_pct_from_nov2_close": 10.25,
+      "latest": "Dec 24, 2026 close $155.15",
+      "change_pct_from_oct30_close": 15.16,
+      "change_pct_from_nov2_close": 13.77,
       "nov30_close": 137.92,
       "period_intraday_low": {
         "date": "2026-11-25",
         "low": 112.93
       },
       "period_intraday_high": {
-        "date": "2026-12-18",
-        "high": 156.97
+        "date": "2026-12-23",
+        "high": 159.9
       },
       "lowest_close": {
         "date": "2026-11-05",
         "close": 123.62
       },
-      "vs_ipo_price_pct": 11.37,
-      "vs_52w_high_pct": -33.37,
-      "trading_sessions": 36,
-      "calculation_note": "Percentages computed from StockAnalysis daily closes. Dec 22 close $150.35 vs Oct 30 close $134.72 is +11.60%; vs $135 IPO is +11.37%; vs Nov 2 close $136.37 is +10.25%."
+      "vs_ipo_price_pct": 14.93,
+      "vs_52w_high_pct": -31.24,
+      "trading_sessions": 38,
+      "calculation_note": "Percentages computed from StockAnalysis daily closes. Dec 24 close $155.15 vs Oct 30 close $134.72 is +15.16%; vs $135 IPO is +14.93%; vs Nov 2 close $136.37 is +13.77%; vs 52-week high $225.64 is -31.24%."
     },
     "daily_prices": [
       {
@@ -382,11 +384,27 @@
       },
       {
         "date": "2026-12-22",
-        "open": 151.10,
-        "high": 152.60,
+        "open": 151.1,
+        "high": 152.6,
         "low": 146.95,
         "close": 150.35,
         "volume": 86874159
+      },
+      {
+        "date": "2026-12-23",
+        "open": 153.94,
+        "high": 159.9,
+        "low": 152.01,
+        "close": 154.91,
+        "volume": 112844741
+      },
+      {
+        "date": "2026-12-24",
+        "open": 156.47,
+        "high": 157.2,
+        "low": 154.9,
+        "close": 155.15,
+        "volume": 44272822
       }
     ],
     "tsla_context": {
@@ -401,9 +419,83 @@
       "dec22_close": 392.16,
       "dec22_change_pct": 0.16,
       "dec22_after_hours": 392.69,
-      "dec22_volume": 18414998
+      "dec22_volume": 18414998,
+      "dec23_close": 394.02,
+      "dec23_change_pct": 0.47,
+      "dec23_volume": 20913209,
+      "dec24_close": 393.52,
+      "dec24_change_pct": -0.13,
+      "dec24_after_hours": 392.14,
+      "dec24_volume": 13732989,
+      "dec24_ratio_to_spcx": 2.54
     },
     "stories": [
+      {
+        "id": "spcx-17",
+        "title": "SPCX holds $155.15 in Christmas Eve early close after +3.03% Wednesday rally; market cap hits $2.11T",
+        "date": "2026-12-24",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX jumped $4.56 (+3.03%) on Wednesday, Dec 23 to close at $154.91 (open $153.94, high $159.90, low $152.01, volume 112.84M shares), setting a new post-Nov 1 intraday high. In Thursday's Christmas Eve early close (1:00 p.m. EST / 11:00 a.m. MST), shares edged up $0.24 (+0.15%) to $155.15 on 44.27M shares (range $154.90–$157.20), dipping slightly to $154.99 (-0.10%) in after-hours. Market cap reached $2.11T with a 50.06 forward P/E; TSLA closed at $393.52 (-0.13%).",
+        "why_it_matters": "Shares sit +15.16% above Oct 30 ($134.72) and +14.93% above the $135 IPO price heading into the Dec 28 market reopen.",
+        "source_name": "StockAnalysis",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/",
+          "https://stockanalysis.com/stocks/tsla/history/"
+        ],
+        "tags": [
+          "SPCX",
+          "stock price",
+          "early close",
+          "after-hours",
+          "TSLA"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-18",
+        "title": "Analyst wave lifts SPCX targets after Starship double catch: Erste upgrades to Buy, Ives & Stifel raise PTs",
+        "date": "2026-12-23",
+        "category": "SPCX Stock",
+        "summary_original": "Between Dec 22 and Dec 24, Wall Street desks largely reinforced bullish views following Flight 16's double catch: Erste Group (Stephan Lingnau) upgraded SPCX to Buy on Dec 23; Yorkville Ives & Co (Daniel Ives) lifted its price target from $225 to $250 (Buy); Stifel Nicolaus (Jonathan Siegmann) raised its target from $190 to $225 (Buy). Morgan Stanley ($300), Bank of America ($275, Dec 22), Deutsche Bank ($250), RBC Capital ($225), and William Blair (Dec 24) all maintained Buy ratings. Average target across 43 analysts moved to $254.10 (+63.78% upside).",
+        "why_it_matters": "Institutional coverage continues converging around Starship reusability and AI compute upside as key 2027 valuation drivers.",
+        "source_name": "StockAnalysis Ratings",
+        "source_url": "https://stockanalysis.com/stocks/spcx/ratings/",
+        "supporting_sources": [
+          "https://financefeeds.com/spacex-spcx-stock-156-thursday-nvidia-chip-talks-starship-catch-bull-250-bear-147/"
+        ],
+        "tags": [
+          "SPCX",
+          "analysts",
+          "price target",
+          "upgrade",
+          "Erste",
+          "Ives",
+          "Stifel"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-19",
+        "title": "Report: SpaceX could spend ~$250B on Nvidia chips in 2027 with priority queue access",
+        "date": "2026-12-23",
+        "category": "SPCX Stock",
+        "summary_original": "Citing unnamed sources, The New York Times reported on Dec 23 (covered by Forbes and FinanceFeeds) that SpaceX plans to buy roughly $250 billion worth of Nvidia chips in 2027 — about a third of Nvidia's projected $700B annual sales — with preferential pricing, priority delivery/repair queues, and engineering support. Neither SpaceX nor Nvidia has confirmed the figure, which exceeds four times SpaceX's annualized revenue.",
+        "why_it_matters": "Unconfirmed single-report spend scale helped spark Wednesday's SPCX surge and a 4.4% jump in NVDA, but carries execution and financing questions until confirmed.",
+        "source_name": "Forbes; FinanceFeeds",
+        "source_url": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/",
+        "supporting_sources": [
+          "https://financefeeds.com/spacex-spcx-stock-156-thursday-nvidia-chip-talks-starship-catch-bull-250-bear-147/"
+        ],
+        "tags": [
+          "SPCX",
+          "Nvidia",
+          "AI chips",
+          "capex",
+          "unconfirmed"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-15",
         "title": "SPCX closes at $150.35 (-0.94%) as historic Ship 43 catch lands before the bell; climbs in after-hours",
@@ -707,11 +799,32 @@
   },
   "calendar": [
     {
-      "date": "2026-12-24",
-      "event": "Cochise County SpaceX $50B supercomputer campus appeal deadline (5:00 p.m.)",
+      "date": "2027-02-17",
+      "event": "Projected SPCX Q4 2026 earnings (after close; estimated EPS $0.36, rev $22.61B — not yet confirmed by SpaceX)",
+      "type": "earnings",
+      "status": "projected",
+      "source_url": "https://www.nextearningsdate.com/spcx.html"
+    },
+    {
+      "date": "2027-01-03",
+      "event": "New US Congress convenes; Democratic leadership takes control amid Starlink/Starshield Ukraine inquiries",
       "type": "regulatory",
       "status": "upcoming",
-      "source_url": "https://fourweekmba.com/ai-spacex-arizona-ag-clash-on-50b-site-appeals-end-dec-24/"
+      "source_url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "US equity markets reopen after Christmas Eve early close (1:00 PM EST) & Christmas holiday",
+      "type": "market",
+      "status": "upcoming",
+      "source_url": "https://financefeeds.com/spacex-spcx-stock-156-thursday-nvidia-chip-talks-starship-catch-bull-250-bear-147/"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Cochise County SpaceX $50B supercomputer campus appeal deadline — environmental coalition filed appeals",
+      "type": "regulatory",
+      "status": "appealed",
+      "source_url": "https://tucson.com/news/local/government-politics/article_a58d91f8-6883-43d7-a26c-94437f8a21ca.html"
     },
     {
       "date": "Monthly",
@@ -989,6 +1102,72 @@
   ],
   "stories": {
     "spcx_stock": [
+      {
+        "id": "spcx-17",
+        "title": "SPCX holds $155.15 in Christmas Eve early close after +3.03% Wednesday rally; market cap hits $2.11T",
+        "date": "2026-12-24",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX jumped $4.56 (+3.03%) on Wednesday, Dec 23 to close at $154.91 (open $153.94, high $159.90, low $152.01, volume 112.84M shares), setting a new post-Nov 1 intraday high. In Thursday's Christmas Eve early close (1:00 p.m. EST / 11:00 a.m. MST), shares edged up $0.24 (+0.15%) to $155.15 on 44.27M shares (range $154.90–$157.20), dipping slightly to $154.99 (-0.10%) in after-hours. Market cap reached $2.11T with a 50.06 forward P/E; TSLA closed at $393.52 (-0.13%).",
+        "why_it_matters": "Shares sit +15.16% above Oct 30 ($134.72) and +14.93% above the $135 IPO price heading into the Dec 28 market reopen.",
+        "source_name": "StockAnalysis",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/",
+          "https://stockanalysis.com/stocks/tsla/history/"
+        ],
+        "tags": [
+          "SPCX",
+          "stock price",
+          "early close",
+          "after-hours",
+          "TSLA"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-18",
+        "title": "Analyst wave lifts SPCX targets after Starship double catch: Erste upgrades to Buy, Ives & Stifel raise PTs",
+        "date": "2026-12-23",
+        "category": "SPCX Stock",
+        "summary_original": "Between Dec 22 and Dec 24, Wall Street desks largely reinforced bullish views following Flight 16's double catch: Erste Group (Stephan Lingnau) upgraded SPCX to Buy on Dec 23; Yorkville Ives & Co (Daniel Ives) lifted its price target from $225 to $250 (Buy); Stifel Nicolaus (Jonathan Siegmann) raised its target from $190 to $225 (Buy). Morgan Stanley ($300), Bank of America ($275, Dec 22), Deutsche Bank ($250), RBC Capital ($225), and William Blair (Dec 24) all maintained Buy ratings. Average target across 43 analysts moved to $254.10 (+63.78% upside).",
+        "why_it_matters": "Institutional coverage continues converging around Starship reusability and AI compute upside as key 2027 valuation drivers.",
+        "source_name": "StockAnalysis Ratings",
+        "source_url": "https://stockanalysis.com/stocks/spcx/ratings/",
+        "supporting_sources": [
+          "https://financefeeds.com/spacex-spcx-stock-156-thursday-nvidia-chip-talks-starship-catch-bull-250-bear-147/"
+        ],
+        "tags": [
+          "SPCX",
+          "analysts",
+          "price target",
+          "upgrade",
+          "Erste",
+          "Ives",
+          "Stifel"
+        ],
+        "desk": "SPCX"
+      },
+      {
+        "id": "spcx-19",
+        "title": "Report: SpaceX could spend ~$250B on Nvidia chips in 2027 with priority queue access",
+        "date": "2026-12-23",
+        "category": "SPCX Stock",
+        "summary_original": "Citing unnamed sources, The New York Times reported on Dec 23 (covered by Forbes and FinanceFeeds) that SpaceX plans to buy roughly $250 billion worth of Nvidia chips in 2027 — about a third of Nvidia's projected $700B annual sales — with preferential pricing, priority delivery/repair queues, and engineering support. Neither SpaceX nor Nvidia has confirmed the figure, which exceeds four times SpaceX's annualized revenue.",
+        "why_it_matters": "Unconfirmed single-report spend scale helped spark Wednesday's SPCX surge and a 4.4% jump in NVDA, but carries execution and financing questions until confirmed.",
+        "source_name": "Forbes; FinanceFeeds",
+        "source_url": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/",
+        "supporting_sources": [
+          "https://financefeeds.com/spacex-spcx-stock-156-thursday-nvidia-chip-talks-starship-catch-bull-250-bear-147/"
+        ],
+        "tags": [
+          "SPCX",
+          "Nvidia",
+          "AI chips",
+          "capex",
+          "unconfirmed"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-15",
         "title": "SPCX closes at $150.35 (-0.94%) as historic Ship 43 catch lands before the bell; climbs in after-hours",
@@ -1291,6 +1470,92 @@
     ],
     "spacex_musk_moves": [
       {
+        "id": "musk-19",
+        "title": "Opponents appeal Cochise County approval of $50B SpaceX data center campus in Arizona",
+        "date": "2026-12-24",
+        "category": "SpaceX & Musk",
+        "summary_original": "On the Dec 24 5:00 p.m. appeal deadline, an environmental coalition and opponents formally appealed the Cochise County Commission's approval of the $50B SpaceX Ventures supercomputer campus in southern Arizona. Filings challenge how heat, dust, hazardous materials, construction impacts, and land subsidence were addressed.",
+        "why_it_matters": "Delays finality on one of SpaceX's flagship U.S. AI compute builds, shifting the fight to the County Board of Supervisors.",
+        "source_name": "Arizona Daily Star; Hoodline",
+        "source_url": "https://tucson.com/news/local/government-politics/article_a58d91f8-6883-43d7-a26c-94437f8a21ca.html",
+        "supporting_sources": [
+          "https://hoodline.com/2026/12/cochise-county-spacex-data-center-hits-appeal-from-environmental-coalition/",
+          "https://www.allaboutarizonanews.com/50-billion-spacex-data-center-faces-two-appeals-in-southern-arizona/"
+        ],
+        "tags": [
+          "SpaceX",
+          "Arizona",
+          "Cochise County",
+          "data center",
+          "appeal"
+        ],
+        "desk": "WIRE"
+      },
+      {
+        "id": "musk-20",
+        "title": "Musk sets Grok 4.8 roadmap: 1.8T looped model in RL with post-Christmas beta; 3.6T training",
+        "date": "2026-12-24",
+        "category": "xAI & Grok",
+        "summary_original": "Elon Musk announced on Dec 24 that xAI selected the 1.8T looped architecture for Grok 4.8 after it significantly outperformed the 1.7T unlooped model. The 1.8T model is now in reinforcement learning with at least a beta release planned shortly after Christmas, while a larger 3.6T looped model with more unique training data has started training (~20 days to completion).",
+        "why_it_matters": "Signals an imminent Grok 4.8 release cycle and rapid scaling of looped-transformer compute architectures.",
+        "source_name": "Elon Musk on X",
+        "source_url": "https://x.com/elonmusk/status/2136222634945790377",
+        "supporting_sources": [],
+        "tags": [
+          "xAI",
+          "Grok 4.8",
+          "Elon Musk",
+          "AI training"
+        ],
+        "desk": "WIRE"
+      },
+      {
+        "id": "musk-18",
+        "title": "SpaceX details October Ukraine Starlink & Starshield restrictions ahead of new Congress",
+        "date": "2026-12-23",
+        "category": "SpaceX & Musk",
+        "summary_original": "Facing congressional inquiries before Democrats take control of the House and Senate on Jan 3, SpaceX published a detailed statement on Dec 23 explaining it capped Starlink-based speeds in Ukraine at 80 mph in mid-October after learning some of ~3,500 Air Force-contracted \"Starshield Roaming\" lines restricted to land and sea use could be operating on attack drones. SpaceX noted more than 350,000 commercial Starlink terminals were authorized in Ukraine as of November and said commercial terms prohibit military use.",
+        "why_it_matters": "Puts SpaceX's defense-contract guardrails on record ahead of potential January hearings and federal funding scrutiny.",
+        "source_name": "SpaceX on X; Ars Technica",
+        "source_url": "https://x.com/SpaceX/status/2135767403476734381",
+        "supporting_sources": [
+          "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+          "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+        ],
+        "tags": [
+          "SpaceX",
+          "Ukraine",
+          "Starlink",
+          "Starshield",
+          "Congress"
+        ],
+        "desk": "WIRE"
+      },
+      {
+        "id": "musk-21",
+        "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer in Austin",
+        "date": "2026-12-23",
+        "category": "Tesla & Autonomy",
+        "summary_original": "A Tesla Cybercab lacking a steering wheel or pedals drove itself from Giga Texas to the Austin home of Tesla Owners Club founder Matt Holm on Dec 23, marking the first private-customer delivery ($29,990 plus $299/month subscription) amid ongoing federal safety scrutiny. On Dec 24, Musk added on X that 200 miles per gallon equivalent \"might be possible\" for Cybercab.",
+        "why_it_matters": "Turns autonomous retail Cybercab delivery from prototype to paying customer, a catalyst analysts quickly tied back to renewed TSLA/SPCX merger speculation.",
+        "source_name": "TechCrunch; The Verge; Reuters",
+        "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "supporting_sources": [
+          "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/",
+          "https://x.com/elonmusk/status/2136138076024140104"
+        ],
+        "tags": [
+          "Tesla",
+          "Cybercab",
+          "FSD",
+          "Austin",
+          "autonomy"
+        ],
+        "desk": "WIRE"
+      },
+      {
         "id": "musk-16",
         "title": "SpaceX clashes with Arizona AG Kris Mayes over $50B Cochise County supercomputer ahead of Dec. 24 appeal deadline",
         "date": "2026-12-22",
@@ -1587,6 +1852,28 @@
     ],
     "tsla_merger_watch": [
       {
+        "id": "mrg-12",
+        "title": "Gary Black says SpaceX–Tesla merger talks could resume after New Year at 3.0x ratio",
+        "date": "2026-12-24",
+        "category": "TSLA Merger Watch",
+        "summary_original": "After Tesla's first private Cybercab delivery lifted TSLA ~9% over the past week, Future Fund managing partner Gary Black argued that the TSLA/SPCX exchange ratio stands near ~2.5x (Dec 24 close: $393.52 / $155.15 = 2.536x) and suggested a 3.0x ratio (~20% premium) could make a deal viable, concluding \"we could see deal talks resume after the New Year.\" Talks previously ended Dec 7 over valuation disagreements.",
+        "why_it_matters": "Reignites post-holiday merger handicapping around the live exchange ratio gap between ~$1.56T TSLA and ~$2.11T SPCX.",
+        "source_name": "24/7 Wall St.",
+        "source_url": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/tsla/",
+          "https://stockanalysis.com/stocks/spcx/"
+        ],
+        "tags": [
+          "TSLA",
+          "SPCX",
+          "merger",
+          "Gary Black",
+          "exchange ratio"
+        ],
+        "desk": "SPCX"
+      },
+      {
         "id": "mrg-01",
         "title": "Reports: SpaceX-Tesla merger talks progressing, possible December announcement",
         "date": "2026-11-12",
@@ -1781,6 +2068,29 @@
       }
     ],
     "rockets_launches": [
+      {
+        "id": "rkt-17",
+        "title": "Falcon 9 Starlink Group 15-21 scrubbed at T-27s over unauthorized aircraft; slips to NET Dec 26",
+        "date": "2026-12-23",
+        "category": "Rockets & Launches",
+        "summary_original": "Wednesday's planned Falcon 9 launch of 27 Starlink satellites from Vandenberg SLC-4E (Group 15-21) aborted 27 seconds before liftoff after an unauthorized aircraft entered the restricted range. SpaceX's launches page reset the attempt to Saturday, Dec 26, 2026 with a 19:18–23:18 UTC (2:18–6:18 p.m. ET / 12:18–4:18 p.m. MST) window and a droneship landing.",
+        "why_it_matters": "Pushes the final pre-Christmas West Coast Starlink mission into the post-holiday weekend cadence ahead of Group 15-19 (NET Dec 30).",
+        "source_name": "Los Angeles Times; Downrange",
+        "source_url": "https://www.latimes.com/california/story/2026-12-23/spacex-rocket-launch-delayed-due-to-unauthorized-aircraft",
+        "supporting_sources": [
+          "https://spaceflighthome.vercel.app/",
+          "https://www.vcstar.com/story/news/local/california/2026/12/23/spacex-vandenberg-rocket-launch-today/93344580007/",
+          "https://x.com/SpaceX/status/2135872561263280290"
+        ],
+        "tags": [
+          "Falcon 9",
+          "Starlink 15-21",
+          "Vandenberg",
+          "scrub",
+          "range violation"
+        ],
+        "desk": "ORBIT"
+      },
       {
         "id": "rkt-16",
         "title": "Starship Flight 16 completes first-ever full orbital rocket recovery with Ship 43 catch",
@@ -2085,6 +2395,47 @@
       }
     ],
     "tech_deep_dives": [
+      {
+        "id": "tech-17",
+        "title": "Musk targets solar volume production within 12 months, notes China coal dropping below 50%",
+        "date": "2026-12-24",
+        "category": "Energy & Systems",
+        "summary_original": "On Dec 24, Elon Musk posted that he would \"be disappointed if solar didn't begin volume production within 12 months.\" Separately, he highlighted data indicating most of China's incremental 2026 energy growth came from solar while coal dropped below 50% of total power generation.",
+        "why_it_matters": "Frames aggressive 2027 solar manufacturing expectations as power supply becomes the pacing constraint for AI data centers and industrial robotics.",
+        "source_name": "Elon Musk on X",
+        "source_url": "https://x.com/elonmusk/status/2136002606157955165",
+        "supporting_sources": [
+          "https://x.com/elonmusk/status/2136216629285683400"
+        ],
+        "tags": [
+          "solar",
+          "energy",
+          "grid",
+          "China",
+          "manufacturing"
+        ],
+        "desk": "SYSTEMS"
+      },
+      {
+        "id": "tech-18",
+        "title": "Musk: three early Starship flights exceeded combined orbital payload of all non-Falcon rockets",
+        "date": "2026-12-23",
+        "category": "Launch Architecture",
+        "summary_original": "Following Flight 16's full recovery, Elon Musk claimed on X on Dec 23 that just three early-production Starship flights, flying at roughly half standard payload load, delivered more total payload to orbit than all other rockets combined outside of Falcon.",
+        "why_it_matters": "Underscores the step-change mass-to-orbit economics behind SpaceX's Starlink V3 deployment and planned Starmind orbital data centers.",
+        "source_name": "Elon Musk on X",
+        "source_url": "https://x.com/elonmusk/status/2135805341401329983",
+        "supporting_sources": [
+          "https://x.com/SpaceX/status/2135780924340228108"
+        ],
+        "tags": [
+          "Starship",
+          "payload",
+          "reusability",
+          "Flight 16"
+        ],
+        "desk": "SYSTEMS"
+      },
       {
         "id": "tech-15",
         "title": "Musk says Starlink capturing 51% of global internet is 'quite likely,' projects >2M terminals/month",
@@ -2509,13 +2860,13 @@
     ],
     "upcoming": [
       {
-        "date": "2026-12-23",
-        "time": "20:02 UTC",
+        "date": "2026-12-26",
+        "time": "19:18–23:18 UTC (2:18–6:18 PM ET / 12:18–4:18 PM MST)",
         "vehicle": "Falcon 9",
         "mission": "Starlink Group 15-21 (27 satellites)",
         "site": "Vandenberg SLC-4E",
-        "status": "Go for launch (20:02 UTC)",
-        "source_url": "https://spacerightnow.com/launches/falcon-9-block-5-starlink-group-15-21"
+        "status": "Reset to NET Dec 26 after Dec 23 T-27s aircraft scrub",
+        "source_url": "https://spaceflighthome.vercel.app/"
       },
       {
         "date": "2026-12-28",

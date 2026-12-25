@@ -27,7 +27,7 @@ export function OrbitView({ onOpen }: Props) {
       <div className="section-head">
         <div>
           <h2>Orbit</h2>
-          <p>Starship, Falcon, and the Nov 1–Dec 22 launch log.</p>
+          <p>Starship, Falcon, and the Nov 1–Dec 24 launch log.</p>
         </div>
       </div>
 

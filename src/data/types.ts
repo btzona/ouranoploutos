@@ -140,6 +140,8 @@ export interface Archive {
       volume_dec18: number
       volume_dec21?: number
       volume_dec22?: number
+      volume_dec23?: number
+      volume_dec24?: number
       note: string
       source_url: string
     }
@@ -190,6 +192,14 @@ export interface Archive {
       dec22_change_pct?: number
       dec22_after_hours?: number
       dec22_volume?: number
+      dec23_close?: number
+      dec23_change_pct?: number
+      dec23_volume?: number
+      dec24_close?: number
+      dec24_change_pct?: number
+      dec24_after_hours?: number
+      dec24_volume?: number
+      dec24_ratio_to_spcx?: number
       oct30_close: number
       dec7_close: number
       dec7_change_pct: number

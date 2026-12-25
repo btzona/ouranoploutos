@@ -100,10 +100,10 @@ export default function App() {
           SPCX {formatUsd(latest.close)} ({formatPct(latest.change_pct)} · {formatPct(since)} since Nov 1 · AH{' '}
           {formatUsd(latest.after_hours)})
         </span>
-        <span className="cyan">Starship Flight 16: DOUBLE CATCH COMPLETE — Booster 23 &amp; Ship 43 recovered</span>
-        <span>AZ $50B campus: appeal deadline Dec 24</span>
+        <span className="cyan">Flight 16 double catch complete · Starlink 15-21 NET Dec 26</span>
+        <span>TSLA/SPCX ~2.54x · Black flags post-NY talks</span>
         <span>TSLA merger: talks ended Dec 7</span>
-        <span className="green">Optimus line commissioned Dec 3</span>
+        <span className="green">Germany clears EMAG robot-parts buy</span>
       </div>
 
       <header className="masthead chamfer">
@@ -123,7 +123,7 @@ export default function App() {
           <div className="edition">
             <span className="led on" /> Edition close
             <br />
-            Dec 22, 2026
+            Dec 24, 2026
             <br />
             {dispatches.length} dispatches
           </div>

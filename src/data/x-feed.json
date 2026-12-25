@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T17:30:00-07:00",
+  "fetched_at": "2026-12-24T20:10:00-07:00",
   "accounts": [
     {
       "handle": "SpaceX",
@@ -13,6 +13,230 @@
     }
   ],
   "posts": [
+    {
+      "id": "2136222634945790377",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T22:08:59.000Z",
+      "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+      "url": "https://x.com/elonmusk/status/2136222634945790377",
+      "metrics": {
+        "bookmark_count": 1743,
+        "impression_count": 2702103,
+        "like_count": 28535,
+        "quote_count": 787,
+        "reply_count": 2166,
+        "retweet_count": 1746
+      }
+    },
+    {
+      "id": "2136216629285683400",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T21:45:08.000Z",
+      "text": "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026\n\nhttps://t.co/mgzFM2GbwP",
+      "url": "https://x.com/elonmusk/status/2136216629285683400",
+      "metrics": {
+        "bookmark_count": 222,
+        "impression_count": 1176970,
+        "like_count": 4843,
+        "quote_count": 109,
+        "reply_count": 668,
+        "retweet_count": 522
+      }
+    },
+    {
+      "id": "2136151470315872283",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T17:26:12.000Z",
+      "text": "Tesla FSD is mindblowing https://t.co/M39ZvYG3jf",
+      "url": "https://x.com/elonmusk/status/2136151470315872283",
+      "metrics": {
+        "bookmark_count": 262,
+        "impression_count": 2690494,
+        "like_count": 13778,
+        "quote_count": 91,
+        "reply_count": 1356,
+        "retweet_count": 1033
+      }
+    },
+    {
+      "id": "2136138076024140104",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T16:32:59.000Z",
+      "text": "200 Miles per gallon equivalent might be possible for Cybercab https://t.co/Fuum6hEhzC",
+      "url": "https://x.com/elonmusk/status/2136138076024140104",
+      "metrics": {
+        "bookmark_count": 255,
+        "impression_count": 1670530,
+        "like_count": 8916,
+        "quote_count": 70,
+        "reply_count": 771,
+        "retweet_count": 892
+      }
+    },
+    {
+      "id": "2136002606157955165",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T07:34:40.000Z",
+      "text": "I’d be disappointed if solar didn’t begin volume production within 12 months https://t.co/JyoMZoTJrB",
+      "url": "https://x.com/elonmusk/status/2136002606157955165",
+      "metrics": {
+        "bookmark_count": 1131,
+        "impression_count": 2915224,
+        "like_count": 31778,
+        "quote_count": 245,
+        "reply_count": 1568,
+        "retweet_count": 2441
+      }
+    },
+    {
+      "id": "2135872561263280290",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T22:57:55.000Z",
+      "text": "Watch Falcon 9 launch 27 @Starlink satellites to orbit from California https://t.co/zE0QHc7vRO",
+      "url": "https://x.com/SpaceX/status/2135872561263280290",
+      "metrics": {
+        "bookmark_count": 488,
+        "impression_count": 1285103,
+        "like_count": 7890,
+        "quote_count": 90,
+        "reply_count": 621,
+        "retweet_count": 890
+      }
+    },
+    {
+      "id": "2135807600482742397",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:39:47.000Z",
+      "text": "Be sure to claim accounts for your kids! https://t.co/rGRHm372LK",
+      "url": "https://x.com/elonmusk/status/2135807600482742397",
+      "metrics": {
+        "bookmark_count": 737,
+        "impression_count": 4952182,
+        "like_count": 21586,
+        "quote_count": 179,
+        "reply_count": 2494,
+        "retweet_count": 2693
+      }
+    },
+    {
+      "id": "2135805341401329983",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:30:49.000Z",
+      "text": "Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon https://t.co/6uofRaDQ9f",
+      "url": "https://x.com/elonmusk/status/2135805341401329983",
+      "metrics": {
+        "bookmark_count": 776,
+        "impression_count": 2116714,
+        "like_count": 18371,
+        "quote_count": 124,
+        "reply_count": 924,
+        "retweet_count": 1745
+      }
+    },
+    {
+      "id": "2135780924340228108",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:53:47.000Z",
+      "text": "Catching Starship 43 and completing the first full recovery of an orbital launch system https://t.co/pq4iM4Ped3",
+      "url": "https://x.com/SpaceX/status/2135780924340228108",
+      "metrics": {
+        "bookmark_count": 763,
+        "impression_count": 1317739,
+        "like_count": 14564,
+        "quote_count": 144,
+        "reply_count": 353,
+        "retweet_count": 1544
+      }
+    },
+    {
+      "id": "2135780179980992920",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:50:50.000Z",
+      "text": "Starship 43 landing burn and catch on Flight 16 https://t.co/zOn1p9yTOx",
+      "url": "https://x.com/SpaceX/status/2135780179980992920",
+      "metrics": {
+        "bookmark_count": 5137,
+        "impression_count": 4608526,
+        "like_count": 33056,
+        "quote_count": 1072,
+        "reply_count": 974,
+        "retweet_count": 5421
+      }
+    },
+    {
+      "id": "2135776521587409221",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:36:18.000Z",
+      "text": "Super Heavy Booster 23 returning to the pad at Starbase for catch https://t.co/B575TEW5TA",
+      "url": "https://x.com/SpaceX/status/2135776521587409221",
+      "metrics": {
+        "bookmark_count": 690,
+        "impression_count": 667122,
+        "like_count": 10893,
+        "quote_count": 53,
+        "reply_count": 138,
+        "retweet_count": 1146
+      }
+    },
+    {
+      "id": "2135775985538830724",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:34:10.000Z",
+      "text": "Catching the Super Heavy booster on Starship Flight 16 https://t.co/jPns9oACWV",
+      "url": "https://x.com/SpaceX/status/2135775985538830724",
+      "metrics": {
+        "bookmark_count": 1302,
+        "impression_count": 1457108,
+        "like_count": 12205,
+        "quote_count": 141,
+        "reply_count": 296,
+        "retweet_count": 1763
+      }
+    },
+    {
+      "id": "2135767403476734381",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:00:04.000Z",
+      "text": "It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine.\n\nTo begin, no corporation in the world has done more to support Ukraine than SpaceX → https://t.co/BynhkFAQo9",
+      "url": "https://x.com/SpaceX/status/2135767403476734381",
+      "metrics": {
+        "bookmark_count": 1639,
+        "impression_count": 7269062,
+        "like_count": 19587,
+        "quote_count": 410,
+        "reply_count": 1931,
+        "retweet_count": 2060
+      }
+    },
+    {
+      "id": "2135549533555662937",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T01:34:20.000Z",
+      "text": "2027 will be super weird https://t.co/kLNZnYLrOG",
+      "url": "https://x.com/elonmusk/status/2135549533555662937",
+      "metrics": {
+        "bookmark_count": 11526,
+        "impression_count": 7962018,
+        "like_count": 49296,
+        "quote_count": 633,
+        "reply_count": 2706,
+        "retweet_count": 5052
+      }
+    },
     {
       "id": "2135514014935302604",
       "handle": "elonmusk",

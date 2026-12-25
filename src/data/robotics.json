@@ -2,21 +2,45 @@
   "metadata": {
     "title": "Lenny's Musk Ox - ROBOTICS research pack, Nov 1 - Dec 19, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-22",
-    "compiled_on": "2026-12-22 ~5:30 PM MST (America/Phoenix)",
+    "archive_end": "2026-12-24",
+    "compiled_on": "2026-12-24 ~8:10 PM MST (America/Phoenix)",
     "prepared_for": "New ROBOTICS desk on the private Blade Runner-style news site for Lenny",
     "verification": "All items drawn from live web pages, publisher sitemaps/feeds, Google News listings and image libraries checked on Dec 19, 2026. Summaries are original paraphrases. Article dates are publication dates (UTC-based metadata) unless the story date is stated in the text. All cited story URLs returned HTTP 200 on curl at compile time.",
     "counts": {
-      "tesla_optimus_stories": 7,
+      "tesla_optimus_stories": 8,
       "spacex_robotics_stories": 4,
       "competitive_context_stories": 3,
-      "total_stories": 14,
+      "total_stories": 15,
       "calendar_items": 6,
       "licensed_images": 4
     }
   },
   "stories": {
     "robotics": [
+      {
+        "id": "robo-15",
+        "title": "Germany clears Tesla to buy EMAG machine-tool assets used for humanoid robot parts",
+        "date": "2026-12-23",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "Germany's Federal Cartel Office (Bundeskartellamt) cleared Tesla on Dec 23 — within its one-month review window after Tesla's Nov 23 filing — to acquire precision machine tools, electrochemical machining systems, laser processing machines, related IP, and some staff from Salach-based EMAG GmbH & Co. KG. Regulators noted Tesla already uses this equipment to produce humanoid robot components (such as strain-wave gear parts); price, closing date, and specific sites were not disclosed.",
+        "why_it_matters": "Vertically integrates high-precision gear and actuator machining directly into Tesla's Optimus supply chain ahead of 2027 volume ramp targets.",
+        "source_name": "Humanoids Daily; Bundeskartellamt",
+        "source_url": "https://www.humanoidsdaily.com/news/tesla-emag-asset-purchase-cleared-german-cartel-office",
+        "supporting_sources": [
+          "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
+          "https://evxl.co/2026/12/23/tesla-emag-cartel-office-clearance-optimus-machine-tools/",
+          "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved/"
+        ],
+        "tags": [
+          "Optimus",
+          "EMAG",
+          "Germany",
+          "manufacturing",
+          "strain-wave gear"
+        ],
+        "desk": "ROBOTICS",
+        "subcategory": "tesla_optimus"
+      },
       {
         "id": "robo-14",
         "title": "Mechazilla catches Ship 43 to complete SpaceX's first double robotic tower catch",
