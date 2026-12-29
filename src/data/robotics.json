@@ -2,21 +2,42 @@
   "metadata": {
     "title": "Lenny's Musk Ox - ROBOTICS research pack, Nov 1 - Dec 19, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-24",
-    "compiled_on": "2026-12-24 ~8:10 PM MST (America/Phoenix)",
+    "archive_end": "2026-12-28",
+    "compiled_on": "2026-12-29 ~3:30 AM UTC (Dec 28 evening MST)",
     "prepared_for": "New ROBOTICS desk on the private Blade Runner-style news site for Lenny",
     "verification": "All items drawn from live web pages, publisher sitemaps/feeds, Google News listings and image libraries checked on Dec 19, 2026. Summaries are original paraphrases. Article dates are publication dates (UTC-based metadata) unless the story date is stated in the text. All cited story URLs returned HTTP 200 on curl at compile time.",
     "counts": {
-      "tesla_optimus_stories": 8,
+      "tesla_optimus_stories": 9,
       "spacex_robotics_stories": 4,
       "competitive_context_stories": 3,
-      "total_stories": 15,
+      "total_stories": 16,
       "calendar_items": 6,
       "licensed_images": 4
     }
   },
   "stories": {
     "robotics": [
+      {
+        "id": "robo-16",
+        "title": "Musk: humanoid robots will follow the same adoption path as Full Self-Driving",
+        "date": "2026-12-27",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "On Dec 27 at 07:10:46 UTC, Musk posted: \"So it will go with all digital super intelligence and humanoid robots.\" TIKR reported that the reply answered a Tesla owner’s post tracing three years of Full Self-Driving versions from early disappointment to daily dependence. No new Optimus production figure from Tesla was verified for Dec 25–28.",
+        "why_it_matters": "Musk is tying Optimus adoption to the same multi-year software curve he describes for FSD, without a new production or delivery update.",
+        "source_name": "Elon Musk on X; TIKR",
+        "source_url": "https://x.com/elonmusk/status/2137083754195644885",
+        "supporting_sources": [
+          "https://www.tikr.com/blog/musk-as-fsd-went-so-it-will-go-with-humanoid-robots-is-teslas-optimus-next"
+        ],
+        "tags": [
+          "Optimus",
+          "humanoid robots",
+          "FSD",
+          "Musk"
+        ],
+        "desk": "ROBOTICS",
+        "subcategory": "tesla_optimus"
+      },
       {
         "id": "robo-15",
         "title": "Germany clears Tesla to buy EMAG machine-tool assets used for humanoid robot parts",

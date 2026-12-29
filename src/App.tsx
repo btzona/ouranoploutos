@@ -100,8 +100,8 @@ export default function App() {
           SPCX {formatUsd(latest.close)} ({formatPct(latest.change_pct)} · {formatPct(since)} since Nov 1 · AH{' '}
           {formatUsd(latest.after_hours)})
         </span>
-        <span className="cyan">Flight 16 double catch complete · Starlink 15-21 NET Dec 26</span>
-        <span>TSLA/SPCX ~2.54x · Black flags post-NY talks</span>
+        <span className="cyan">Starlink 15-21 launched Dec 26 · 15-19 NET Jan 2</span>
+        <span>TSLA/SPCX ~2.50x · merger shelved since Dec 7</span>
         <span>TSLA merger: talks ended Dec 7</span>
         <span className="green">Germany clears EMAG robot-parts buy</span>
       </div>
@@ -123,7 +123,7 @@ export default function App() {
           <div className="edition">
             <span className="led on" /> Edition close
             <br />
-            Dec 24, 2026
+            Dec 28, 2026
             <br />
             {dispatches.length} dispatches
           </div>

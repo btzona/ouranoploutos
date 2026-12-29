@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T20:10:00-07:00",
+  "fetched_at": "2026-12-28T20:30:00-07:00",
   "accounts": [
     {
       "handle": "SpaceX",
@@ -13,6 +13,262 @@
     }
   ],
   "posts": [
+    {
+      "id": "2137694661947044157",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T23:38:18.000Z",
+      "text": "Important to claim your child’s account by Wednesday and let your friends & family know too https://t.co/DHgc9LoiqO",
+      "url": "https://x.com/elonmusk/status/2137694661947044157",
+      "metrics": {
+        "bookmark_count": 1518,
+        "impression_count": 2254838,
+        "like_count": 32948,
+        "quote_count": 180,
+        "reply_count": 1683,
+        "retweet_count": 4926
+      }
+    },
+    {
+      "id": "2137666073067430140",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-28T21:44:42.000Z",
+      "text": "Catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16 https://t.co/nSKwRhQOLQ",
+      "url": "https://x.com/SpaceX/status/2137666073067430140",
+      "metrics": {
+        "bookmark_count": 1392,
+        "impression_count": 517446,
+        "like_count": 12556,
+        "quote_count": 244,
+        "reply_count": 465,
+        "retweet_count": 1757
+      }
+    },
+    {
+      "id": "2137586762100748749",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T16:29:33.000Z",
+      "text": "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year https://t.co/8jCVBof7w5",
+      "url": "https://x.com/elonmusk/status/2137586762100748749",
+      "metrics": {
+        "bookmark_count": 1594,
+        "impression_count": 2614474,
+        "like_count": 32878,
+        "quote_count": 330,
+        "reply_count": 1975,
+        "retweet_count": 3166
+      }
+    },
+    {
+      "id": "2137581132069699832",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T16:07:10.000Z",
+      "text": "Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot",
+      "url": "https://x.com/elonmusk/status/2137581132069699832",
+      "metrics": {
+        "bookmark_count": 154,
+        "impression_count": 341227,
+        "like_count": 3669,
+        "quote_count": 31,
+        "reply_count": 361,
+        "retweet_count": 363
+      }
+    },
+    {
+      "id": "2137538405051535698",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T13:17:23.000Z",
+      "text": "Starship will enable radical breakthroughs in understanding the universe.\n\nThe instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.\n\nhttps://t.co/47X6ClkQzU",
+      "url": "https://x.com/elonmusk/status/2137538405051535698",
+      "metrics": {
+        "bookmark_count": 1140,
+        "impression_count": 2489064,
+        "like_count": 21788,
+        "quote_count": 268,
+        "reply_count": 1640,
+        "retweet_count": 2232
+      }
+    },
+    {
+      "id": "2137222271701803141",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T16:21:11.000Z",
+      "text": "Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth https://t.co/et0Hs1xpm3",
+      "url": "https://x.com/elonmusk/status/2137222271701803141",
+      "metrics": {
+        "bookmark_count": 451,
+        "impression_count": 3502803,
+        "like_count": 19117,
+        "quote_count": 173,
+        "reply_count": 1701,
+        "retweet_count": 2101
+      }
+    },
+    {
+      "id": "2137083754195644885",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T07:10:46.000Z",
+      "text": "So it will go with all digital super intelligence and humanoid robots https://t.co/E5vY3iz30z",
+      "url": "https://x.com/elonmusk/status/2137083754195644885",
+      "metrics": {
+        "bookmark_count": 1279,
+        "impression_count": 7510333,
+        "like_count": 23308,
+        "quote_count": 270,
+        "reply_count": 1966,
+        "retweet_count": 1865
+      }
+    },
+    {
+      "id": "2137041213614137374",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T04:21:44.000Z",
+      "text": "27 more Starlink satellites added to the constellation https://t.co/Gahyc1MHPM",
+      "url": "https://x.com/elonmusk/status/2137041213614137374",
+      "metrics": {
+        "bookmark_count": 394,
+        "impression_count": 1945972,
+        "like_count": 24891,
+        "quote_count": 164,
+        "reply_count": 1377,
+        "retweet_count": 2362
+      }
+    },
+    {
+      "id": "2137009519335182585",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T02:15:47.000Z",
+      "text": "As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week",
+      "url": "https://x.com/elonmusk/status/2137009519335182585",
+      "metrics": {
+        "bookmark_count": 2680,
+        "impression_count": 8997866,
+        "like_count": 114902,
+        "quote_count": 1055,
+        "reply_count": 7862,
+        "retweet_count": 9133
+      }
+    },
+    {
+      "id": "2136975877590450682",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-27T00:02:06.000Z",
+      "text": "Falcon 9 launches 27 @Starlink satellites from California https://t.co/WFJkLY9w6o",
+      "url": "https://x.com/SpaceX/status/2136975877590450682",
+      "metrics": {
+        "bookmark_count": 158,
+        "impression_count": 2023111,
+        "like_count": 7426,
+        "quote_count": 146,
+        "reply_count": 357,
+        "retweet_count": 742
+      }
+    },
+    {
+      "id": "2136968018433642959",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-26T23:30:53.000Z",
+      "text": "Deployment of 27 @Starlink satellites confirmed",
+      "url": "https://x.com/SpaceX/status/2136968018433642959",
+      "metrics": {
+        "bookmark_count": 123,
+        "impression_count": 1369025,
+        "like_count": 11280,
+        "quote_count": 68,
+        "reply_count": 294,
+        "retweet_count": 603
+      }
+    },
+    {
+      "id": "2136950232176906556",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-26T22:20:12.000Z",
+      "text": "Watch Falcon 9 launch 27 @Starlink satellites to orbit from California https://t.co/5TFYhFe5mE",
+      "url": "https://x.com/SpaceX/status/2136950232176906556",
+      "metrics": {
+        "bookmark_count": 708,
+        "impression_count": 1326345,
+        "like_count": 13150,
+        "quote_count": 149,
+        "reply_count": 944,
+        "retweet_count": 1583
+      }
+    },
+    {
+      "id": "2136883838664200474",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T17:56:23.000Z",
+      "text": "Join the SpaceX super intelligence team and help build towards a K3 civilization!\n\nWe still believe in hiring junior engineers who have demonstrated exceptional ability. https://t.co/WWxzZluY8r",
+      "url": "https://x.com/elonmusk/status/2136883838664200474",
+      "metrics": {
+        "bookmark_count": 1707,
+        "impression_count": 3232245,
+        "like_count": 20304,
+        "quote_count": 283,
+        "reply_count": 2194,
+        "retweet_count": 2125
+      }
+    },
+    {
+      "id": "2136610716605878511",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T23:51:05.000Z",
+      "text": "SpaceX team has significantly improved power usage of training compute for each successive training run https://t.co/PmroP0i0O0",
+      "url": "https://x.com/elonmusk/status/2136610716605878511",
+      "metrics": {
+        "bookmark_count": 1924,
+        "impression_count": 7488438,
+        "like_count": 25930,
+        "quote_count": 409,
+        "reply_count": 1516,
+        "retweet_count": 1947
+      }
+    },
+    {
+      "id": "2136508265571721228",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T17:03:59.000Z",
+      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.\n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+      "url": "https://x.com/elonmusk/status/2136508265571721228",
+      "metrics": {
+        "bookmark_count": 6381,
+        "impression_count": 9334887,
+        "like_count": 46766,
+        "quote_count": 1391,
+        "reply_count": 2501,
+        "retweet_count": 3141
+      }
+    },
+    {
+      "id": "2136330436267622853",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T05:17:21.000Z",
+      "text": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027 https://t.co/JiVoiQ6kNN",
+      "url": "https://x.com/elonmusk/status/2136330436267622853",
+      "metrics": {
+        "bookmark_count": 8732,
+        "impression_count": 6105606,
+        "like_count": 44620,
+        "quote_count": 1319,
+        "reply_count": 5464,
+        "retweet_count": 5452
+      }
+    },
     {
       "id": "2136222634945790377",
       "handle": "elonmusk",
