@@ -70,8 +70,23 @@ export function MergerWatch({ onOpen }: Props) {
             </b>
           </span>
         ) : null}
+        {tsla.dec29_close !== undefined && tsla.dec29_change_pct !== undefined ? (
+          <span>
+            TSLA Dec 29 {formatUsd(tsla.dec29_close)}{' '}
+            <b className={tsla.dec29_change_pct >= 0 ? 'up' : 'down'}>
+              {formatPct(tsla.dec29_change_pct)}
+            </b>
+          </span>
+        ) : null}
+        {tsla.dec29_ratio_to_spcx !== undefined ? (
+          <span>TSLA/SPCX ~{tsla.dec29_ratio_to_spcx.toFixed(2)}x</span>
+        ) : null}
         <span>Oct 30 close {formatUsd(tsla.oct30_close)}</span>
       </div>
+      <p className="note">
+        ARK’s Brett Winton expects Tesla–SpaceX merger talks to restart within three to six months.
+        Status remains terminated Dec 7.
+      </p>
       {ended ? (
         <button className="btn" type="button" onClick={() => onOpen(ended.id)}>
           Read the Dec 7 brief
