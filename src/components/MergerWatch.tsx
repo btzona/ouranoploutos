@@ -78,7 +78,17 @@ export function MergerWatch({ onOpen }: Props) {
             </b>
           </span>
         ) : null}
-        {tsla.dec29_ratio_to_spcx !== undefined ? (
+        {tsla.dec31_close !== undefined && tsla.dec31_change_pct !== undefined ? (
+          <span>
+            TSLA Dec 31 {formatUsd(tsla.dec31_close)}{' '}
+            <b className={tsla.dec31_change_pct >= 0 ? 'up' : 'down'}>
+              {formatPct(tsla.dec31_change_pct)}
+            </b>
+          </span>
+        ) : null}
+        {tsla.dec31_ratio_to_spcx !== undefined ? (
+          <span>TSLA/SPCX ~{tsla.dec31_ratio_to_spcx.toFixed(2)}x</span>
+        ) : tsla.dec29_ratio_to_spcx !== undefined ? (
           <span>TSLA/SPCX ~{tsla.dec29_ratio_to_spcx.toFixed(2)}x</span>
         ) : null}
         <span>Oct 30 close {formatUsd(tsla.oct30_close)}</span>

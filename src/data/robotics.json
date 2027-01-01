@@ -2,21 +2,43 @@
   "metadata": {
     "title": "Lenny's Musk Ox - ROBOTICS research pack, Nov 1 - Dec 19, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-28",
-    "compiled_on": "2026-12-29 ~3:30 AM UTC (Dec 28 evening MST)",
+    "archive_end": "2026-12-31",
+    "compiled_on": "2026-12-31 ~8:00 PM MST (America/Phoenix)",
     "prepared_for": "New ROBOTICS desk on the private Blade Runner-style news site for Lenny",
     "verification": "All items drawn from live web pages, publisher sitemaps/feeds, Google News listings and image libraries checked on Dec 19, 2026. Summaries are original paraphrases. Article dates are publication dates (UTC-based metadata) unless the story date is stated in the text. All cited story URLs returned HTTP 200 on curl at compile time.",
     "counts": {
-      "tesla_optimus_stories": 9,
+      "tesla_optimus_stories": 10,
       "spacex_robotics_stories": 4,
       "competitive_context_stories": 3,
-      "total_stories": 16,
+      "total_stories": 17,
       "calendar_items": 6,
       "licensed_images": 4
     }
   },
   "stories": {
     "robotics": [
+      {
+        "id": "robo-17",
+        "title": "Tesla shows Optimus Gen 3 playing soccer and carrying a sofa; outside customers still targeted around end of 2027",
+        "date": "2026-12-31",
+        "category": "Robotics: Tesla Optimus",
+        "summary_original": "Forbes and TECHi reported on Dec 31 that Tesla showed Optimus Gen 3 in a video of robots playing soccer, carrying a sofa, and sorting groceries. Tesla said the robots operated autonomously, with no teleoperation, using onboard cameras and compute. Forbes noted a missed pickup that Tesla left in the video, and said outside deliveries are expected around the end of 2027. TECHi said that outside-customer timing is later than Musk’s earlier rough guess of the second half of 2026. Musk posted: \"These are not canned demos. Optimi do these tasks autonomously all day.\"",
+        "why_it_matters": "The Gen 3 video is Tesla’s first public look at the new robot, while paid deliveries outside Tesla remain a 2027 target.",
+        "source_name": "Forbes; TECHi",
+        "source_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+        "supporting_sources": [
+          "https://www.techi.com/tesla-optimus-gen-3-video-outside-customers-2027/",
+          "https://x.com/elonmusk/status/2138723985147982294"
+        ],
+        "tags": [
+          "Optimus",
+          "Gen 3",
+          "Tesla",
+          "humanoid"
+        ],
+        "desk": "ROBOTICS",
+        "subcategory": "tesla_optimus"
+      },
       {
         "id": "robo-16",
         "title": "Musk: humanoid robots will follow the same adoption path as Full Self-Driving",

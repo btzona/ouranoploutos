@@ -100,10 +100,9 @@ export default function App() {
           SPCX {formatUsd(latest.close)} ({formatPct(latest.change_pct)} · {formatPct(since)} since Nov 1 · AH{' '}
           {formatUsd(latest.after_hours)})
         </span>
-        <span className="cyan">USSF-494 scrubbed Dec 29 · retry Jan 3</span>
-        <span>Trump Accounts: 2 SpaceX shares Dec 30</span>
-        <span>TSLA/SPCX ~2.49x · merger shelved since Dec 7</span>
-        <span className="green">Germany clears EMAG robot-parts buy</span>
+        <span className="cyan">USSF-494: SpaceX lists Jan 3 · trackers say Jan 8</span>
+        <span>TSLA/SPCX ~2.56x · merger shelved since Dec 7</span>
+        <span className="green">Optimus Gen 3 shown Dec 31</span>
       </div>
 
       <header className="masthead chamfer">
@@ -123,7 +122,7 @@ export default function App() {
           <div className="edition">
             <span className="led on" /> Edition close
             <br />
-            Dec 29, 2026
+            Dec 31, 2026
             <br />
             {dispatches.length} dispatches
           </div>

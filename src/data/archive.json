@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "title": "ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH archive, Nov 1 – Dec 29, 2026",
+    "title": "ΟΥΡΑΝΟΠΛΟΥΤΟΣ DISPATCH archive, Nov 1 – Dec 31, 2026",
     "archive_start": "2026-11-01",
-    "archive_end": "2026-12-29",
-    "compiled_on": "2026-12-29 ~6:45 PM MST (America/Phoenix)",
+    "archive_end": "2026-12-31",
+    "compiled_on": "2026-12-31 ~8:00 PM MST (America/Phoenix)",
     "prepared_for": "Private Blade Runner-style news site for Lenny",
-    "verification": "StockAnalysis history and overview pages (read via curl/WebFetch Dec 29 evening MST), Spaceflight Now, NASASpaceflight, CNBC, KJZZ, Yahoo Finance, Business Insider, Benzinga, Invezz, TeslaNorth, EVwire, EVXL, SpaceBytes, Orbit Launches, and public X posts via the X API. Summaries are original paraphrases. Nothing was pushed to the repo.",
+    "verification": "Dec 30–31 items checked against StockAnalysis, SpaceX launch pages, Next Spaceflight, SiliconANGLE, Forbes, TECHi, Engadget, Economic Times, Yahoo Finance, and public X posts. Summaries are original paraphrases.",
     "counts": {
-      "spcx_stories": 21,
-      "spacex_musk_stories": 27,
+      "spcx_stories": 22,
+      "spacex_musk_stories": 29,
       "tsla_merger_stories": 14,
-      "rocket_stories": 20,
-      "tech_stories": 23,
-      "total_stories": 105,
-      "calendar_items": 52,
+      "rocket_stories": 22,
+      "tech_stories": 26,
+      "total_stories": 113,
+      "calendar_items": 61,
       "launches_completed": 17,
       "launches_upcoming": 8,
       "licensed_images": 10
@@ -27,35 +27,37 @@
       "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
     ],
     "latest_price": {
-      "close": 154.5,
-      "change": 0.03,
-      "change_pct": 0.02,
-      "as_of": "Tuesday Dec 29, 2026 close (4:00 PM EST / 2:00 PM MST)",
-      "after_hours": 154.68,
+      "close": 152.34,
+      "change": 1.34,
+      "change_pct": 0.89,
+      "as_of": "Thursday Dec 31, 2026 close (4:00 PM EST / 2:00 PM MST)",
+      "after_hours": 152.92,
       "day_range": [
-        152.9,
-        159.05
+        148.59,
+        153.04
       ],
       "volume_dec18": 383641749,
-      "note": "SPCX closed Tuesday Dec 29 at $154.50, up $0.03 (+0.02%) from Monday’s $154.47. StockAnalysis history lists open $154.48, high $159.05, low $152.90, and volume 83,663,292. After hours $154.68 (+0.12%) at 7:59 PM EST. The stored Dec 28 volume is unchanged.",
+      "note": "SPCX fell $3.50 (-2.27%) on Dec 30 to $151.00, then rebounded $1.34 (+0.89%) on Dec 31 to close 2026 at $152.34. Dec 31 open $151.74, range $148.59–$153.04, volume 55,718,320. After hours $152.92 (+0.38%) at 7:59 PM EST. Earlier volumes were revised on StockAnalysis history: Dec 29 85,127,341; Dec 28 62,781,316; Dec 24 44,347,471; Dec 22 87,003,969. Markets closed Jan 1, 2027.",
       "source_url": "https://stockanalysis.com/stocks/spcx/history/",
-      "after_hours_change": 0.18,
-      "after_hours_change_pct": 0.12,
-      "after_hours_as_of": "Dec 29, 2026, 7:59 PM EST (5:59 PM MST)",
-      "open": 154.48,
+      "after_hours_change": 0.58,
+      "after_hours_change_pct": 0.38,
+      "after_hours_as_of": "Dec 31, 2026, 7:59 PM EST (5:59 PM MST)",
+      "open": 151.74,
       "volume_dec21": 97149626,
-      "volume_dec22": 86874159,
+      "volume_dec22": 87003969,
       "volume_dec23": 112844741,
-      "volume_dec24": 44272822,
-      "volume_dec28": 62641193,
-      "volume_dec29": 83663292
+      "volume_dec24": 44347471,
+      "volume_dec28": 62781316,
+      "volume_dec29": 85127341,
+      "volume_dec30": 94520189,
+      "volume_dec31": 55718320
     },
     "key_metrics": {
-      "market_cap": "$2.10T",
+      "market_cap": "$2.07T",
       "shares_outstanding": "13.58B",
       "revenue_ttm": "$32.04B",
       "net_income_ttm_stockanalysis": "-3.43B",
-      "forward_pe": 49.85,
+      "forward_pe": 49.15,
       "fifty_two_week_range": [
         104.83,
         225.64
@@ -82,9 +84,9 @@
     },
     "performance_since_nov1": {
       "baseline": "Oct 30, 2026 close $134.72 (last session before Nov 1)",
-      "latest": "Dec 29, 2026 close $154.50",
-      "change_pct_from_oct30_close": 14.68,
-      "change_pct_from_nov2_close": 13.29,
+      "latest": "Dec 31, 2026 close $152.34",
+      "change_pct_from_oct30_close": 13.08,
+      "change_pct_from_nov2_close": 11.71,
       "nov30_close": 137.92,
       "period_intraday_low": {
         "date": "2026-11-25",
@@ -98,10 +100,10 @@
         "date": "2026-11-05",
         "close": 123.62
       },
-      "vs_ipo_price_pct": 14.44,
-      "vs_52w_high_pct": -31.53,
-      "trading_sessions": 40,
-      "calculation_note": "154.50 vs Oct 30 close $134.72 = +14.68%; vs $135 IPO = +14.44%; vs Nov 2 close $136.37 = +13.29%; vs 52-week high $225.64 = -31.53%. Period intraday high remains $159.90 on Dec 23; Dec 29 high $159.05."
+      "vs_ipo_price_pct": 12.84,
+      "vs_52w_high_pct": -32.49,
+      "trading_sessions": 42,
+      "calculation_note": "Percentages computed from StockAnalysis daily closes. Dec 31 close $152.34 vs Oct 30 close $134.72 is +13.08%; vs $135 IPO is +12.84%; vs Nov 2 close $136.37 is +11.71%; vs 52-week high $225.64 is -32.49%."
     },
     "daily_prices": [
       {
@@ -390,7 +392,7 @@
         "high": 152.6,
         "low": 146.95,
         "close": 150.35,
-        "volume": 86874159
+        "volume": 87003969
       },
       {
         "date": "2026-12-23",
@@ -406,7 +408,7 @@
         "high": 157.2,
         "low": 154.9,
         "close": 155.15,
-        "volume": 44272822
+        "volume": 44347471
       },
       {
         "date": "2026-12-28",
@@ -414,7 +416,7 @@
         "high": 156.75,
         "low": 152.48,
         "close": 154.47,
-        "volume": 62641193
+        "volume": 62781316
       },
       {
         "date": "2026-12-29",
@@ -422,7 +424,23 @@
         "high": 159.05,
         "low": 152.9,
         "close": 154.5,
-        "volume": 83663292
+        "volume": 85127341
+      },
+      {
+        "date": "2026-12-30",
+        "open": 154.49,
+        "high": 155.24,
+        "low": 148.19,
+        "close": 151.0,
+        "volume": 94520189
+      },
+      {
+        "date": "2026-12-31",
+        "open": 151.74,
+        "high": 153.04,
+        "low": 148.59,
+        "close": 152.34,
+        "volume": 55718320
       }
     ],
     "tsla_context": {
@@ -455,9 +473,36 @@
       "dec29_change_pct": -0.41,
       "dec29_after_hours": 383.5,
       "dec29_volume": 15655655,
-      "dec29_ratio_to_spcx": 2.49
+      "dec29_ratio_to_spcx": 2.49,
+      "dec30_close": 387.54,
+      "dec30_change_pct": 0.86,
+      "dec31_close": 389.99,
+      "dec31_change_pct": 0.63,
+      "dec31_after_hours": 389.6,
+      "dec31_volume": 24204079,
+      "dec31_ratio_to_spcx": 2.56
     },
     "stories": [
+      {
+        "id": "spcx-22",
+        "title": "SPCX slides to $151.00 on Dec 30, then closes 2026 at $152.34",
+        "date": "2026-12-31",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed Wednesday Dec 30 at $151.00, down $3.50 (-2.27%) from $154.50. StockAnalysis lists the open at $154.49, a high of $155.24, a low of $148.19, and volume of 94,520,189. On Thursday Dec 31 the stock opened at $151.74, traded between $148.59 and $153.04, and closed at $152.34, up $1.34 (+0.89%), on volume of 55,718,320. After hours it was $152.92 (+0.38%) at 7:59 p.m. EST. The overview page shows a market cap of $2.07T, a Buy consensus from 43 analysts, and a $251.71 average target. Markets are closed Friday Jan 1 for New Year’s Day.",
+        "why_it_matters": "The year ended with SPCX +13.08% above the Oct 30 close of $134.72 and +12.84% above the $135 IPO price, after a Dec 30 drop and a partial Dec 31 rebound.",
+        "source_name": "StockAnalysis",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/"
+        ],
+        "tags": [
+          "SPCX",
+          "stock price",
+          "year-end",
+          "after-hours"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-21",
         "title": "SPCX closes Tuesday at $154.50, up 0.02%, after trading as high as $159.05",
@@ -878,6 +923,69 @@
   },
   "calendar": [
     {
+      "date": "2027-01-01",
+      "event": "US equity markets closed for New Year’s Day",
+      "type": "market",
+      "status": "upcoming",
+      "source_url": "https://stockanalysis.com/stocks/spcx/history/"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "SPCX closes 2026 at $152.34 (+0.89%)",
+      "type": "market",
+      "status": "completed",
+      "source_url": "https://stockanalysis.com/stocks/spcx/history/"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Tesla shows Optimus Gen 3 in a public video",
+      "type": "robotics",
+      "status": "completed",
+      "source_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "SpaceXSI opens a Grok 5 beta",
+      "type": "corporate",
+      "status": "completed",
+      "source_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Nearly 5 million more Trump Accounts received two SpaceX shares",
+      "type": "share distribution",
+      "status": "completed",
+      "source_url": "https://finance.yahoo.com/personal-finance/investing/article/bessent-4-million-more-trump-accounts-to-receive-spacex-shares-wednesday-how-to-claim-them-155951371.html"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "SPCX closes at $151.00 (-2.27%)",
+      "type": "market",
+      "status": "completed",
+      "source_url": "https://stockanalysis.com/stocks/spcx/history/"
+    },
+    {
+      "date": "2027-01-03",
+      "event": "Falcon 9 USSF-494, SpaceX lists window opening 4:11 p.m. PT; Next Spaceflight lists Jan 8",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://www.spacex.com/launches/ussf494"
+    },
+    {
+      "date": "2027-01-07",
+      "event": "Falcon 9 Amazon Leo LF-05, 18:59–23:10 ET, Cape Canaveral SLC-40",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://www.spacex.com/launches/"
+    },
+    {
+      "date": "2027-01-12",
+      "event": "Falcon 9 NROL-159, 13:20–13:50 ET, Vandenberg SLC-4E",
+      "type": "launch",
+      "status": "upcoming",
+      "source_url": "https://www.spacex.com/launches/"
+    },
+    {
       "date": "2026-12-29",
       "event": "SPCX closes at $154.50 (+0.02%)",
       "type": "market",
@@ -893,9 +1001,9 @@
     },
     {
       "date": "2026-12-30",
-      "event": "SpaceX and Musk to deposit two shares each into about 4 million newly claimed Trump Accounts (Bessent)",
+      "event": "Second-wave SpaceX share deposit into newly claimed Trump Accounts",
       "type": "share distribution",
-      "status": "upcoming",
+      "status": "completed",
       "source_url": "https://finance.yahoo.com/technology/article/treasury-secretary-4-million-newly-claimed-trump-accounts-will-receive-spacex-stock-wednesday-123936788.html"
     },
     {
@@ -970,9 +1078,9 @@
     },
     {
       "date": "2026-12-30",
-      "event": "SpaceX and Musk to deposit two shares each into newly claimed Trump Accounts on Dec 30",
+      "event": "Second-wave SpaceX share deposit into newly claimed Trump Accounts",
       "type": "share distribution",
-      "status": "scheduled",
+      "status": "completed",
       "source_url": "https://finance.yahoo.com/technology/article/treasury-secretary-4-million-newly-claimed-trump-accounts-will-receive-spacex-stock-wednesday-123936788.html"
     },
     {
@@ -983,11 +1091,11 @@
       "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
     },
     {
-      "date": "2027-01-02",
-      "event": "Falcon 9 Starlink Group 15-19, 12:38–4:38 p.m. ET, Vandenberg SLC-4E",
+      "date": "2027-01",
+      "event": "Falcon 9 Starlink Group 15-19, Vandenberg SLC-4E; SpaceX page no longer lists a date, Next Spaceflight says NET January 2027",
       "type": "launch",
-      "status": "upcoming",
-      "source_url": "https://www.spacex.com/launches/sl-15-19"
+      "status": "date TBD",
+      "source_url": "https://nextspaceflight.com/launches/details/8485/"
     },
     {
       "date": "2026-12-29",
@@ -1244,6 +1352,26 @@
   ],
   "stories": {
     "spcx_stock": [
+      {
+        "id": "spcx-22",
+        "title": "SPCX slides to $151.00 on Dec 30, then closes 2026 at $152.34",
+        "date": "2026-12-31",
+        "category": "SPCX Stock",
+        "summary_original": "SPCX closed Wednesday Dec 30 at $151.00, down $3.50 (-2.27%) from $154.50. StockAnalysis lists the open at $154.49, a high of $155.24, a low of $148.19, and volume of 94,520,189. On Thursday Dec 31 the stock opened at $151.74, traded between $148.59 and $153.04, and closed at $152.34, up $1.34 (+0.89%), on volume of 55,718,320. After hours it was $152.92 (+0.38%) at 7:59 p.m. EST. The overview page shows a market cap of $2.07T, a Buy consensus from 43 analysts, and a $251.71 average target. Markets are closed Friday Jan 1 for New Year’s Day.",
+        "why_it_matters": "The year ended with SPCX +13.08% above the Oct 30 close of $134.72 and +12.84% above the $135 IPO price, after a Dec 30 drop and a partial Dec 31 rebound.",
+        "source_name": "StockAnalysis",
+        "source_url": "https://stockanalysis.com/stocks/spcx/history/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/"
+        ],
+        "tags": [
+          "SPCX",
+          "stock price",
+          "year-end",
+          "after-hours"
+        ],
+        "desk": "SPCX"
+      },
       {
         "id": "spcx-21",
         "title": "SPCX closes Tuesday at $154.50, up 0.02%, after trading as high as $159.05",
@@ -1662,6 +1790,44 @@
       }
     ],
     "spacex_musk_moves": [
+      {
+        "id": "musk-28",
+        "title": "Nearly 5 million more Trump Accounts received two SpaceX shares on Dec 30",
+        "date": "2026-12-30",
+        "category": "SpaceX & Musk Moves",
+        "summary_original": "Yahoo Finance reported that nearly 5 million Trump Accounts received two shares of SpaceX stock on Wednesday Dec 30, citing a Trump Accounts post on X. That was the second wave after the Dec 21 deposit into the first 9.2 million accounts. Treasury Secretary Scott Bessent had said newly claimed accounts would receive shares from Musk and SpaceX. On Dec 30 Musk posted: \"Make sure to claim your child’s account!\"",
+        "why_it_matters": "The second deposit extends the SpaceX share gift beyond the first 9.2 million claimed accounts.",
+        "source_name": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/personal-finance/investing/article/bessent-4-million-more-trump-accounts-to-receive-spacex-shares-wednesday-how-to-claim-them-155951371.html",
+        "supporting_sources": [
+          "https://x.com/elonmusk/status/2138338241606565984"
+        ],
+        "tags": [
+          "Trump Accounts",
+          "share distribution",
+          "SPCX",
+          "Musk"
+        ],
+        "desk": "WIRE"
+      },
+      {
+        "id": "musk-29",
+        "title": "Musk says Cybercab terms will be adjusted so riders can travel with pets",
+        "date": "2026-12-30",
+        "category": "Tesla & Autonomy",
+        "summary_original": "On Dec 30 at 14:11 UTC, Musk posted: \"Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. People still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets.\"",
+        "why_it_matters": "The planned terms change widens who can ride Cybercab beyond the current service-animal handling described in rider videos.",
+        "source_name": "Elon Musk on X",
+        "source_url": "https://x.com/elonmusk/status/2138276671379890615",
+        "supporting_sources": [],
+        "tags": [
+          "Cybercab",
+          "Tesla",
+          "pets",
+          "Musk"
+        ],
+        "desk": "WIRE"
+      },
       {
         "id": "musk-24",
         "title": "Bessent: 4 million newly claimed Trump Accounts get two SpaceX shares each on Wednesday, Dec 30",
@@ -2429,6 +2595,51 @@
     ],
     "rockets_launches": [
       {
+        "id": "rkt-21",
+        "title": "SpaceX 2026 review: 136 Falcon missions, five Starship flights, first full catch",
+        "date": "2026-12-31",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX posted a 2026 review on Dec 31. It counted 136 Falcon missions — 133 Falcon 9 and three Falcon Heavy — and five Starship flights. Dragon flew eight astronauts to the space station and flew two NASA resupply missions. A Falcon 9 first stage became the first to launch and land 37 times. Starship debuted V3 and Raptor 3, reached orbit, deployed Starlink V3 satellites, and on the final flight of the year the tower caught both Super Heavy and Starship. SpaceX also said Grok 5 is now competitive at the frontier and that Starmind received FCC approval. SpaceX’s launches page shows no completed SpaceX launch on Dec 30 or Dec 31; the last 2026 flight listed is the Dec 26 Starlink mission.",
+        "why_it_matters": "The review closes the launch year and marks the first full recovery of both Starship stages.",
+        "source_name": "SpaceX on X",
+        "source_url": "https://x.com/SpaceX/status/2138757863585546620",
+        "supporting_sources": [
+          "https://www.spacex.com/launches/"
+        ],
+        "tags": [
+          "SpaceX",
+          "2026",
+          "Falcon 9",
+          "Starship",
+          "Flight 16"
+        ],
+        "desk": "ORBIT"
+      },
+      {
+        "id": "rkt-22",
+        "title": "SpaceX lists USSF-494 for Jan 3; Starlink 15-19 has no firm date",
+        "date": "2026-12-31",
+        "category": "Rockets & Launches",
+        "summary_original": "SpaceX’s USSF-494 page, read for this update, says the company is targeting Sunday Jan 3, 2027, from Vandenberg SLC-4E, with a four-hour window opening at 4:11 p.m. PT and a backup on Jan 4 at 3:57 p.m. PT. The booster is on its 16th flight and is set to land on Of Course I Still Love You. Next Spaceflight and RocketRune instead list USSF-494 for Jan 8 at 23:02 UTC. Because SpaceX’s own page still shows Jan 3, the Jan 8 time is not treated as confirmed. SpaceX’s launches list no longer shows a Starlink 15-19 date; Next Spaceflight lists it as no earlier than January 2027. SpaceX lists Amazon Leo LF-05 for Jan 7, 18:59–23:10 ET, from SLC-40, and NROL-159 for Jan 12, 13:20–13:50 ET, from SLC-4E.",
+        "why_it_matters": "The next dated SpaceX flights on the company schedule are USSF-494, LF-05, and NROL-159. Starlink 15-19 no longer has a firm day.",
+        "source_name": "SpaceX",
+        "source_url": "https://www.spacex.com/launches/ussf494",
+        "supporting_sources": [
+          "https://www.spacex.com/launches/",
+          "https://nextspaceflight.com/launches/details/8340/",
+          "https://www.rocketrune.com/launches",
+          "https://nextspaceflight.com/launches/details/8485/"
+        ],
+        "tags": [
+          "USSF-494",
+          "Starlink 15-19",
+          "LF-05",
+          "NROL-159",
+          "Vandenberg"
+        ],
+        "desk": "ORBIT"
+      },
+      {
         "id": "rkt-20",
         "title": "Weather scrubs Falcon 9 USSF-494 at Vandenberg; next attempt set for Jan 3",
         "date": "2026-12-29",
@@ -2825,6 +3036,70 @@
       }
     ],
     "tech_deep_dives": [
+      {
+        "id": "tech-24",
+        "title": "SpaceXSI opens a Grok 5 beta; Musk says a select group of users has access",
+        "date": "2026-12-31",
+        "category": "Tech: AI",
+        "summary_original": "SiliconANGLE reported on Dec 31 that SpaceXSI opened a Grok 5 beta. The company claims TeslaBench scores of 85.3% for Grok 5 versus 82.7% for Claude Opus 5.6, and a SpaceX guidance, navigation, and control evaluation of 94.8% versus 33.1% for Grok 4.7. SiliconANGLE describes a 1.8 trillion-parameter looped transformer trained on 100 trillion tokens in 11 days on 220,000 Nvidia GPUs, and cites an Artificial Analysis score of 60. Musk posted that the new model exceeds publicly released frontier models on some Tesla and SpaceX engineering benchmarks, that it should be called Grok 5, and that beta usage was opened to a select number of users. He later wrote that Grok 5 is not nerfed for AI work and that it only started training on Dec 12.",
+        "why_it_matters": "Grok 5 moves from the earlier private 4.8 beta to a named model with published engineering scores, while access is still limited.",
+        "source_name": "SiliconANGLE; Elon Musk on X",
+        "source_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+        "supporting_sources": [
+          "https://x.com/elonmusk/status/2138440381725319215",
+          "https://x.com/elonmusk/status/2138751939575746665",
+          "https://x.com/elonmusk/status/2138774005779755413"
+        ],
+        "tags": [
+          "Grok 5",
+          "SpaceXSI",
+          "beta",
+          "benchmarks"
+        ],
+        "desk": "SYSTEMS",
+        "beat": "space"
+      },
+      {
+        "id": "tech-25",
+        "title": "New York Times reports SpaceX used Anthropic’s Claude to help train Grok",
+        "date": "2026-12-30",
+        "category": "Tech: AI",
+        "summary_original": "Engadget, summarizing a New York Times report published Dec 30, said SpaceX spent more than a year using Anthropic’s Claude models to improve Grok, a practice called distillation. The Times reported that Anthropic repeatedly cut off access, that SpaceX engineers sought workarounds, and that projects involving hundreds of workers were shut down after Anthropic complained. Engadget said Anthropic had not publicly commented. StockAnalysis’s SPCX news list tied the report to a roughly 3% intraday drop on Dec 30.",
+        "why_it_matters": "The report landed on the same day SPCX closed down 2.27%, and it puts SpaceX’s Grok training methods under public scrutiny.",
+        "source_name": "Engadget, summarizing The New York Times",
+        "source_url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+        "supporting_sources": [
+          "https://stockanalysis.com/stocks/spcx/"
+        ],
+        "tags": [
+          "Grok",
+          "Anthropic",
+          "Claude",
+          "distillation",
+          "SPCX"
+        ],
+        "desk": "SYSTEMS",
+        "beat": "space"
+      },
+      {
+        "id": "tech-26",
+        "title": "India says Starlink has a satellite licence, but spectrum is still pending",
+        "date": "2026-12-30",
+        "category": "Tech: Telecom",
+        "summary_original": "The Economic Times reported on Dec 30 that India’s Department of Telecommunications granted Unified Licences with GMPCS authorisation to Starlink, Jio Satellite Communications, and Eutelsat OneWeb. The government told the Rajya Sabha on Dec 24 that commercial operations still require security and technical compliance and spectrum assignment. The department said all three companies had demonstrated systems that meet the licence’s security and technical requirements.",
+        "why_it_matters": "Starlink’s India licence is in place, but commercial service still waits on spectrum.",
+        "source_name": "The Economic Times",
+        "source_url": "https://economictimes.indiatimes.com/industry/telecom/telecom-policy/starlink-jio-satellite-and-oneweb-get-licences-govt-defends-administrative-spectrum-allocation/articleshow/137165797.cms",
+        "supporting_sources": [],
+        "tags": [
+          "Starlink",
+          "India",
+          "spectrum",
+          "licence"
+        ],
+        "desk": "SYSTEMS",
+        "beat": "telecom"
+      },
       {
         "id": "tech-22",
         "title": "SpaceX unveils Lunarlink, a proposed network of up to 605 satellites for the Moon and cislunar space",
@@ -3415,21 +3690,21 @@
     "upcoming": [
       {
         "date": "2027-01-03",
-        "time": "Time not yet firm; sources conflict",
+        "time": "Window opens 4:11 p.m. PT; backup Jan 4, 3:57 p.m. PT. Next Spaceflight lists Jan 8, 23:02 UTC",
         "vehicle": "Falcon 9",
         "mission": "USSF-494 (R-9)",
         "site": "Vandenberg SLC-4E",
-        "status": "Scrubbed Dec 29 for weather; retry Jan 3, 2027. Booster B1097, Vandenberg SLC-4E",
-        "source_url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+        "status": "SpaceX page targets Jan 3; tracker date conflicts",
+        "source_url": "https://www.spacex.com/launches/ussf494"
       },
       {
-        "date": "2027-01-02",
-        "time": "12:38–4:38 p.m. ET",
+        "date": "2027-01",
+        "time": "NET January 2027, date TBD",
         "vehicle": "Falcon 9",
         "mission": "Starlink Group 15-19 (27 satellites)",
         "site": "Vandenberg SLC-4E",
-        "status": "Targeting Jan 2, 2027",
-        "source_url": "https://www.spacex.com/launches/sl-15-19"
+        "status": "SpaceX mission page no longer lists a date",
+        "source_url": "https://nextspaceflight.com/launches/details/8485/"
       },
       {
         "date": "2027-01",
@@ -3441,13 +3716,13 @@
         "source_url": "https://spacebytes.net/launches/"
       },
       {
-        "date": "2027-01",
-        "time": "NET January 2027",
+        "date": "2027-01-07",
+        "time": "18:59–23:10 ET",
         "vehicle": "Falcon 9",
-        "mission": "Amazon Leo LF-05 and LF-06",
+        "mission": "Amazon Leo LF-05",
         "site": "Cape Canaveral SLC-40",
-        "status": "Date not set",
-        "source_url": "https://api.nextspaceflight.com/launches/?search=Falcon%209&ordering=net"
+        "status": "Listed by SpaceX",
+        "source_url": "https://www.spacex.com/launches/"
       },
       {
         "date": "2027-01",
@@ -3473,17 +3748,17 @@
         "vehicle": "Starship (Flight 17)",
         "mission": "First Starship launch from Florida; Booster 24",
         "site": "Kennedy LC-39A",
-        "status": "No SpaceX date announced as of Dec 29",
+        "status": "No SpaceX date announced as of Dec 31",
         "source_url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
       },
       {
         "date": "2027-01-12",
-        "time": "12:20 PM CST",
+        "time": "13:20–13:50 ET",
         "vehicle": "Falcon 9",
         "mission": "NROL-159",
         "site": "Vandenberg SLC-4E",
-        "status": "Go for launch (aggregator)",
-        "source_url": "https://spacebytes.net/launches/"
+        "status": "Listed by SpaceX; landing zone",
+        "source_url": "https://www.spacex.com/launches/"
       }
     ],
     "notes": [
@@ -3496,7 +3771,9 @@
       "Dec 26: Falcon 9 Starlink 15-21 launched 22:28 UTC from Vandenberg SLC-4E. SpaceX confirmed 27 satellites deployed and a droneship landing. Sources: https://www.spacex.com/launches/sl-15-21 and https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
       "As of Dec 28, SpaceX lists Starlink 15-19 for Jan 2, 2027, 12:38–4:38 p.m. ET, and USSF-494 for Dec 29 with a window opening at 5:20 p.m. PT. SpaceX has not announced a Flight 17 date.",
       "Dec 29: Falcon 9 USSF-494 scrubbed for poor weather at Vandenberg SLC-4E. Space Launch Delta 30 said it would not fly Dec 29 or Dec 30. Retry set for Jan 3, 2027; the time is not yet firm because Spaceflight Now and Launch Library trackers disagree. Booster B1097. No landing occurred. Source: https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-      "No SpaceX launch occurred between Starlink 15-21 (Dec 26) and the Dec 29 USSF-494 scrub, per Spaceflight Now and the SpaceBytes recent-launch list."
+      "No SpaceX launch occurred between Starlink 15-21 (Dec 26) and the Dec 29 USSF-494 scrub, per Spaceflight Now and the SpaceBytes recent-launch list.",
+      "No SpaceX launch is listed as completed on Dec 30 or Dec 31, 2026. Last completed flight on the SpaceX launches page is the Dec 26 Starlink mission. Source: https://www.spacex.com/launches/",
+      "USSF-494: SpaceX page read for the Dec 31 update lists Jan 3, 2027, window opening 4:11 p.m. PT. Next Spaceflight lists Jan 8, 23:02 UTC. The Jan 8 time is not confirmed on the SpaceX page."
     ]
   },
   "licensed_images": [

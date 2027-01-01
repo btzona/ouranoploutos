@@ -112,8 +112,8 @@ export function imageById(id: string): LicensedImage {
   return image
 }
 
-export const HERO_STORY_ID = 'musk-24'
-export const FEATURED_STORY_IDS = ['rkt-20', 'spcx-21', 'mrg-14'] as const
+export const HERO_STORY_ID = 'tech-24'
+export const FEATURED_STORY_IDS = ['robo-17', 'spcx-22', 'rkt-21'] as const
 
 export const STORY_IMAGES: Record<string, string> = {
   'rkt-10': 'img-06',

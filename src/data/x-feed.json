@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T18:35:00-07:00",
+  "fetched_at": "2026-12-31T20:00:00-07:00",
   "accounts": [
     {
       "handle": "SpaceX",
@@ -13,6 +13,198 @@
     }
   ],
   "posts": [
+    {
+      "id": "2138774005779755413",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T23:07:14.000Z",
+      "text": "Grok 5 only started training on Dec 12",
+      "url": "https://x.com/elonmusk/status/2138774005779755413",
+      "metrics": {
+        "bookmark_count": 925,
+        "impression_count": 2441985,
+        "like_count": 28075,
+        "quote_count": 407,
+        "reply_count": 1725,
+        "retweet_count": 1224
+      }
+    },
+    {
+      "id": "2138757863585546620",
+      "handle": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-31T22:03:05.000Z",
+      "text": "Congratulations to the entire SpaceX team on 136 Falcon missions and five Starship flights in 2026!\n\nThis year, across 133 Falcon 9 and three Falcon Heavy missions, Falcon delivered thousands of payloads to orbit including @Starlink satellites providing connectivity around the world and Starshield for critical national security missions, Dragon flew eight astronauts to the @Space_Station and delivered science and research on two resupply missions for @NASA, and a Falcon 9 first stage became the first to launch and land 37 times.\n\nStarship made tremendous strides, starting with the debut of Starship and Super Heavy V3 powered by Raptor 3. Every flight built on the last, bringing the first Starship mission to orbit, the first Starlink V3 deployments, and the first Starship catch. On our final flight of the year, the tower caught both Super Heavy and Starship, the first full recovery of an orbital launch system and a fundamental breakthrough needed to make life multiplanetary and open humanity’s pathway to the stars.\n\nAt @spacexai, our supercomputer facilities became some of the world’s most advanced SI training clusters, Grok shipped multiple major model updates with Grok 5 now competitive at the frontier, and Starmind received FCC approval to take SI compute to orbit",
+      "url": "https://x.com/SpaceX/status/2138757863585546620",
+      "metrics": {
+        "bookmark_count": 368,
+        "impression_count": 400470,
+        "like_count": 11586,
+        "quote_count": 134,
+        "reply_count": 444,
+        "retweet_count": 1359
+      }
+    },
+    {
+      "id": "2138751939575746665",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T21:39:33.000Z",
+      "text": "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so.\n\nAs with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields.\n\nhttps://t.co/vKdjKT83OU",
+      "url": "https://x.com/elonmusk/status/2138751939575746665",
+      "metrics": {
+        "bookmark_count": 7024,
+        "impression_count": 3073036,
+        "like_count": 61500,
+        "quote_count": 1398,
+        "reply_count": 2838,
+        "retweet_count": 5407
+      }
+    },
+    {
+      "id": "2138741044728733747",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T20:56:15.000Z",
+      "text": "Grok 5 will continue to improve rapidly almost every day.\n\nThere is now a clear path to #1. https://t.co/oF2ju6TA8c",
+      "url": "https://x.com/elonmusk/status/2138741044728733747",
+      "metrics": {
+        "bookmark_count": 1428,
+        "impression_count": 1708763,
+        "like_count": 25709,
+        "quote_count": 447,
+        "reply_count": 2037,
+        "retweet_count": 2001
+      }
+    },
+    {
+      "id": "2138723985147982294",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T19:48:28.000Z",
+      "text": "These are not canned demos. Optimi do these tasks autonomously all day. https://t.co/CBQtr2GMW6",
+      "url": "https://x.com/elonmusk/status/2138723985147982294",
+      "metrics": {
+        "bookmark_count": 1941,
+        "impression_count": 2396733,
+        "like_count": 32776,
+        "quote_count": 368,
+        "reply_count": 2663,
+        "retweet_count": 2830
+      }
+    },
+    {
+      "id": "2138481029321310304",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T03:43:03.000Z",
+      "text": "Cybercab is a gamechanger https://t.co/CYodQa5iew",
+      "url": "https://x.com/elonmusk/status/2138481029321310304",
+      "metrics": {
+        "bookmark_count": 337,
+        "impression_count": 1609436,
+        "like_count": 8134,
+        "quote_count": 78,
+        "reply_count": 880,
+        "retweet_count": 814
+      }
+    },
+    {
+      "id": "2138475914967330927",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T03:22:43.000Z",
+      "text": "Most people still don’t realize that Grok @Bot can both save and earn you money.\n\nA friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂 https://t.co/CX9CqSlZFB",
+      "url": "https://x.com/elonmusk/status/2138475914967330927",
+      "metrics": {
+        "bookmark_count": 4771,
+        "impression_count": 4039468,
+        "like_count": 21983,
+        "quote_count": 251,
+        "reply_count": 2048,
+        "retweet_count": 1901
+      }
+    },
+    {
+      "id": "2138440381725319215",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T01:01:31.000Z",
+      "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better.\n\nMakes sense to call it Grok 5.\n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "metrics": {
+        "bookmark_count": 4695,
+        "impression_count": 7381913,
+        "like_count": 78854,
+        "quote_count": 3144,
+        "reply_count": 8019,
+        "retweet_count": 5761
+      }
+    },
+    {
+      "id": "2138338241606565984",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T18:15:39.000Z",
+      "text": "Make sure to claim your child’s account! https://t.co/nLebxZp2KL",
+      "url": "https://x.com/elonmusk/status/2138338241606565984",
+      "metrics": {
+        "bookmark_count": 512,
+        "impression_count": 2391612,
+        "like_count": 18176,
+        "quote_count": 192,
+        "reply_count": 2477,
+        "retweet_count": 2657
+      }
+    },
+    {
+      "id": "2138316972198932738",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T16:51:08.000Z",
+      "text": "Next few years will be big for Giga Berlin https://t.co/4mHK5uEe0K",
+      "url": "https://x.com/elonmusk/status/2138316972198932738",
+      "metrics": {
+        "bookmark_count": 1035,
+        "impression_count": 3371883,
+        "like_count": 27252,
+        "quote_count": 148,
+        "reply_count": 1062,
+        "retweet_count": 2167
+      }
+    },
+    {
+      "id": "2138278341236985977",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T14:17:38.000Z",
+      "text": "Solid state transformers are the future https://t.co/Mr2jYezavJ",
+      "url": "https://x.com/elonmusk/status/2138278341236985977",
+      "metrics": {
+        "bookmark_count": 2767,
+        "impression_count": 2448919,
+        "like_count": 26125,
+        "quote_count": 271,
+        "reply_count": 1293,
+        "retweet_count": 2632
+      }
+    },
+    {
+      "id": "2138276671379890615",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T14:11:00.000Z",
+      "text": "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals.\n\nPeople still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets. https://t.co/JJCaFjm0W2",
+      "url": "https://x.com/elonmusk/status/2138276671379890615",
+      "metrics": {
+        "bookmark_count": 1584,
+        "impression_count": 4542553,
+        "like_count": 47603,
+        "quote_count": 437,
+        "reply_count": 3584,
+        "retweet_count": 3380
+      }
+    },
     {
       "id": "2138061014746997185",
       "handle": "elonmusk",
